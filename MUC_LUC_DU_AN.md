@@ -16,6 +16,7 @@
 - [x] Bài đọc trang kết quả, sáu ví dụ luận trọn vẹn, hai bài cách nhớ 64 quẻ
 - [x] Quiz theo chủ đề, câu hỏi sinh mới mỗi lần
 - [x] Tranh thành thẻ bài, hiện ở đầu trang kết quả, trang 64 quẻ, bài học, ôn tập và quiz
+- [x] Bản web cài được vào máy và chạy không cần mạng
 - [ ] Người dùng chạy thử trên điện thoại và góp ý
 
 ## Lệnh thường dùng
@@ -46,6 +47,11 @@ Chiều gọi: View gửi thao tác cho Controller, Controller gọi Model, rồ
 | View | `java/.../view/` | Vẽ màn hình | Đọc JSON, tính toán |
 
 **Bản web:** module `web/` biên dịch lại nguyên mã `model`, `controller`, `view` của app bằng Compose Multiplatform. Các lớp `java.*`, `org.json` mà app dùng được thay bằng bản nhỏ trong `web/src/webMain/kotlin/thay-the/`. Khi Model dùng thêm hàm mới của `java.*` thì phải bổ sung ở đó. `MainActivity` và `UngDung` chỉ có trên Android. Thêm chữ Hán mới vào nội dung thì phải tạo lại phông `han_600.ttf`.
+
+**Cài vào máy và chạy không cần mạng (bản web):** các file nằm ở `web/src/webMain/resources/`.
+- `manifest.webmanifest`, `bieu-tuong/`: tên và biểu tượng để trình duyệt cho cài.
+- `sw.js`: lưu toàn bộ file của app vào kho `hoc-kinh-dich` của trình duyệt, so mã SHA-256 từng file, có bản mới thì chỉ tải file đã đổi. Danh sách file do `cong-cu/goi_web.py` điền sau khi dựng, nên không đưa thẳng thư mục dựng lên trang mà chưa chạy bước này.
+- `cai-dat.js`: đăng ký `sw.js` sau khi app đã hiện, vẽ thanh trên cùng (cài vào máy, có bản mới). Trang đang mở vẫn chạy bản cũ, lần mở sau là bản mới.
 
 **Đường đi của một lần gieo:** `ManGieoQue` gọi `GieoQueController`, lưu `LuotGieo` vào `KhoNhatKy`, rồi `KetQuaController` nhờ `TinhKetQua` tính lại từ lượt đã lưu bằng `LucHao` và `LuanLucHao` (hoặc `MaiHoa` và `LuanMaiHoa`), và `ManKetQua` hiển thị. Bài ví dụ trong phần học cũng đi qua `TinhKetQua`, nên bảng và lời luận trong bài luôn khớp với app.
 
@@ -598,6 +604,12 @@ Gộp nội dung nguồn thành JSON cho app và kiểm tra. Chạy: python3 con
 - 224: `ghi(ten, dl)`
 - 230: `ghi_xem_thu(que, bai)`
 - 237: `chay()`
+
+### `cong-cu/goi_web.py` (36 dòng)
+Hoàn thiện thư mục web vừa dựng: bỏ file .map, điền vào sw.js danh sách file cần lưu để chạy không có mạng.
+- 8: `ma(f: Path)`
+- 12: `rieng(goc: Path, js: str)`
+- 18: `dien(goc: Path)`
 
 ### `cong-cu/muc_luc.py` (58 dòng)
 Quét file mã, ghi mục lục lớp và hàm vào MUC_LUC_DU_AN.md. Chạy sau mỗi lần thêm hoặc sửa mã; thêm --kiem để chỉ kiểm tra.

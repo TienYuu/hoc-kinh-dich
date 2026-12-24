@@ -4,7 +4,7 @@ set -e
 ./gradlew :web:composeCompatibilityBrowserDistribution
 ra=$(mktemp -d)
 cp -r web/build/dist/composeWebCompatibility/productionExecutable/. "$ra"
-find "$ra" -name '*.map' -delete
+python3 cong-cu/goi_web.py "$ra"
 touch "$ra/.nojekyll"
 echo "Đã dựng ở $ra"
 [ "$1" = "--day" ] || exit 0
