@@ -14,7 +14,8 @@ import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.key
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.Modifier
 import vn.hockinhdich.controller.BoDieuKhien
 import vn.hockinhdich.controller.Man
@@ -25,7 +26,14 @@ fun GiaoDien(u: BoDieuKhien) {
     val d = u.dieuHuong
     val cuonQue = rememberLazyListState()
     val cuonBai = rememberLazyListState()
-    BackHandler(d.quayLaiDuoc, d::quayLai)
+    val giuCho = rememberSaveableStateHolder()
+    // Màn hình đã rời khỏi thì quên vị trí cuộn; màn hình còn nằm dưới thì giữ lại.
+    val quayLai = {
+        val cu = "${d.tab}/${d.man}"
+        d.quayLai()
+        giuCho.removeState(cu)
+    }
+    BackHandler(d.quayLaiDuoc, quayLai)
     Scaffold(
         contentWindowInsets = WindowInsets(0, 0, 0, 0),
         bottomBar = {
@@ -44,18 +52,21 @@ fun GiaoDien(u: BoDieuKhien) {
         Box(Modifier.padding(le).consumeWindowInsets(le)) {
             val moQue = { so: Int -> d.mo(Man.ChiTietQue(so)) }
             val moBai = { id: String -> d.mo(Man.DocBai(id)) }
-            // key để mỗi màn hình có vị trí cuộn riêng khi mở nối tiếp nhau
-            key(d.tab, d.man) {
-                when (val m = d.man) {
-                    is Man.KetQua -> ManKetQua(u.ketQua, m.id, d::quayLai, moQue)
-                    is Man.ChiTietQue -> ManChiTietQue(u.traCuu, m.so, d::quayLai, moQue)
-                    is Man.DocBai -> ManDocBai(u.hoc, m.id, d::quayLai, moBai)
-                    Man.OnTap -> ManOnTap(u.hoc, d::quayLai)
-                    Man.Goc -> when (d.tab) {
-                        Tab.GIEO -> ManGieoQue(u.gieoQue)
-                        Tab.QUE -> ManTraCuu(u.traCuu, cuonQue, moQue)
-                        Tab.HOC -> ManBaiHoc(u.hoc, cuonBai, moBai) { u.hoc.batDauOn(); d.mo(Man.OnTap) }
-                        Tab.NHAT_KY -> ManNhatKy(u.nhatKy, { d.mo(Man.KetQua(it)) }) { d.chonTab(Tab.GIEO) }
+            CompositionLocalProvider(LocalThuatNgu provides u.thuatNgu) {
+                KhungThuatNgu(u.thuatNgu, moBai)
+                // Mỗi màn hình giữ vị trí cuộn riêng, nên đọc bài xong quay lại vẫn đúng chỗ đang xem.
+                giuCho.SaveableStateProvider("${d.tab}/${d.man}") {
+                    when (val m = d.man) {
+                        is Man.KetQua -> ManKetQua(u.ketQua, m.id, quayLai, moQue)
+                        is Man.ChiTietQue -> ManChiTietQue(u.traCuu, m.so, quayLai, moQue)
+                        is Man.DocBai -> ManDocBai(u.hoc, m.id, quayLai, moBai)
+                        Man.OnTap -> ManOnTap(u.hoc, quayLai)
+                        Man.Goc -> when (d.tab) {
+                            Tab.GIEO -> ManGieoQue(u.gieoQue)
+                            Tab.QUE -> ManTraCuu(u.traCuu, cuonQue, moQue)
+                            Tab.HOC -> ManBaiHoc(u.hoc, cuonBai, moBai) { u.hoc.batDauOn(); d.mo(Man.OnTap) }
+                            Tab.NHAT_KY -> ManNhatKy(u.nhatKy, { d.mo(Man.KetQua(it)) }) { d.chonTab(Tab.GIEO) }
+                        }
                     }
                 }
             }

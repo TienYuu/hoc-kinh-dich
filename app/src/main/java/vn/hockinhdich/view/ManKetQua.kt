@@ -54,7 +54,7 @@ fun ManKetQua(c: KetQuaController, id: Long, quayLai: () -> Unit, moQue: (Int) -
         k.maiHoa?.let { TheDungView(it) }
         GhiChu(c, k)
         Muc("Đọc thêm") {
-            Text("Quẻ hỗ, diễn biến ở giữa: ${k.ho.tenDayDu}. ${k.ho.cauNho}", style = MaterialTheme.typography.bodyLarge)
+            Text(ganThuatNgu(listOf("Quẻ hỗ, diễn biến ở giữa: ${k.ho.tenDayDu}. ${k.ho.cauNho}"))[0], style = MaterialTheme.typography.bodyLarge)
             listOfNotNull(k.ban.tomTat, k.bien?.tomTat, k.ho).distinct().forEach { q ->
                 TextButton({ moQue(q.so) }) { Text("Mở quẻ ${q.tenDayDu}") }
             }
@@ -88,7 +88,7 @@ private fun DauKetQua(k: KetQua, quayLai: () -> Unit, moQue: (Int) -> Unit) {
 @Composable
 private fun HinhVaTen(nhan: String, q: QueTomTat, dong: List<Int>, modifier: Modifier, moQue: (Int) -> Unit) {
     Column(modifier, Arrangement.spacedBy(6.dp)) {
-        Text(nhan, color = SonMai.chu, style = MaterialTheme.typography.bodyMedium)
+        OThuatNgu(nhan, MaterialTheme.typography.bodyMedium, SonMai.chu)
         HinhQue(q.hao, 104.dp, SonMai.chu, dong = dong, vachDong = SonMai.vang, dauDong = SonMai.nen)
         TextButton({ moQue(q.so) }, shape = RectangleShape, contentPadding = PaddingValues(0.dp)) {
             Text("${q.so}. ${q.tenDayDu}", color = SonMai.vang, style = MaterialTheme.typography.titleMedium)
@@ -99,19 +99,26 @@ private fun HinhVaTen(nhan: String, q: QueTomTat, dong: List<Int>, modifier: Mod
 @Composable
 private fun KetLuanVaLyDo(k: KetQua) {
     Muc(k.luan.muc.ten) {
-        Text(k.luan.tomTat, style = MaterialTheme.typography.bodyLarge)
+        val cau = listOf(k.luan.tomTat, "**Thời gian:** ${k.luan.thoiGian}")
+        val (tomTat, thoiGian) = ganThuatNgu(cau)
+        Text(tomTat, style = MaterialTheme.typography.bodyLarge)
         Text(chuDam("**${k.luot.viec.ten}:** ${k.goiY}."), style = MaterialTheme.typography.bodyLarge)
-        Text(chuDam("**Thời gian:** ${k.luan.thoiGian}"), style = MaterialTheme.typography.bodyLarge)
+        Text(thoiGian, style = MaterialTheme.typography.bodyLarge)
+        Text(
+            "Chạm vào từ gạch chân để xem giải thích.",
+            style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
     }
     Muc("Vì sao luận như vậy") {
-        k.luan.lyDo.forEach { y ->
+        val chu = ganThuatNgu(k.luan.lyDo.map { it.chu })
+        k.luan.lyDo.forEachIndexed { i, y ->
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(
                     if (y.diem > 0) "+${y.diem}" else if (y.diem < 0) "−${-y.diem}" else "•", Modifier.width(28.dp),
                     color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold, textAlign = TextAlign.End,
                     style = MaterialTheme.typography.bodyLarge,
                 )
-                Text(y.chu, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+                Text(chu[i], Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
             }
         }
         val tong = k.luan.tongDiem
@@ -127,8 +134,8 @@ private fun KetLuanVaLyDo(k: KetQua) {
 private fun ChonDungThan(c: KetQuaController, k: KetQua) {
     Muc("Đổi dụng thần") {
         Text(
-            if (k.luot.viec == Viec.TINH_CAM) "App lấy hào Ứng làm người kia. Theo sách cổ, hỏi về vợ hoặc bạn gái thì chọn Thê Tài, chồng hoặc bạn trai thì chọn Quan Quỷ."
-            else "Chọn hào khác nếu câu hỏi của bạn hợp với hào đó hơn.",
+            ganThuatNgu(listOf(if (k.luot.viec == Viec.TINH_CAM) "App lấy hào Ứng làm người kia. Theo sách cổ, hỏi về vợ hoặc bạn gái thì chọn Thê Tài, chồng hoặc bạn trai thì chọn Quan Quỷ."
+            else "Dụng thần là hào đại diện cho điều bạn hỏi. Chọn hào khác nếu nó sát câu hỏi của bạn hơn."))[0],
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
     }
@@ -142,7 +149,7 @@ private fun CanDoc(k: KetQua) {
     Muc("Lời cần đọc") {
         val n = k.luot.dong.size
         Text(
-            if (n == 0) "Không có hào động nên đọc lời quẻ." else "Có $n hào động. Theo quy tắc của Chu Hy thì đọc đoạn dưới đây${if (k.cacLoi.size > 1) ", đoạn đầu là chính" else ""}.",
+            ganThuatNgu(listOf(if (n == 0) "Không có hào động nên đọc lời quẻ." else "Có $n hào động. Theo quy tắc của Chu Hy thì đọc đoạn dưới đây${if (k.cacLoi.size > 1) ", đoạn đầu là chính" else ""}."))[0],
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         k.cacLoi.forEach { l ->
@@ -161,11 +168,13 @@ private fun CanDoc(k: KetQua) {
 @Composable
 private fun TheDungView(q: QueMaiHoa) {
     Muc("Loại tượng để đoán cụ thể hơn") {
-        for ((vai, x) in listOf("Thể, là bạn" to q.the, "Dụng, là sự việc" to q.dung, "Dụng biến, là kết cục" to q.dungBien)) {
+        val vai = listOf("Thể, là bạn" to q.the, "Dụng, là sự việc" to q.dung, "Dụng biến, là kết cục" to q.dungBien)
+        val chu = ganThuatNgu(vai.map { (v, x) -> "**$v.** ${x.tuong}; ${x.nguoi.lowercase()}; ${x.coThe.lowercase()}; hướng ${x.huong.lowercase()}." })
+        vai.forEachIndexed { i, (_, x) ->
             Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(16.dp), Alignment.Top) {
                 Text("${x.ten}\n${x.hanh.ten}", Modifier.width(64.dp), style = MaterialTheme.typography.titleMedium)
                 Text(
-                    chuDam("**$vai.** ${x.tuong}; ${x.nguoi.lowercase()}; ${x.coThe.lowercase()}; hướng ${x.huong.lowercase()}."),
+                    chu[i],
                     Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge,
                 )
             }

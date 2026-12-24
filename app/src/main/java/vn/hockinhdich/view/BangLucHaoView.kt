@@ -24,8 +24,8 @@ import vn.hockinhdich.model.HaoLucHao
 fun BangLucHaoView(b: BangLucHao) {
     Muc("Bảng Lục Hào") {
         Text(
-            "Họ ${b.ho.ten} (${b.ho.hanh.ten}), ${b.theHe.lowercase()}. Tháng ${b.chiThang.ten}, ngày ${b.ngay}, " +
-                "tuần không ${b.ngay.tuanKhong.joinToString(", ") { it.ten }}.",
+            ganThuatNgu(listOf("Họ ${b.ho.ten} (${b.ho.hanh.ten}), ${b.theHe.lowercase()}. Tháng ${b.chiThang.ten}, ngày ${b.ngay}, " +
+                "tuần không ${b.ngay.tuanKhong.joinToString(", ") { it.ten }}."))[0],
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         Column {
@@ -36,7 +36,7 @@ fun BangLucHaoView(b: BangLucHao) {
             HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
         }
         if (b.phucThan.isNotEmpty()) Text(
-            "Phục thần: " + b.phucThan.joinToString("; ") { "${it.lucThan.ten} ${it.canChi} dưới hào ${it.viTri}" } + ".",
+            ganThuatNgu(listOf("Phục thần: " + b.phucThan.joinToString("; ") { "${it.lucThan.ten} ${it.canChi} dưới hào ${it.viTri}" } + "."))[0],
             style = MaterialTheme.typography.bodyMedium,
         )
     }
@@ -50,16 +50,17 @@ private fun Hang(h: HaoLucHao, b: BangLucHao) {
         Column(Modifier.width(48.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Canvas(Modifier.width(48.dp).height(10.dp)) { veHao(h.duong, h.dong, 0f, size.height, mau.onSurface, SonMai.vang) }
             val vai = if (h.viTri == b.the) "Thế" else if (h.viTri == b.ung) "Ứng" else null
-            if (vai != null) Text(vai, color = mau.primary, style = nho, fontWeight = FontWeight.Bold)
+            if (vai != null) OThuatNgu(vai, nho.copy(fontWeight = FontWeight.Bold), mau.primary)
         }
         Column(Modifier.weight(1f)) {
-            Text(h.lucThan.ten, style = MaterialTheme.typography.titleMedium)
+            OThuatNgu(h.lucThan.ten, MaterialTheme.typography.titleMedium)
             Text("${h.canChi}, ${h.hanh.ten}", style = nho)
         }
         Column(Modifier.weight(1f)) {
-            Text(h.lucThu.ten, style = nho)
-            val sucLuc = listOfNotNull(h.vuongSuy.ten, "nguyệt phá".takeIf { h.nguyetPha }, "không".takeIf { h.tuanKhong })
-            Text(sucLuc.joinToString(", "), style = nho, color = mau.onSurfaceVariant)
+            OThuatNgu(h.lucThu.ten, nho)
+            OThuatNgu(h.vuongSuy.ten, nho, mau.onSurfaceVariant)
+            if (h.nguyetPha) OThuatNgu("nguyệt phá", nho, mau.onSurfaceVariant)
+            if (h.tuanKhong) OThuatNgu("tuần không", nho, mau.onSurfaceVariant)
         }
         Column(Modifier.width(84.dp)) {
             h.bien?.let {

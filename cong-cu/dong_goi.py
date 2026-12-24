@@ -89,6 +89,22 @@ def doc_bai_hoc():
     return kq
 
 
+def doc_thuat_ngu(bai):
+    """Thuật ngữ chạm được ở màn hình kết quả: tên, các cách viết, lời giải, bài liên quan."""
+    kq, da, ma = [], set(), {b['id'] for b in bai}
+    for d in (NG / 'thuat-ngu.txt').read_text('utf-8').splitlines():
+        if not d.strip() or d.startswith('#'): continue
+        o = [x.strip() for x in d.split('|')]
+        can(len(o) == 3 and all(o), f'thuật ngữ sai mẫu: {d}')
+        if len(o) != 3: continue
+        viet = [x.strip() for x in o[0].split(';')]
+        can(o[2] in ma, f'thuật ngữ {viet[0]}: không có bài {o[2]}')
+        can(not da & set(viet), f'thuật ngữ {viet[0]} bị trùng')
+        da |= set(viet)
+        kq.append(dict(ten=viet[0], cachViet=viet, nghia=o[1], bai=o[2]))
+    return kq
+
+
 def bang_tra():
     """Các bảng tra dùng chung cho Mai Hoa và Lục Hào."""
     cap = lambda s: [x.split() for x in s.split(',')]
@@ -171,16 +187,17 @@ def ghi_xem_thu(que, bai):
 def chay():
     que, bai = gop_que(), doc_bai_hoc()
     mau = kiem_vi_du(que) if len(que) == 64 else []
+    thuat_ngu = doc_thuat_ngu(bai)
     kiem_van_ban(que, bai)
     if LOI:
         print('\n'.join(LOI)); sys.exit(f'{len(LOI)} lỗi, chưa ghi file nào')
     ghi('que-muc-luc.json', [{k: q[k] for k in ('so', 'ten', 'tenDayDu', 'chuHan', 'kyHieu', 'hao', 'loai', 'cauNho')} for q in que])
     for q in que: ghi(f"que/{q['so']:02d}.json", q)
-    ghi('bai-hoc.json', bai); ghi('bang-tra.json', bang_tra())
+    ghi('bai-hoc.json', bai); ghi('bang-tra.json', bang_tra()); ghi('thuat-ngu.json', thuat_ngu)
     (GOC / 'noi-dung/mau-kiem-thu.json').write_text(json.dumps(mau, ensure_ascii=False, indent=1), 'utf-8')
     (GOC / 'noi-dung/mau-luc-hao.json').write_text(json.dumps(mau_doi_chieu(), ensure_ascii=False, separators=(',', ':')), 'utf-8')
     ghi_xem_thu(que, bai)
-    print(f"Đạt: {len(que)} quẻ, {len(bai)} bài, {sum(len(b['cauHoi']) for b in bai)} câu hỏi, {len(mau)} mẫu kiểm thử")
+    print(f"Đạt: {len(que)} quẻ, {len(bai)} bài, {sum(len(b['cauHoi']) for b in bai)} câu hỏi, {len(thuat_ngu)} thuật ngữ, {len(mau)} mẫu kiểm thử")
 
 
 if __name__ == '__main__':

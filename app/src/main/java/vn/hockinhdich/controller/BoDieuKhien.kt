@@ -12,6 +12,7 @@ class BoDieuKhien(kho: KhoNoiDung, thuMuc: File) {
     val dieuHuong = DieuHuong()
     val gieoQue = GieoQueController(khoNhatKy, moKetQua = { dieuHuong.mo(Man.KetQua(it)) })
     val ketQua = KetQuaController(kho, khoNhatKy)
+    val thuatNgu = ThuatNguController(kho)
     val traCuu = TraCuuController(kho)
     val hoc = HocController(kho, KhoTienDo(File(thuMuc, "tien-do.json")))
     val nhatKy = NhatKyController(kho, khoNhatKy)

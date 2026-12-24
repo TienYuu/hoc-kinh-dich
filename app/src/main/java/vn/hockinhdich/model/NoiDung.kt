@@ -29,6 +29,11 @@ data class BaiHoc(
 class KhoNoiDung(private val doc: (String) -> String) {
     val mucLuc: List<QueTomTat> by lazy { JSONArray(doc("que-muc-luc.json")).doiTuong().map(::docTomTat) }
     val baiHoc: List<BaiHoc> by lazy { JSONArray(doc("bai-hoc.json")).doiTuong().map(::docBai) }
+    val thuatNgu: List<ThuatNgu> by lazy {
+        JSONArray(doc("thuat-ngu.json")).doiTuong().map {
+            ThuatNgu(it.getString("ten"), it.getJSONArray("cachViet").chuoi(), it.getString("nghia"), it.getString("bai"))
+        }
+    }
     private val theoHao by lazy { mucLuc.associateBy { it.hao } }
     private val daDoc = HashMap<Int, QueDayDu>()
 

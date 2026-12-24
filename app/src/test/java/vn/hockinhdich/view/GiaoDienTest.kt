@@ -11,6 +11,7 @@ import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performFirstLinkClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
 import java.io.File
@@ -67,6 +68,23 @@ class GiaoDienTest {
         r.onAllNodesWithText("Xóa").onFirst().performClick() // mục mới nhất ở trên cùng
         r.onNodeWithText("Đã xóa một lượt gieo").assertIsDisplayed()
         bam("Hoàn tác"); r.onNodeWithText("Khoản tiền này có thu được không?").assertIsDisplayed()
+    }
+
+    @Test
+    fun `cham thuat ngu roi doc bai va quay lai dung cho`() {
+        for (i in 1..6) bamCuon("Tung lần $i trong 6")
+        bamCuon("Xem lời luận")
+        r.onNodeWithText("Bảng Lục Hào").performScrollTo()
+        r.onAllNodesWithText("Bạch Hổ").onFirst().performScrollTo().performClick()
+        r.onNodeWithText("mạnh bạo", substring = true).assertIsDisplayed()
+        bam("Đọc bài: Lục thú")
+        r.onNodeWithText("Bắt đầu từ hào 1", substring = true).assertIsDisplayed()
+        bam("← Quay lại")
+        r.onAllNodesWithText("Bạch Hổ").onFirst().assertIsDisplayed()
+        // Từ nằm giữa câu: chạm vào liên kết trong đoạn chữ
+        r.onNodeWithText("Dụng thần là Thế", substring = true).performScrollTo().performFirstLinkClick()
+        r.onNodeWithText("Đọc bài: Chọn dụng thần").assertIsDisplayed()
+        chup("thuat-ngu")
     }
 
     @Test
