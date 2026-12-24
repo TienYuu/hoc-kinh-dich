@@ -59,9 +59,13 @@ class GiaoDienTest {
         chup("gieo-5")
         bamCuon("2")
         bamCuon("Xem lời luận")
-        r.onNodeWithText("60. Thủy Trạch Tiết").assertIsDisplayed()
-        r.onNodeWithText("3. Thủy Lôi Truân").assertIsDisplayed()
+        // Hai thẻ bài ở đầu trang: bản quái và quẻ biến, đều có tranh
+        r.onNodeWithText("Thủy Trạch Tiết").assertIsDisplayed()
+        r.onNodeWithText("Thủy Lôi Truân").assertIsDisplayed()
+        r.onNodeWithContentDescription("Đầm nước có bờ đá giữ", substring = true).assertIsDisplayed()
+        r.onNodeWithContentDescription("Mầm cây đội đất nhú lên", substring = true).assertIsDisplayed()
         chup("ket-qua-1")
+        r.onNodeWithText("Hai thẻ nói gì").assertExists(); r.onNodeWithText("Quẻ biến, hướng đi tới", substring = true).performScrollTo(); chup("ket-qua-the")
         r.onNodeWithText("Lời cần đọc").performScrollTo(); chup("ket-qua-2")
         r.onNodeWithText("Bảng Lục Hào").performScrollTo(); chup("ket-qua-3")
         r.onNode(hasSetTextAction()).performScrollTo().performTextInput("Đoán là được")
@@ -73,6 +77,15 @@ class GiaoDienTest {
         r.onAllNodesWithText("Xóa").onFirst().performClick() // mục mới nhất ở trên cùng
         r.onNodeWithText("Đã xóa một lượt gieo").assertIsDisplayed()
         bam("Hoàn tác"); r.onNodeWithText("Khoản tiền này có thu được không?").assertIsDisplayed()
+    }
+
+    @Test
+    fun `khong co hao dong thi chi mot the`() {
+        bamCuon("Tôi tung xu thật")
+        for (n in listOf("1", "1", "2", "2", "1", "2")) bamCuon(n)
+        bamCuon("Xem lời luận")
+        r.onNodeWithText("Không có hào động, nên không có quẻ biến.").assertIsDisplayed()
+        r.onNodeWithText("Thẻ bài nói gì").assertExists(); chup("mot-the")
     }
 
     /** Quẻ khuyên dừng: phần tính và lời quẻ phải được ghép thành một ý. */
@@ -118,7 +131,7 @@ class GiaoDienTest {
         r.onNode(hasText("Số thứ nhất")).performScrollTo().performTextInput("14")
         r.onNode(hasText("Số thứ hai")).performTextInput("21")
         bamCuon("Lập quẻ")
-        r.onNodeWithText("48. Thủy Phong Tỉnh").assertIsDisplayed()
+        r.onNodeWithText("Thủy Phong Tỉnh").assertIsDisplayed()
         chup("mai-hoa")
         r.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
         bamCuon("Mai Hoa theo giờ"); chup("mai-hoa-gio")
@@ -135,7 +148,7 @@ class GiaoDienTest {
         bamCuon("Quẻ đảo: Phong Thủy Hoán")
         r.onNodeWithText("59. Phong Thủy Hoán").assertIsDisplayed()
         bam("Bài học"); chup("bai-hoc")
-        bam("Ôn tập 64 quẻ"); bam("Xem đáp án"); chup("on-tap"); bam("Đã nhớ")
+        bam("Ôn tập 64 quẻ"); chup("on-tap-hoi"); bam("Xem đáp án"); chup("on-tap"); bam("Đã nhớ")
         r.onNodeWithText("Còn 7 thẻ").assertIsDisplayed()
         bam("← Quay lại"); bam("Âm và dương"); chup("doc-bai")
         bamCuon("Hào âm"); chup("cau-hoi")
@@ -186,8 +199,8 @@ class GiaoDienTest {
         bam("Bài học")
         val ten = "Nhớ 64 quẻ: ghép hai hình thành một cảnh"
         r.onNode(hasScrollToNodeAction()).performScrollToNode(hasText(ten)); bam(ten)
-        r.onNodeWithText("60. Thủy Trạch Tiết").performScrollTo(); chup("nho-que")
-        bam("60. Thủy Trạch Tiết")
+        r.onNodeWithText("Thủy Trạch Tiết").performScrollTo(); chup("nho-que")
+        bam("Thủy Trạch Tiết")
         r.onNodeWithText("Biết giới hạn", substring = true).assertIsDisplayed()
     }
 }

@@ -52,7 +52,7 @@ fun GiaoDien(u: BoDieuKhien) {
         Box(Modifier.padding(le).consumeWindowInsets(le)) {
             val moQue = { so: Int -> d.mo(Man.ChiTietQue(so)) }
             val moBai = { id: String -> d.mo(Man.DocBai(id)) }
-            CompositionLocalProvider(LocalThuatNgu provides u.thuatNgu) {
+            CompositionLocalProvider(LocalThuatNgu provides u.thuatNgu, LocalTranh provides u.traCuu::tranh) {
                 KhungThuatNgu(u.thuatNgu, moBai)
                 // Mỗi màn hình giữ vị trí cuộn riêng, nên đọc bài xong quay lại vẫn đúng chỗ đang xem.
                 giuCho.SaveableStateProvider("${d.tab}/${d.man}") {

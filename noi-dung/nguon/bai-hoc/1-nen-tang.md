@@ -350,7 +350,7 @@ Không cần học thuộc 64 hình. Bạn chỉ cần nhớ **tám hình**, r�
 - **Đại Quá:** bốn vạch liền nặng ở giữa, hai đầu yếu, giống cây đòn nóc bị oằn.
 - **Tiểu Quá:** hai vạch liền ở giữa là thân, vạch đứt hai bên là cánh, giống con chim đang bay.
 !tranh 27,21,28,62
-Trong trang 64 quẻ, mỗi quẻ có một tranh vẽ theo cảnh hoặc theo lời của quẻ. Hãy tự hình dung trước, rồi mở tranh ra so.
+Trong trang 64 quẻ, mỗi quẻ có một thẻ bài, tranh trên thẻ vẽ theo cảnh hoặc theo lời của quẻ. Hãy tự hình dung trước, rồi mở thẻ ra so.
 ? Chữ Lôi trong tên quẻ chỉ hình gì?
 - Gió
 + Sấm

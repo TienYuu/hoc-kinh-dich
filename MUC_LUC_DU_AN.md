@@ -15,6 +15,7 @@
 - [x] Tranh minh họa tượng của 64 quẻ, kiểu nét mảnh
 - [x] Bài đọc trang kết quả, sáu ví dụ luận trọn vẹn, hai bài cách nhớ 64 quẻ
 - [x] Quiz theo chủ đề, câu hỏi sinh mới mỗi lần
+- [x] Tranh thành thẻ bài, hiện ở đầu trang kết quả, trang 64 quẻ, bài học, ôn tập và quiz
 - [ ] Người dùng chạy thử trên điện thoại và góp ý
 
 ## Lệnh thường dùng
@@ -47,6 +48,8 @@ Chiều gọi: View gửi thao tác cho Controller, Controller gọi Model, rồ
 **Bản web:** module `web/` biên dịch lại nguyên mã `model`, `controller`, `view` của app bằng Compose Multiplatform. Các lớp `java.*`, `org.json` mà app dùng được thay bằng bản nhỏ trong `web/src/webMain/kotlin/thay-the/`. Khi Model dùng thêm hàm mới của `java.*` thì phải bổ sung ở đó. `MainActivity` và `UngDung` chỉ có trên Android. Thêm chữ Hán mới vào nội dung thì phải tạo lại phông `han_600.ttf`.
 
 **Đường đi của một lần gieo:** `ManGieoQue` gọi `GieoQueController`, lưu `LuotGieo` vào `KhoNhatKy`, rồi `KetQuaController` nhờ `TinhKetQua` tính lại từ lượt đã lưu bằng `LucHao` và `LuanLucHao` (hoặc `MaiHoa` và `LuanMaiHoa`), và `ManKetQua` hiển thị. Bài ví dụ trong phần học cũng đi qua `TinhKetQua`, nên bảng và lời luận trong bài luôn khớp với app.
+
+**Thẻ bài:** `TheBai` vẽ khung, số, chữ Hán, tranh, hình quẻ và tên; ba cỡ khai ở `CoThe`. Tranh lấy qua `LocalTranh`, do `GiaoDien` nối vào `TraCuuController.tranh`. Màu trên thẻ cố định, không đổi theo chế độ tối.
 
 **Quiz:** `SinhCauHoi` chọn dạng câu theo chủ đề, `DangCauHoi` tạo từng câu từ dữ liệu quẻ và quy tắc tính, `QuizController` giữ bộ câu đang làm và chấm điểm. Thêm dạng mới thì viết một hàm ở `DangCauHoi` rồi khai trong `SinhCauHoi.cacDang`. Mã bài trong câu hỏi (ví dụ `luc-hao-06`) là số thứ tự bài, nên bài mới phải thêm ở cuối nhóm.
 
@@ -135,22 +138,21 @@ Màn hình gieo quẻ: câu hỏi, việc, cách gieo, từng lần tung xu; xon
 - 83: `· fun xemKetQua()`
 - 87: `· fun lapMaiHoa()`
 
-### `app/src/main/java/vn/hockinhdich/controller/HocController.kt` (88 dòng)
+### `app/src/main/java/vn/hockinhdich/controller/HocController.kt` (86 dòng)
 Bài học và ôn tập: danh sách bài, câu hỏi, ví dụ kèm lời giải, thẻ ghi nhớ 64 quẻ.
-- 15: `class HocController( private val kho: KhoNoiDung, private val tienDo: KhoTienDo, private val tinhKetQua: TinhKetQua, private val homNay: () -> LocalDate = LocalDate::now, )`
-- 30: `· fun bai(id: String): BaiHoc = kho.bai(id)`
-- 32: `· fun baiSau(id: String): BaiHoc? = kho.baiHoc.getOrNull(kho.baiHoc.indexOfFirst)`
-- 34: `· fun luaChon(id: String, cau: Int): Int? = daChon["$id/$cau"]`
-- 37: `· fun traLoi(id: String, cau: Int, phuongAn: Int)`
-- 49: `· fun viDu(id: String): KetQua? = viDu.getOrPut(id)`
-- 51: `· fun daMoLoiGiai(id: String): Boolean`
-- 53: `· fun moLoiGiai(id: String)`
-- 57: `· fun tomTat(so: Int): QueTomTat = kho.tomTat(so)`
-- 67: `· fun tranh(so: Int): Tranh? = kho.tranh(so)`
-- 69: `· fun soTheCanOn(): Int = tienDo.canOn(homNay()).size`
-- 71: `· fun batDauOn()`
-- 76: `· fun lat()`
-- 81: `· fun danhGia(nho: Boolean)`
+- 14: `class HocController( private val kho: KhoNoiDung, private val tienDo: KhoTienDo, private val tinhKetQua: TinhKetQua, private val homNay: () -> LocalDate = LocalDate::now, )`
+- 29: `· fun bai(id: String): BaiHoc = kho.bai(id)`
+- 31: `· fun baiSau(id: String): BaiHoc? = kho.baiHoc.getOrNull(kho.baiHoc.indexOfFirst)`
+- 33: `· fun luaChon(id: String, cau: Int): Int? = daChon["$id/$cau"]`
+- 36: `· fun traLoi(id: String, cau: Int, phuongAn: Int)`
+- 48: `· fun viDu(id: String): KetQua? = viDu.getOrPut(id)`
+- 50: `· fun daMoLoiGiai(id: String): Boolean`
+- 52: `· fun moLoiGiai(id: String)`
+- 56: `· fun tomTat(so: Int): QueTomTat = kho.tomTat(so)`
+- 67: `· fun soTheCanOn(): Int = tienDo.canOn(homNay()).size`
+- 69: `· fun batDauOn()`
+- 74: `· fun lat()`
+- 79: `· fun danhGia(nho: Boolean)`
 
 ### `app/src/main/java/vn/hockinhdich/controller/KetQuaController.kt` (45 dòng)
 Màn hình kết quả: mở lượt gieo đã lưu, đổi dụng thần, ghi chú.
@@ -170,16 +172,15 @@ Màn hình nhật ký: danh sách lượt gieo, xóa có hoàn tác.
 - 34: `· fun hoanTac()`
 - 40: `· fun boHoanTac()`
 
-### `app/src/main/java/vn/hockinhdich/controller/QuizController.kt` (89 dòng)
+### `app/src/main/java/vn/hockinhdich/controller/QuizController.kt` (87 dòng)
 Quiz: chọn chủ đề và số câu, trả lời từng câu, chấm điểm, làm lại câu sai.
-- 40: `· fun diemCua(c: ChuDeQuiz): DiemQuiz? = diem[c]`
-- 41: `· fun tranh(so: Int): Tranh? = kho.tranh(so)`
-- 42: `· fun tenBai(id: String): String = kho.bai(id).tieuDe`
-- 44: `· fun batDau(c: ChuDeQuiz)`
-- 49: `· fun lamLaiCauSai()`
-- 62: `· fun chon(phuongAn: Int)`
-- 69: `· fun tiep()`
-- 79: `· fun doiChuDe()`
+- 39: `· fun diemCua(c: ChuDeQuiz): DiemQuiz? = diem[c]`
+- 40: `· fun tenBai(id: String): String = kho.bai(id).tieuDe`
+- 42: `· fun batDau(c: ChuDeQuiz)`
+- 47: `· fun lamLaiCauSai()`
+- 60: `· fun chon(phuongAn: Int)`
+- 67: `· fun tiep()`
+- 77: `· fun doiChuDe()`
 
 ### `app/src/main/java/vn/hockinhdich/controller/ThuatNguController.kt` (30 dòng)
 Giải thích thuật ngữ: tìm từ trong câu, giữ từ đang mở và bài học liên quan.
@@ -189,11 +190,11 @@ Giải thích thuật ngữ: tìm từ trong câu, giữ từ đang mở và bà
 - 25: `· fun dong()`
 - 29: `· fun tenBai(t: ThuatNgu): String = kho.bai(t.idBai).tieuDe`
 
-### `app/src/main/java/vn/hockinhdich/controller/TinhKetQua.kt` (61 dòng)
+### `app/src/main/java/vn/hockinhdich/controller/TinhKetQua.kt` (60 dòng)
 Từ một lượt gieo, tính quẻ, lời cần đọc và lời luận; dùng cho màn hình kết quả và bài học có ví dụ.
-- 23: `data class LoiDaChon(val tieuDe: String, val chinh: Boolean, val loi: DoanLoi)`
-- 26: `data class KetQua( val luot: LuotGieo, val thoiDiem: ThoiDiem, val ban: QueDayDu, val bien: QueDayDu?, val ho: QueTomTat, val cacLoi: List<LoiDaChon>, val goiY: String, val bang: BangLucHao?, val maiHoa: QueMaiHoa?, val luan: KetLuan, val tongHop: String, val tranh: Tranh?, )`
-- 33: `· fun tinh(l: LuotGieo): KetQua`
+- 22: `data class LoiDaChon(val tieuDe: String, val chinh: Boolean, val loi: DoanLoi)`
+- 25: `data class KetQua( val luot: LuotGieo, val thoiDiem: ThoiDiem, val ban: QueDayDu, val bien: QueDayDu?, val ho: QueTomTat, val cacLoi: List<LoiDaChon>, val goiY: String, val bang: BangLucHao?, val maiHoa: QueMaiHoa?, val luan: KetLuan, val tongHop: String, )`
+- 32: `· fun tinh(l: LuotGieo): KetQua`
 
 ### `app/src/main/java/vn/hockinhdich/controller/TraCuuController.kt` (33 dòng)
 Màn hình tra cứu 64 quẻ: tìm không dấu theo tên, số, chữ Hán hoặc câu nhớ.
@@ -444,52 +445,62 @@ Danh sách lý do của lời luận, chia theo nhóm, có điểm từng dòng 
 - 12: `class MainActivity : ComponentActivity()`
 - 15: `· override fun onCreate(savedInstanceState: Bundle?)`
 
-### `app/src/main/java/vn/hockinhdich/view/ManBaiHoc.kt` (106 dòng)
+### `app/src/main/java/vn/hockinhdich/view/ManBaiHoc.kt` (95 dòng)
 Tab Bài học: danh sách bài theo nhóm, lối vào ôn tập và quiz; màn hình thẻ ghi nhớ.
-- 32: `fun ManBaiHoc(c: HocController, quiz: QuizController, cuon: LazyListState, moBai: (String) -> Unit, moOnTap: () -> Unit, moQuiz: () -> Unit)`
-- 75: `fun ManOnTap(c: HocController, quayLai: () -> Unit)`
+- 29: `fun ManBaiHoc(c: HocController, quiz: QuizController, cuon: LazyListState, moBai: (String) -> Unit, moOnTap: () -> Unit, moQuiz: () -> Unit)`
+- 72: `fun ManOnTap(c: HocController, quayLai: () -> Unit)`
 
-### `app/src/main/java/vn/hockinhdich/view/ManDocBai.kt` (138 dòng)
+### `app/src/main/java/vn/hockinhdich/view/ManDocBai.kt` (125 dòng)
 Trang đọc một bài: văn bản, bảng quẻ mẫu, tranh, câu hỏi và lời giải mở sau.
-- 32: `fun ManDocBai(c: HocController, id: String, quayLai: () -> Unit, moBai: (String) -> Unit, moQue: (Int) -> Unit)`
-- 122: `fun CauHoiView(h: CauHoi, chon: Int?, bam: (Int) -> Unit)`
+- 30: `fun ManDocBai(c: HocController, id: String, quayLai: () -> Unit, moBai: (String) -> Unit, moQue: (Int) -> Unit)`
+- 109: `fun CauHoiView(h: CauHoi, chon: Int?, bam: (Int) -> Unit)`
 
 ### `app/src/main/java/vn/hockinhdich/view/ManGieoQue.kt` (205 dòng)
 Màn hình gieo quẻ: nhập câu hỏi, chọn việc và cách gieo, tung ba đồng xu hoặc lập Mai Hoa.
 - 55: `fun ManGieoQue(c: GieoQueController)`
 
-### `app/src/main/java/vn/hockinhdich/view/ManKetQua.kt` (186 dòng)
+### `app/src/main/java/vn/hockinhdich/view/ManKetQua.kt` (194 dòng)
 Màn hình kết quả: kết luận trước, rồi lý do, lời cần đọc, bảng Lục Hào hoặc Thể Dụng, ghi chú.
 - 42: `internal val dinhDangLuc: DateTimeFormatter = DateTimeFormatter.ofPattern("HH:mm, d/M/yyyy")`
 - 45: `fun ManKetQua(c: KetQuaController, id: Long, quayLai: () -> Unit, moQue: (Int) -> Unit, moBai: (String) -> Unit)`
-- 92: `internal fun HinhVaTen(nhan: String, q: QueTomTat, dong: List<Int>, modifier: Modifier, moQue: (Int) -> Unit, rong: Dp = 104.dp)`
+- 95: `internal fun RowScope.TheCoNhan(nhan: String, q: QueTomTat, co: CoThe, moQue: (Int) -> Unit, dong: List<Int> = emptyList())`
 
 ### `app/src/main/java/vn/hockinhdich/view/ManNhatKy.kt` (64 dòng)
 Nhật ký các lần gieo: xem lại, xóa, hoàn tác xóa.
 - 26: `fun ManNhatKy(c: NhatKyController, moKetQua: (Long) -> Unit, diGieo: () -> Unit)`
 
-### `app/src/main/java/vn/hockinhdich/view/ManQuiz.kt` (121 dòng)
+### `app/src/main/java/vn/hockinhdich/view/ManQuiz.kt` (125 dòng)
 Quiz: màn chọn chủ đề, màn trả lời từng câu, màn điểm kèm các câu sai.
-- 34: `fun ManQuiz(c: QuizController, quayLai: () -> Unit, moBai: (String) -> Unit)`
+- 32: `fun ManQuiz(c: QuizController, quayLai: () -> Unit, moBai: (String) -> Unit)`
 
-### `app/src/main/java/vn/hockinhdich/view/ManTraCuu.kt` (120 dòng)
+### `app/src/main/java/vn/hockinhdich/view/ManTraCuu.kt` (110 dòng)
 Tra cứu 64 quẻ: ô tìm, danh sách, và trang chi tiết một quẻ.
-- 31: `fun ManTraCuu(c: TraCuuController, cuon: LazyListState, moQue: (Int) -> Unit)`
-- 63: `fun ManChiTietQue(c: TraCuuController, so: Int, quayLai: () -> Unit, moQue: (Int) -> Unit)`
+- 29: `fun ManTraCuu(c: TraCuuController, cuon: LazyListState, moQue: (Int) -> Unit)`
+- 61: `fun ManChiTietQue(c: TraCuuController, so: Int, quayLai: () -> Unit, moQue: (Int) -> Unit)`
 
-### `app/src/main/java/vn/hockinhdich/view/ThanhPhan.kt` (128 dòng)
+### `app/src/main/java/vn/hockinhdich/view/ThanhPhan.kt` (127 dòng)
 Thành phần dùng chung: hình vẽ quẻ, đầu trang đỏ, dòng chọn, đoạn lời cổ, văn bản có chữ đậm.
-- 45: `fun DrawScope.veHao(duong: Boolean, dong: Boolean, y: Float, day: Float, mau: Color, mauDong: Color)`
-- 65: `fun HinhQue(hao: String, rong: Dp, mau: Color, modifier: Modifier = Modifier, dong: List<Int> = emptyList(), vachDong: Color = mau, dauDong: Color = SonMai.vang)`
-- 77: `fun DauTrang(tieuDe: String, quayLai: (() -> Unit)? = null, phu: @Composable ColumnScope.() -> Unit =)`
-- 89: `fun Muc(tieuDe: String, noiDung: @Composable ColumnScope.() -> Unit)`
-- 97: `fun DongBam(bam: () -> Unit, noiDung: @Composable RowScope.() -> Unit)`
-- 108: `fun ChuHan(chu: String, co: Int = 20, mau: Color = Color.Unspecified) =`
-- 113: `fun LoiCo(l: DoanLoi)`
-- 124: `fun chuDam(s: String): AnnotatedString`
+- 44: `fun DrawScope.veHao(duong: Boolean, dong: Boolean, y: Float, day: Float, mau: Color, mauDong: Color)`
+- 64: `fun HinhQue(hao: String, rong: Dp, mau: Color, modifier: Modifier = Modifier, dong: List<Int> = emptyList(), vachDong: Color = mau, dauDong: Color = SonMai.vang)`
+- 76: `fun DauTrang(tieuDe: String, quayLai: (() -> Unit)? = null, phu: @Composable ColumnScope.() -> Unit =)`
+- 88: `fun Muc(tieuDe: String, noiDung: @Composable ColumnScope.() -> Unit)`
+- 96: `fun DongBam(bam: () -> Unit, noiDung: @Composable RowScope.() -> Unit)`
+- 107: `fun ChuHan(chu: String, co: Int = 20, mau: Color = Color.Unspecified) =`
+- 112: `fun LoiCo(l: DoanLoi)`
+- 123: `fun chuDam(s: String): AnnotatedString`
+
+### `app/src/main/java/vn/hockinhdich/view/TheBai.kt` (87 dòng)
+Thẻ bài của một quẻ: khung sơn mài viền vàng, số quẻ, chữ Hán, tranh, hình quẻ và tên quẻ.
+- 38: `val LocalTranh = staticCompositionLocalOf<(Int) -> Tranh?>`
+- 41: `enum class CoThe(val rongNhat: Dp, val le: Dp, val vien: Dp, val bo: Dp, val hinhQue: Dp, val chuSo: Int, val chuHan: Int, val chuTen: Int)`
+- 48: `internal val MUC = Color(0xFF241012)`
+- 54: `fun KhungThe(co: CoThe, modifier: Modifier = Modifier, bam: (() -> Unit)? = null, noiDung: @Composable ColumnScope.() -> Unit)`
+- 69: `fun TheBai(q: QueTomTat, co: CoThe, modifier: Modifier = Modifier, dong: List<Int> = emptyList(), bam: (() -> Unit)? = null)`
+- 86: `fun HangThe(modifier: Modifier = Modifier, khoang: Dp = 12.dp, noiDung: @Composable RowScope.() -> Unit) =`
 
 ### `app/src/main/java/vn/hockinhdich/view/TranhView.kt` (58 dòng)
 Vẽ tranh minh họa của một quẻ bằng nét vector mảnh trên nền giấy, sắc nét ở mọi cỡ.
+- 26: `internal val GIAY = Color(0xFFFBF8F1)`
 - 41: `fun TranhView(t: Tranh, modifier: Modifier = Modifier, moTa: String = t.moTa)`
 
 ### `app/src/test/java/vn/hockinhdich/model/DoiChieuTest.kt` (84 dòng)
@@ -556,17 +567,18 @@ Kiểm việc tìm thuật ngữ trong câu và việc mọi thuật ngữ đề
 - 30: `· fun `bai lien quan co that va loi giai ngan`()`
 - 38: `· fun `cac tu kho trong loi luan deu co giai thich`()`
 
-### `app/src/test/java/vn/hockinhdich/view/GiaoDienTest.kt` (193 dòng)
+### `app/src/test/java/vn/hockinhdich/view/GiaoDienTest.kt` (206 dòng)
 Chạy app thật trên Robolectric: đi hết các màn hình, gieo quẻ, lưu nhật ký; chụp ảnh vào app/build/anh/.
 - 33: `class GiaoDienTest`
 - 52: `· fun `gieo dong xu roi xem luan va nhat ky`()`
-- 80: `· fun `Thuan Can hoi su nghiep co doan doc chung`()`
-- 95: `· fun `cham thuat ngu roi doc bai va quay lai dung cho`()`
-- 112: `· fun `app tung giup va Mai Hoa`()`
-- 130: `· fun `tra cuu va bai hoc`()`
-- 146: `· fun `bai vi du doan truoc roi mo loi giai`()`
-- 165: `· fun `quiz tu chon chu de den bang diem`()`
-- 185: `· fun `bai nho que co tranh va mo duoc que`()`
+- 83: `· fun `khong co hao dong thi chi mot the`()`
+- 93: `· fun `Thuan Can hoi su nghiep co doan doc chung`()`
+- 108: `· fun `cham thuat ngu roi doc bai va quay lai dung cho`()`
+- 125: `· fun `app tung giup va Mai Hoa`()`
+- 143: `· fun `tra cuu va bai hoc`()`
+- 159: `· fun `bai vi du doan truoc roi mo loi giai`()`
+- 178: `· fun `quiz tu chon chu de den bang diem`()`
+- 198: `· fun `bai nho que co tranh va mo duoc que`()`
 
 ### `cong-cu/dong_goi.py` (254 dòng)
 Gộp nội dung nguồn thành JSON cho app và kiểm tra. Chạy: python3 cong-cu/dong_goi.py

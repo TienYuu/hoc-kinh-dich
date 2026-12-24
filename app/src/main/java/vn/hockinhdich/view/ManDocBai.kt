@@ -6,6 +6,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
@@ -18,10 +19,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.remember
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import vn.hockinhdich.controller.HocController
@@ -79,11 +77,11 @@ private fun BangViDu(k: KetQua, moQue: (Int) -> Unit) {
             "${k.luot.cach.ten}, ${k.luot.luc.format(dinhDangLuc)}. Ngày ${t.canChiNgay}, tháng ${t.chiThangTiet.ten}.",
             Modifier.padding(bottom = 8.dp), color = SonMai.chu, style = MaterialTheme.typography.bodyMedium,
         )
-        Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(12.dp)) {
-            val rong = if (k.maiHoa == null) 104.dp else 76.dp
-            HinhVaTen("Bản quái", k.ban.tomTat, k.luot.dong, Modifier.weight(1f), moQue, rong)
-            if (k.maiHoa != null) HinhVaTen("Quẻ hỗ", k.ho, emptyList(), Modifier.weight(1f), moQue, rong)
-            k.bien?.let { HinhVaTen("Quẻ biến", it.tomTat, emptyList(), Modifier.weight(1f), moQue, rong) }
+        val co = if (k.maiHoa == null) CoThe.VUA else CoThe.NHO
+        HangThe(khoang = if (co == CoThe.VUA) 12.dp else 8.dp) {
+            TheCoNhan("Bản quái", k.ban.tomTat, co, moQue, k.luot.dong)
+            if (k.maiHoa != null) TheCoNhan("Quẻ hỗ", k.ho, co, moQue)
+            k.bien?.let { TheCoNhan("Quẻ biến", it.tomTat, co, moQue) }
         }
     }
     k.bang?.let { BangLucHaoView(it) }
@@ -102,18 +100,7 @@ private fun LuanViDu(k: KetQua) {
 @Composable
 private fun LuoiTranh(c: HocController, cacQue: List<Int>, moQue: (Int) -> Unit) {
     cacQue.chunked(2).forEach { hang ->
-        Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(12.dp)) {
-            hang.forEach { so ->
-                val q = c.tomTat(so)
-                Column(Modifier.weight(1f).clickable { moQue(so) }.padding(bottom = 8.dp), Arrangement.spacedBy(8.dp)) {
-                    remember(so) { c.tranh(so) }?.let { TranhView(it, Modifier.clip(RoundedCornerShape(8.dp))) }
-                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
-                        HinhQue(q.hao, 30.dp, MaterialTheme.colorScheme.primary)
-                        Text("$so. ${q.tenDayDu}", style = MaterialTheme.typography.titleMedium)
-                    }
-                }
-            }
-        }
+        HangThe { hang.forEach { so -> TheBai(c.tomTat(so), CoThe.VUA, Modifier.weight(1f).fillMaxHeight()) { moQue(so) } } }
     }
 }
 

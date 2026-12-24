@@ -2,15 +2,14 @@
 package vn.hockinhdich.view
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.FilterChip
@@ -24,7 +23,6 @@ import androidx.compose.runtime.key
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.unit.dp
 import vn.hockinhdich.controller.QuizController
 import vn.hockinhdich.model.CauQuiz
@@ -77,7 +75,7 @@ private fun DangHoi(c: QuizController, quayLai: () -> Unit, moBai: (String) -> U
     val chon = c.daChon
     DauTrang("Câu ${c.viTri + 1} trong ${c.bo.size}", quayLai) { Text("${c.chuDe?.ten}. Đúng ${c.soDung} câu.", color = SonMai.chu) }
     Column(Modifier.fillMaxWidth().padding(16.dp), Arrangement.spacedBy(16.dp)) {
-        HinhCuaCau(c, q)
+        HinhCuaCau(q)
         CauHoiView(q.cau, chon, c::chon)
         if (chon != null) {
             Button(c::tiep, Modifier.fillMaxWidth().heightIn(min = 56.dp)) { Text(if (c.viTri + 1 < c.bo.size) "Câu tiếp" else "Xem điểm") }
@@ -88,9 +86,15 @@ private fun DangHoi(c: QuizController, quayLai: () -> Unit, moBai: (String) -> U
 }
 
 @Composable
-private fun HinhCuaCau(c: QuizController, q: CauQuiz) {
+private fun HinhCuaCau(q: CauQuiz) {
     q.hao?.let { HinhQue(it, 128.dp, MaterialTheme.colorScheme.primary, dong = q.dong) }
-    q.tranh?.let { so -> remember(so) { c.tranh(so) }?.let { TranhView(it, Modifier.widthIn(max = 420.dp).clip(RoundedCornerShape(12.dp)), "Tranh của quẻ cần đoán") } }
+    val lay = LocalTranh.current
+    q.tranh?.let { so ->
+        // Thẻ che số, chữ Hán và tên quẻ, vì đó là đáp án.
+        Box(Modifier.fillMaxWidth(), Alignment.TopCenter) {
+            KhungThe(CoThe.LON) { remember(so) { lay(so) }?.let { TranhView(it, moTa = "Tranh của quẻ cần đoán") } }
+        }
+    }
 }
 
 @Composable

@@ -7,11 +7,14 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
@@ -24,9 +27,6 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.RectangleShape
-import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import java.time.format.DateTimeFormatter
 import vn.hockinhdich.controller.KetQua
@@ -50,7 +50,9 @@ fun ManKetQua(c: KetQuaController, id: Long, quayLai: () -> Unit, moQue: (Int) -
     }
     Column(Modifier.fillMaxSize().imePadding().verticalScroll(rememberScrollState())) {
         DauKetQua(k, quayLai, moQue)
-        KetLuanVaLyDo(k, moBai)
+        KetLuan(k, moBai)
+        CanhTrenThe(k)
+        Muc("Vì sao luận như vậy") { LyDoView(k.luan, k.luot.viec) }
         if (k.bang != null) ChonDungThan(c, k)
         CanDoc(k)
         k.bang?.let { Muc("Bảng Lục Hào") { BangLucHaoView(it) } }
@@ -80,27 +82,37 @@ private fun DauKetQua(k: KetQua, quayLai: () -> Unit, moQue: (Int) -> Unit) {
             "${l.cach.ten}, ${l.luc.format(dinhDangLuc)}. Ngày ${t.canChiNgay}, tháng ${t.chiThangTiet.ten}.",
             Modifier.padding(top = 4.dp, bottom = 16.dp), color = SonMai.chu, style = MaterialTheme.typography.bodyMedium,
         )
-        Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(16.dp)) {
-            HinhVaTen("Bản quái", k.ban.tomTat, l.dong, Modifier.weight(1f), moQue)
-            if (k.bien != null) HinhVaTen("Quẻ biến", k.bien.tomTat, emptyList(), Modifier.weight(1f), moQue)
+        HangThe {
+            TheCoNhan("Bản quái", k.ban.tomTat, CoThe.VUA, moQue, l.dong)
+            if (k.bien != null) TheCoNhan("Quẻ biến", k.bien.tomTat, CoThe.VUA, moQue)
             else Text("Không có hào động, nên không có quẻ biến.", Modifier.weight(1f), color = SonMai.chu, style = MaterialTheme.typography.bodyMedium)
         }
     }
 }
 
+/** Một thẻ trong [HangThe] trên nền đỏ, phía trên ghi vai của quẻ. Chạm vào thẻ thì mở trang quẻ. */
 @Composable
-internal fun HinhVaTen(nhan: String, q: QueTomTat, dong: List<Int>, modifier: Modifier, moQue: (Int) -> Unit, rong: Dp = 104.dp) {
-    Column(modifier, Arrangement.spacedBy(6.dp)) {
+internal fun RowScope.TheCoNhan(nhan: String, q: QueTomTat, co: CoThe, moQue: (Int) -> Unit, dong: List<Int> = emptyList()) {
+    Column(Modifier.weight(1f).widthIn(max = co.rongNhat).fillMaxHeight(), Arrangement.spacedBy(6.dp)) {
         OThuatNgu(nhan, MaterialTheme.typography.bodyMedium, SonMai.chu)
-        HinhQue(q.hao, rong, SonMai.chu, dong = dong, vachDong = SonMai.vang, dauDong = SonMai.nen)
-        TextButton({ moQue(q.so) }, shape = RectangleShape, contentPadding = PaddingValues(0.dp)) {
-            Text("${q.so}. ${q.tenDayDu}", color = SonMai.vang, style = MaterialTheme.typography.titleMedium)
+        TheBai(q, co, Modifier.weight(1f), dong) { moQue(q.so) }
+    }
+}
+
+/** Kể lại cảnh vẽ trên từng thẻ và ý của quẻ, để nhìn thẻ là nhớ được quẻ nói gì. */
+@Composable
+private fun CanhTrenThe(k: KetQua) {
+    val lay = LocalTranh.current
+    val the = listOfNotNull("Bản quái, tình hình lúc này" to k.ban.tomTat, k.bien?.let { "Quẻ biến, hướng đi tới" to it.tomTat })
+    Muc(if (the.size > 1) "Hai thẻ nói gì" else "Thẻ bài nói gì") {
+        the.forEach { (vai, q) ->
+            Text(chuDam("**$vai: ${q.ten}.** ${lay(q.so)?.moTa.orEmpty()} Ý chính: ${q.cauNho}"), style = MaterialTheme.typography.bodyLarge)
         }
     }
 }
 
 @Composable
-private fun KetLuanVaLyDo(k: KetQua, moBai: (String) -> Unit) {
+private fun KetLuan(k: KetQua, moBai: (String) -> Unit) {
     Muc(k.luan.muc.ten) {
         val cau = listOf(k.luan.tomTat, "**Đọc chung với lời quẻ:** ${k.tongHop}", "**Thời gian:** ${k.luan.thoiGian}")
         val (tomTat, tongHop, thoiGian) = ganThuatNgu(cau)
@@ -113,9 +125,6 @@ private fun KetLuanVaLyDo(k: KetQua, moBai: (String) -> Unit) {
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         TextButton({ moBai(BAI_DOC_KET_QUA) }, contentPadding = PaddingValues(0.dp)) { Text("Xem cách đọc trang này") }
-    }
-    Muc("Vì sao luận như vậy") {
-        LyDoView(k.luan, k.luot.viec)
     }
 }
 
@@ -141,7 +150,6 @@ private fun CanDoc(k: KetQua) {
             ganThuatNgu(listOf(if (n == 0) "Không có hào động nên đọc lời quẻ." else "Có $n hào động. Theo quy tắc của Chu Hy thì đọc đoạn dưới đây${if (k.cacLoi.size > 1) ", đoạn đầu là chính" else ""}."))[0],
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
-        k.tranh?.let { TranhView(it, Modifier.clip(RoundedCornerShape(8.dp))) }
         k.cacLoi.forEach { l ->
             Column(
                 Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surfaceContainer, RoundedCornerShape(8.dp)).padding(16.dp),

@@ -5,6 +5,7 @@ Bài này đi từ trên xuống dưới một trang kết quả thật, để b
 **Phần đầu trang:**
 
 - **Dòng ngày giờ** lấy từ đồng hồ của máy lúc gieo xong, rồi đổi sang can chi: ngày Nhâm Thân, tháng Tý. Tháng tính theo tiết khí. Ngày và tháng dùng để xét hào mạnh hay yếu.
+- **Mỗi quẻ là một thẻ bài:** trên cùng là số quẻ và chữ Hán, giữa là tranh, dưới là sáu vạch và tên quẻ. Chạm vào thẻ để mở trang của quẻ ấy.
 - **Bản quái** là tình hình hiện tại. Vạch được tô màu là **hào động**, tức hào sắp đổi. Quẻ này có hào 2 động.
 - **Quẻ biến** là quẻ sau khi đổi vạch ấy, cho biết hướng đi tới.
 
@@ -14,6 +15,8 @@ Bài này đi từ trên xuống dưới một trang kết quả thật, để b
 - **Đọc chung với lời quẻ** ghép hai phần: phần tính nói việc có lực hay không, lời quẻ nói nên cư xử thế nào.
 - **Dòng mang tên việc**, ở đây là Tiền bạc, là gợi ý riêng của quẻ cho việc bạn hỏi.
 - **Thời gian** là lúc việc dễ chuyển biến, suy ra từ dụng thần. Ở đây ngày Thân hợp giữ hào Tỵ, nên chờ ngày Hợi gỡ ra.
+
+**Phần "Hai thẻ nói gì"** kể lại cảnh trong tranh và ý chính của từng quẻ. Thẻ thứ nhất là lúc này, thẻ thứ hai là hướng đi tới.
 
 **Phần "Vì sao luận như vậy"** liệt kê từng lý do. Dấu cộng là lực giúp, dấu trừ là lực cản, dấu chấm là thông tin thêm:
 !luan

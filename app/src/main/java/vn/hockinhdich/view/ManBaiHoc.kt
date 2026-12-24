@@ -13,15 +13,12 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.draw.clip
-import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
@@ -84,18 +81,10 @@ fun ManOnTap(c: HocController, quayLai: () -> Unit) {
         }
         Column(Modifier.fillMaxWidth().padding(24.dp), Arrangement.spacedBy(16.dp), Alignment.CenterHorizontally) {
             if (!c.daLat) {
-                HinhQue(q.hao, 180.dp, MaterialTheme.colorScheme.primary)
+                KhungThe(CoThe.LON) { HinhQue(q.hao, 180.dp, MUC, Modifier.padding(vertical = 40.dp)) }
                 Button(c::lat, Modifier.fillMaxWidth().heightIn(min = 56.dp)) { Text("Xem đáp án") }
             } else {
-                Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(16.dp), Alignment.CenterVertically) {
-                    HinhQue(q.hao, 72.dp, MaterialTheme.colorScheme.primary)
-                    Column(Modifier.weight(1f)) {
-                        Text("${q.so}. ${q.tenDayDu}", style = MaterialTheme.typography.titleLarge)
-                        Text(q.cauNho, style = MaterialTheme.typography.bodyLarge)
-                    }
-                    ChuHan(q.chuHan, 32)
-                }
-                remember(q.so) { c.tranh(q.so) }?.let { TranhView(it, Modifier.clip(RoundedCornerShape(12.dp))) }
+                TheBai(q, CoThe.LON)
                 Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(12.dp)) {
                     OutlinedButton({ c.danhGia(false) }, Modifier.weight(1f).heightIn(min = 56.dp)) { Text("Chưa nhớ") }
                     Button({ c.danhGia(true) }, Modifier.weight(1f).heightIn(min = 56.dp)) { Text("Đã nhớ") }

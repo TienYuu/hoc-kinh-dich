@@ -23,7 +23,7 @@ import androidx.compose.ui.semantics.semantics
 import vn.hockinhdich.model.HinhVe
 import vn.hockinhdich.model.Tranh
 
-private val GIAY = Color(0xFFFBF8F1)
+internal val GIAY = Color(0xFFFBF8F1)
 
 private fun mau(c: Char): Color = when (c) {
     'n' -> GIAY

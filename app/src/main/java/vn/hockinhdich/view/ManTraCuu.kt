@@ -1,9 +1,7 @@
 // Tra cứu 64 quẻ: ô tìm, danh sách, và trang chi tiết một quẻ.
 package vn.hockinhdich.view
 
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -65,16 +63,8 @@ fun ManChiTietQue(c: TraCuuController, so: Int, quayLai: () -> Unit, moQue: (Int
     val t = q.tomTat
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
         DauTrang("$so. ${t.tenDayDu}", quayLai) {
-            Row(Modifier.padding(top = 12.dp), Arrangement.spacedBy(20.dp), Alignment.CenterVertically) {
-                HinhQue(t.hao, 92.dp, SonMai.chu)
-                Column(Modifier.weight(1f)) {
-                    ChuHan(t.chuHan, 34, SonMai.vang)
-                    Text(t.cauNho, color = SonMai.chu, style = MaterialTheme.typography.titleMedium)
-                }
-            }
+            TheBai(t, CoThe.LON, Modifier.padding(top = 12.dp).align(Alignment.CenterHorizontally))
         }
-        val tranh = remember(so) { c.tranh(so) }
-        tranh?.let { TranhView(it) }
         Muc("Lời quẻ") {
             Text("Loại ${t.loai.lowercase()}. Từ khóa: ${q.tuKhoa.joinToString(", ")}.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             LoiCo(q.loiQue)
@@ -82,7 +72,7 @@ fun ManChiTietQue(c: TraCuuController, so: Int, quayLai: () -> Unit, moQue: (Int
         Muc("Tượng quẻ") {
             Text(q.tuongGiai, style = MaterialTheme.typography.bodyLarge)
             ChuHan(q.tuongHan)
-            tranh?.let { Text("Tranh ở trên: ${it.moTa}", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+            remember(so) { c.tranh(so) }?.let { Text("Tranh trên thẻ: ${it.moTa}", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
         }
         SauHao(q)
         Muc("Gợi ý theo từng việc") {

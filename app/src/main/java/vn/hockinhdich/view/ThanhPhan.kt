@@ -10,12 +10,11 @@ import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.RowScope
-import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
-import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.size
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -65,7 +64,7 @@ fun DrawScope.veHao(duong: Boolean, dong: Boolean, y: Float, day: Float, mau: Co
 fun HinhQue(hao: String, rong: Dp, mau: Color, modifier: Modifier = Modifier, dong: List<Int> = emptyList(), vachDong: Color = mau, dauDong: Color = SonMai.vang) {
     val moTa = "Hình quẻ, từ dưới lên: " + hao.map { if (it == '1') "dương" else "âm" }.joinToString()
     // Quẻ đơn ba vạch thấp bằng nửa quẻ sáu vạch, bề dày vạch giữ nguyên.
-    Canvas(modifier.width(rong).aspectRatio(1.05f * 6 / hao.length).semantics { contentDescription = moTa }) {
+    Canvas(modifier.size(rong, rong * hao.length / 6.3f).semantics { contentDescription = moTa }) {
         val day = size.height / (hao.length * 1.5f)
         val buoc = (size.height - day) / (hao.length - 1)
         hao.forEachIndexed { i, c -> veHao(c == '1', i + 1 in dong, size.height - day - buoc * i, day, if (i + 1 in dong) vachDong else mau, dauDong) }

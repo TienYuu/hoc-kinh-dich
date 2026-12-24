@@ -12,7 +12,6 @@ import vn.hockinhdich.model.DiemQuiz
 import vn.hockinhdich.model.KhoNoiDung
 import vn.hockinhdich.model.KhoTienDo
 import vn.hockinhdich.model.SinhCauHoi
-import vn.hockinhdich.model.Tranh
 
 class QuizController(private val kho: KhoNoiDung, private val tienDo: KhoTienDo, ngauNhien: Random = Random.Default) {
     private val sinh = SinhCauHoi(kho, ngauNhien)
@@ -38,7 +37,6 @@ class QuizController(private val kho: KhoNoiDung, private val tienDo: KhoTienDo,
     val cauSai: List<CauQuiz> get() = bo.filterIndexed { i, c -> traLoi.getOrNull(i)?.let { it != c.cau.dung } ?: false }
 
     fun diemCua(c: ChuDeQuiz): DiemQuiz? = diem[c]
-    fun tranh(so: Int): Tranh? = kho.tranh(so)
     fun tenBai(id: String): String = kho.bai(id).tieuDe
 
     fun batDau(c: ChuDeQuiz) {
