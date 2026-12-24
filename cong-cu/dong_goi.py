@@ -24,7 +24,8 @@ def doc_luan_giai():
         for d in f.read_text('utf-8').splitlines():
             if d.startswith('@'):
                 so, loai = d[1:].split(' ', 1)
-                q = kq.setdefault(int(so), {'loai': loai})
+                q = kq.setdefault(int(so), {'loai': loai, 'goiY': []})
+            elif d.startswith('- '): q['goiY'].append(d[2:].strip())
             elif d.strip():
                 k, v = d.split(': ', 1)
                 can(k not in q, f'quẻ {so} trùng khóa {k}')
@@ -54,11 +55,10 @@ def gop_que():
     lg, cach, kq = doc_luan_giai(), doc_cach(), []
     for c, h, n in zip(ct, han, ntt):
         so, g, t = c['so'], lg.get(c['so'], {}), trieu[c['so']]
-        thieu = [k for k in ('loai', 'nho', 'tu', 'loi', 'tuong', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'g', 'hoi') if not g.get(k)]
+        thieu = [k for k in ('loai', 'nho', 'tu', 'loi', 'tuong', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'trieu', 'hoi') if not g.get(k)]
         can(not thieu, f'quẻ {so} thiếu {thieu}')
         if thieu: continue
-        viec = [x.strip() for x in g['g'].split('|')]
-        can(len(viec) == len(VIEC), f'quẻ {so} có {len(viec)} gợi ý')
+        can(len(g['goiY']) == len(VIEC), f"quẻ {so} có {len(g['goiY'])} gợi ý")
         can(g['loai'] in ('Cát', 'Bình', 'Khó'), f'quẻ {so} loại lạ {g["loai"]}')
         can(c['so'] == h['so'] == n['so'], f'lệch số quẻ {so}')
         nh = {x['hao']: x for x in n['hao']}
@@ -70,7 +70,7 @@ def gop_que():
                  thoanHan=h['thoan'], tuong=dict(daiTuongHan=h['daiTuong'], giai=g['tuong']),
                  loiHao=[dict(hao=i, nhan=x['nhan'], han=x['loi'], tieuTuongHan=x['tieuTuong'], hanViet=nh[i]['dichAm'],
                               ngoTatTo=nh[i]['dichNghia'], giai=g[f'h{i}'], chieu=cach[so][1][i - 1]) for i, x in enumerate(h['hao'], 1)],
-                 trieu=dict(han=t[1], ten=t[2], nghia=t[3]), goiY=[dict(viec=a, noiDung=b) for a, b in zip(VIEC, viec)],
+                 trieu=dict(han=t[1], ten=t[2], nghia=t[3], chuyen=g['trieu']), goiY=[dict(viec=a, noiDung=b) for a, b in zip(VIEC, g['goiY'])],
                  tuHoi=g['hoi'], coTranh=(RA / f'tranh/{so:02d}.json').exists())
         if 'dụng' in nh: q['loiDung'] = dict(hanViet=nh['dụng']['dichAm'], ngoTatTo=nh['dụng']['dichNghia'], chieu='THUAN')
         # tính lại độc lập
@@ -181,7 +181,7 @@ def mau_doi_chieu():
 
 def kiem_van_ban(que, bai):
     """Bắt chữ lạ trong phần tiếng Việt tự soạn."""
-    for noi, s in [(f"quẻ {q['so']}", ' '.join([q['cauNho'], q['loiQue']['giai'], q['tuong']['giai'], q['tuHoi'], q['trieu']['nghia']] + [x['giai'] for x in q['loiHao']] + [x['noiDung'] for x in q['goiY']])) for q in que] + [(b['id'], b['noiDung']) for b in bai]:
+    for noi, s in [(f"quẻ {q['so']}", ' '.join([q['cauNho'], q['loiQue']['giai'], q['tuong']['giai'], q['tuHoi'], q['trieu']['nghia'], q['trieu']['chuyen']] + [x['giai'] for x in q['loiHao']] + [x['noiDung'] for x in q['goiY']])) for q in que] + [(b['id'], b['noiDung']) for b in bai]:
         la = set(re.findall(r'[^\w\s.,:;?!()×/+=*"\'-]', s)) - set('⚊⚋☰☱☲☳☴☵☶☷')
         if noi.startswith('quẻ'): la |= set(re.findall(r'[\u0400-\u04ff\u3400-\u9fff]', s))
         can(not la, f'{noi} có ký tự lạ {la}')

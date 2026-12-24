@@ -3,206 +3,414 @@ nho: Biết theo đúng người, đúng lúc.
 tu: theo, thích nghi, tùy thời, linh hoạt
 loi: Có đủ hanh thông và lợi, miễn là giữ chính đáng thì không lỗi. Theo mà mất mình thì không còn là Tùy.
 tuong: Sấm ẩn trong đầm. Người quân tử chiều tối thì vào nhà nghỉ. Động ở trong, vui ở ngoài, nên người khác vui lòng theo.
-h1: Việc có thay đổi, giữ chính đáng thì tốt. Ra ngoài kết giao thì có công.
-h2: Bám vào kẻ nhỏ thì mất người lớn. Không thể được cả hai.
-h3: Theo người lớn, bỏ kẻ nhỏ. Cầu thì được, nên giữ chính đáng.
-h4: Được nhiều người theo thì dễ bị nghi. Giữ lòng thành và minh bạch thì có lỗi gì.
-h5: Tin vào điều tốt lành, tốt.
-h6: Gắn bó như bị buộc lại, vua dùng lòng thành ấy tế ở Tây Sơn.
-g: Nên thuận theo tình hình | Tốt nếu chọn đúng người để theo | Hợp làm phụ tá, đổi vị trí | Theo thầy giỏi | Theo xu hướng có chọn lọc | Chiều nhau, đừng đánh mất mình | Con bắt chước cha mẹ, nên làm gương | Nghỉ đúng giờ, nhất là buổi tối | Đi theo người quen đường | Thuận theo lẽ phải thì xong | Có thể đổi chỗ ở | Lần theo dấu người cầm sau cùng | Theo đúng yêu cầu thì thuận
+h1: Tình thế đổi, mình cũng đổi theo, nhưng giữ điều chính đáng thì tốt. Hãy bước ra khỏi cửa mà kết giao với người ngoài. Nghe được nhiều phía thì việc có công.
+h2: Bám lấy đứa trẻ thì mất người lớn. Hào này yếu, thích cái ở gần nên bỏ lỡ cái đáng theo. Không thể giữ cả hai, hãy hỏi mình đang bám vào cái gì vì nó dễ.
+h3: Theo người lớn, buông kẻ nhỏ. Có mất một chút thân quen, nhưng cầu gì cũng được. Đã chọn hướng thì ở yên với nó, đừng ngoái lại.
+h4: Có nhiều người theo mình nên dễ bị nghi là lấn quyền người trên. Dù làm đúng vẫn nguy nếu không minh bạch. Giữ lòng thành và nói rõ mọi việc thì có lỗi gì đâu.
+h5: Tin vào điều tốt đẹp, nên tốt. Người ở ngôi cao mà còn biết theo người hay thì cả nhóm đều được nhờ. Hãy tìm người giỏi hơn mình ở một việc và làm theo họ.
+h6: Lòng gắn bó như được buộc lại rồi thắt thêm một vòng. Vua ngày xưa dùng lòng thành ấy để tế ở núi Tây. Theo nhau đến mức này là vì thương, không vì lợi.
+- Nên thuận theo tình hình, đừng chống lại. Sấm nằm im dưới đầm, đúng lúc nghỉ thì nghỉ. Hãy chọn theo điều đúng, đừng chỉ theo điều dễ.
+- Tốt nếu chọn đúng người và đúng hướng để theo. Có thay đổi đang tới, ai linh hoạt thì được lợi. Cứ vài tháng xem lại một lần: mình có còn muốn đi hướng này không.
+- Hợp làm phụ tá, chuyển vị trí hoặc theo một người giỏi. Hãy ra ngoài gặp thêm người vì cơ hội nằm ở đó. Được nhiều người theo thì càng phải báo cáo rõ ràng.
+- Chọn một người thầy hoặc một cuốn sách rồi theo đến cùng. Bắt chước trước, hiểu sau cũng được. Tránh bạn rủ chơi trong giờ học, vì bám cái nhỏ thì mất cái lớn.
+- Theo xu hướng được, nhưng phải có chọn lọc. Hãy hỏi cái này còn cần không khi hết mốt. Bỏ một khoản nhỏ đang tiếc để dồn cho khoản đáng làm.
+- Chiều nhau thì vui, nhưng đừng đánh mất mình. Nếu đang phân vân giữa hai người, quẻ nói thẳng là phải buông một. Hãy chọn người khiến mình sống tử tế hơn.
+- Con đang bắt chước cha mẹ và bạn bè. Muốn con làm gì thì làm trước cho con thấy. Đôi lúc hãy theo trò của con, con sẽ dễ theo mình hơn.
+- Nghỉ đúng giờ, nhất là buổi tối, vì lời Tượng nói trời tối thì vào nhà nghỉ. Thuận theo nhịp cơ thể, đừng ép. Mệt hoài dù đã nghỉ đủ thì nên đi khám.
+- Đi theo người quen đường thì thuận. Lịch có thể đổi giữa chừng, cứ đổi theo cho nhẹ lòng. Nên về chỗ nghỉ trước khi trời tối.
+- Thuận theo lẽ phải thì xong nhanh. Phần nào bên kia đúng thì nhận ngay. Giữ lại một hai điểm thật sự quan trọng, còn lại nên bỏ qua.
+- Có thể đổi chỗ ở vì công việc hoặc vì người thân. Đổi được, miễn là chỗ mới có người đáng tin gần bên. Đừng tiếc đồ cũ mà chọn nhà không hợp.
+- Lần theo dấu người cầm sau cùng. Đồ bị mang theo sang nơi khác, trong túi, trong xe. Hỏi người đi cùng mình hôm ấy trước tiên.
+- Theo đúng yêu cầu từng mục thì thuận. Quy định có thể mới đổi, nên hỏi lại mẫu nào đang dùng. Đừng tranh luận với người nhận về cách làm của họ.
+trieu: Đẩy một chiếc xe nặng lên dốc, tay đã mỏi mà đường còn dài. May thay có vách bờ bên cạnh để tựa xe vào, nghỉ lấy hơi rồi đi tiếp. Chỗ tựa ấy không đẩy xe giùm ai, nhưng nhờ nó mà xe không tuột xuống. Trong đời, chỗ tựa là một người thầy, một nếp nhà, một thói quen tốt. Hãy nhận ra chỗ tựa của mình và tựa vào mà không thấy ngại.
 hoi: Mình đang theo điều đúng, hay theo điều dễ?
 @18 Bình
 nho: Sửa lại chỗ hư do để lâu ngày.
 tu: hư hỏng, sửa chữa, kế thừa, cải tổ
 loi: Sửa được chỗ hư thì rất hanh thông, làm được việc lớn. Phải nghĩ kỹ ba ngày trước và theo dõi ba ngày sau.
 tuong: Gió bị chặn dưới núi nên ứ lại mà sinh hư. Người quân tử khơi dậy lòng dân và nuôi đức. Chữ Cổ vẽ đồ ăn để lâu sinh sâu.
-h1: Sửa việc hư của cha. Có người con đảm đương thì cha không mang tiếng, khó nhưng cuối cùng tốt.
-h2: Sửa việc hư của mẹ thì phải mềm mỏng, đừng cứng nhắc.
-h3: Sửa việc của cha hơi mạnh tay, có chút hối nhưng không lỗi lớn.
-h4: Dung túng chỗ hư, cứ thế mà đi thì đáng tiếc.
-h5: Sửa được việc cha để lại, được khen.
-h6: Không theo việc vua chúa nữa, giữ chí mình cao sạch.
-g: Có việc tồn đọng cần xử lý | Khá lên sau khi sửa | Dọn việc cũ, cải tiến quy trình | Lấp lỗ hổng kiến thức cũ | Trả nợ, dừng khoản lãng phí | Gỡ chuyện cũ chưa nói | Xem lại cách dạy lâu nay | Để ý bệnh cũ, nên đi khám | Kiểm tra xe cộ trước | Gốc từ chuyện cũ, nên nói rõ | Chỗ dột, mục cần sửa | Có thể đã hỏng hoặc lẫn đồ cũ | Hồ sơ cũ thiếu, cần bổ sung
+h1: Sửa việc hư của cha để lại. Có người con đảm đương thì cha không mang tiếng. Khởi đầu khó, có nguy, nhưng cuối cùng tốt.
+h2: Sửa việc hư của mẹ thì không nên cứng nhắc. Hào này ở giữa, biết mềm để người kia không tủi. Có những chỗ sai phải gỡ từ từ, vừa làm vừa giữ tình.
+h3: Sửa việc của cha hơi mạnh tay. Có chút hối vì nóng, nhưng vì ý tốt nên không lỗi lớn. Xin lỗi về cách làm, còn việc sửa thì cứ tiếp tục.
+h4: Thấy chỗ hư mà để đó cho yên chuyện. Cứ thế mà đi thì sẽ đáng tiếc. Càng để lâu, chỗ hư càng ăn sâu và càng tốn công.
+h5: Sửa được việc để lại nên được khen. Người ở ngôi cao biết dùng người có đức giúp mình. Công ở đây là công của cả nhóm, hãy nhớ nói ra điều ấy.
+h6: Không theo việc vua chúa nữa, giữ chí mình cao sạch. Việc đã sửa xong thì lui ra, không giành phần. Đó là một cách sống đáng nể.
+- Có việc tồn đọng lâu ngày, giống cái mâm để quên thành mốc. Đừng né nữa, vì sửa được thì rất thông. Bắt đầu bằng cách tìm xem nó hỏng từ lúc nào.
+- Khá lên sau khi sửa. Quẻ dặn nghĩ kỹ ba ngày trước và theo dõi ba ngày sau, nghĩa là đừng sửa vội rồi bỏ đó. Qua đợt này thì nền sẽ chắc hơn trước.
+- Dọn việc cũ, cải tiến cách làm, hoặc nhận một chỗ người trước để dở. Hãy tìm hiểu lý do họ làm như vậy trước khi đổi. Sửa bằng sự tôn trọng thì ít bị cản.
+- Lấp lỗ hổng kiến thức cũ, vì chỗ đang vấp có gốc từ bài học trước. Làm lại các bài từng sai và ghi lý do sai. Chuyện này chậm nhưng đỡ được rất nhiều về sau.
+- Trả nợ, dừng khoản lãng phí, xem lại sổ sách. Có thể có tiền rò từ một thói quen cũ. Chưa bỏ vốn mới khi chỗ rò chưa bịt.
+- Có chuyện cũ chưa nói hết nên lòng còn vướng. Hãy chọn lúc bình tĩnh mà nói, từng chuyện một. Mục đích là chữa, đừng biến thành buổi kể tội.
+- Xem lại cách dạy lâu nay, có khi mình đang lặp lại lỗi của đời trước. Con cần thấy cha mẹ biết sửa sai. Thay đổi một điều nhỏ và giữ cho đều.
+- Để ý bệnh cũ, bệnh để lâu, chuyện ăn uống không sạch. Đây là quẻ nhắc đi khám rõ nhất trong 64 quẻ. Hãy chữa tận gốc và theo đủ đợt thuốc.
+- Kiểm tra xe cộ và đồ dùng trước, vì dễ hỏng ở chỗ để lâu không xem. Chuyến đi để giải quyết việc cũ thì đáng đi. Không gấp thì sửa xong hãy đi.
+- Gốc nằm ở chuyện cũ, còn chuyện đang cãi chỉ là cái ngọn. Hãy nói rõ chuyện gốc với thái độ muốn sửa. Giấy tờ thời trước nên tìm lại cho đủ.
+- Có chỗ dột, mục, mối hoặc ẩm cần sửa ngay. Sửa từ gốc rồi mới sơn. Nhà thừa kế thì nên làm rõ giấy tờ giữa các anh em.
+- Đồ có thể đã hỏng hoặc lẫn trong đống đồ cũ. Tìm ở kho, gác, hộp lâu ngày chưa mở. Nhân dịp này dọn luôn một lượt.
+- Hồ sơ cũ thiếu hoặc sai một chỗ từ trước. Tìm ra chỗ sai gốc rồi xin đính chính, đừng khai chồng lên. Mất công một lần nhưng về sau yên.
+trieu: Con lừa bịt mắt kéo cối xay, đi cả ngày mà vẫn ở chỗ cũ. Rồi trục cối lệch, nó kéo càng khỏe thì cối càng văng ra ngoài đường. Người chủ bực mình quất roi, trong khi việc cần làm là dừng lại đóng trục cho ngay. Nhiều khi mình cũng vậy, cố thêm sức cho một cách làm đã lệch. Điềm này bảo: dừng cối, sửa trục, rồi hãy xay tiếp.
 hoi: Chỗ hư này bắt đầu từ đâu, và ai đang né không sửa?
 @19 Cát
 nho: Đang tới gần và lớn lên, nhưng nhớ lúc sẽ suy.
 tu: đến gần, lớn mạnh, giám sát, chăm sóc
 loi: Rất hanh thông, lợi khi chính đáng. Đến tháng tám thì có hung, nghĩa là thịnh rồi sẽ có lúc suy.
 tuong: Đất ở trên nhìn xuống đầm. Người quân tử dạy dỗ không mệt, bao dung không bờ bến. Hai hào dương đang lớn dần từ dưới lên.
-h1: Cùng cảm mà đến, giữ chính đáng thì tốt.
-h2: Cùng cảm mà đến, tốt, không gì không lợi.
-h3: Đến bằng lời ngọt thì không lợi. Biết lo mà sửa thì không lỗi.
-h4: Đến tận nơi, thật lòng gần gũi, không lỗi.
-h5: Đến bằng trí tuệ, biết dùng người. Đó là cách của người lãnh đạo, tốt.
-h6: Đến với lòng đôn hậu, tốt và không lỗi.
-g: Đang lên, cơ hội tới gần | Tốt, nhưng thịnh có hạn | Được giao việc lớn hơn | Tiến nhanh, giữ đà | Có lời, nên phòng cuối kỳ | Gần nhau hơn | Được quan tâm đúng cách | Khá lên, đừng chủ quan | Thuận, đi sớm | Gặp mặt nói chuyện thì xong | Đón thêm người, thêm đồ | Sắp thấy, ở gần | Đến tận nơi làm thì nhanh
+h1: Vì cùng cảm mà tìm đến nhau, giữ chính đáng thì tốt. Hào dương này mới lên, có sức ấm lan ra. Hãy đến gần người khác bằng sự quan tâm thật.
+h2: Cũng cảm mà đến, lại ở giữa nên không gì không lợi. Người trên quý, người dưới theo. Đây là lúc làm được nhiều việc tốt, đừng ngại.
+h3: Đến bằng lời ngọt thì không lợi gì. Được một lúc rồi người ta cũng nhận ra. Biết lo mà sửa cách ấy thì hết lỗi.
+h4: Đến tận nơi, tận chỗ, không đứng từ xa mà chỉ bảo. Có mặt là cách quan tâm rõ nhất. Làm như vậy thì không lỗi.
+h5: Đến bằng trí tuệ: biết dùng người, không ôm việc. Đó là cách của người đứng đầu, nên tốt. Hãy giao việc cho đúng người rồi tin họ.
+h6: Đến với lòng đôn hậu, dày dặn tới cuối. Dù ở ngoài cùng vẫn quay lại lo cho người dưới. Tốt và không lỗi.
+- Việc đang lên, cơ hội tới gần như mùa xuân. Hãy bước tới gặp người, gặp việc, đừng chờ mời. Trong lúc thuận nhớ ghi lại điều gì cần chuẩn bị cho lúc xuống.
+- Tốt rõ rệt, nhưng quẻ dặn "đến tháng tám thì có hung", nghĩa là thịnh có hạn. Tám ở đây là nói về một vòng đổi thời, đừng hiểu là ngày cố định. Làm sớm phần quan trọng nhất.
+- Dễ được giao việc lớn hơn hoặc lên vị trí chăm lo người khác. Tới tận nơi xem việc rồi hãy quyết. Biết giao việc thì đi xa hơn ôm việc.
+- Tiến nhanh, nên giữ đà bằng lịch đều. Dạy lại cho người khác cũng là cách học hợp với quẻ này. Đừng đợi tới sát kỳ thi, vì đà có lúc chậm lại.
+- Có lời và dòng tiền tăng. Đặt sẵn mức chốt và ngày xem lại, vì lời quẻ nhắc có lúc suy. Dành một phần cho người cộng tác.
+- Hai người gần nhau hơn vì thật lòng quan tâm. Đến thăm, gặp mặt tốt hơn nhắn tin. Đừng hứa ngọt quá điều mình chưa chắc.
+- Con được quan tâm đúng cách thì lớn rất nhanh. Hãy có mặt trong những buổi quan trọng của con. Dạy bằng cách ở bên cạnh hơn là đứng trên.
+- Sức khỏe khá lên, đừng vì vậy mà chủ quan. Giữ lịch khám và lịch tập thêm một thời gian. Để ý lúc giao mùa, nhất là đầu mùa thu.
+- Thuận, nên đi sớm. Hợp đi thăm người thân, thăm công trình, thăm thầy. Lịch dài thì nên xong việc chính ở phần đầu.
+- Gặp mặt nói chuyện thì xong, đừng nhắn qua lại. Tỏ ra hiểu nỗi khó của bên kia trước. Giải quyết sớm, để lâu thì thời thuận qua mất.
+- Đón thêm người, thêm đồ, nhà vui hơn. Đất ở trên đầm nên chú ý bờ, kè, chỗ ngập. Mua sớm hay sửa sớm thì có lợi.
+- Sắp thấy, đồ ở gần hơn bạn nghĩ. Tới tận chỗ nghi ngờ mà nhìn, đừng chỉ hỏi qua điện thoại. Để ý chỗ thấp gần nước.
+- Đến tận nơi làm thì nhanh hẳn. Người tiếp nhận có thiện ý, nên hỏi kỹ một lần. Đừng để kéo dài qua kỳ, vì quy định có thể đổi.
+trieu: Có năm mất mùa, quan trên về làng, đọc lệnh mở kho phát gạo. Người già được phát trước, rồi tới trẻ nhỏ, rồi tới mọi nhà. Lệnh ấy chỉ có vài dòng, nhưng cứu được cả vùng. Điềm này báo có người ở trên tìm đến giúp, và cũng nhắc khi mình ở trên thì hãy tìm đến người dưới. Lòng nhân phải thành việc làm thì mới no bụng được ai.
 hoi: Lúc đang lên này, mình đã tính tới lúc xuống chưa?
 @20 Bình
 nho: Lặng nhìn cho rõ rồi hãy làm.
 tu: quan sát, chiêm nghiệm, làm gương
 loi: Như lúc rửa tay xong mà chưa dâng lễ: lòng thành ở chính giây phút trang nghiêm ấy, khiến người khác tự tin theo.
 tuong: Gió đi trên đất, chạm tới khắp nơi. Vua xưa đi xem các phương để hiểu dân mà dạy. Mình nhìn người, người cũng đang nhìn mình.
-h1: Nhìn như trẻ con. Người thường thì không sao, người có trách nhiệm thì đáng tiếc.
-h2: Nhìn trộm qua khe cửa, chỉ thấy một phần.
-h3: Nhìn lại đời mình để biết nên tiến hay lui.
-h4: Xem được vẻ sáng của đất nước, hợp làm khách quý được trọng dụng.
-h5: Nhìn lại việc mình đã làm, người có đức thì không lỗi.
-h6: Người khác nhìn vào đời mình, giữ đức thì không lỗi.
-g: Nên quan sát thêm, chưa vội làm | Rõ dần khi nhìn đủ | Học hỏi, khảo sát trước | Hợp đọc và nghiên cứu | Theo dõi, chưa xuống tiền | Tìm hiểu nhau kỹ hơn | Con nhìn cha mẹ mà học | Nên kiểm tra định kỳ | Hợp tham quan | Xem xét đủ hai phía | Đi xem nhiều nơi rồi chọn | Nhìn kỹ lại từ trên cao | Đọc lại toàn bộ trước khi nộp
+h1: Nhìn như con trẻ, chỉ thấy cái bề ngoài. Người thường thì không sao, người có trách nhiệm mà nhìn vậy thì đáng tiếc. Hãy hỏi thêm một câu: phía sau điều này là gì?
+h2: Nhìn trộm qua khe cửa, chỉ thấy một vạch. Biết một phần mà tưởng biết hết thì dễ sai. Hãy mở cửa ra, hoặc nhận là mình mới thấy một phần.
+h3: Nhìn lại đời mình để biết nên tiến hay lui. Hào này ở chỗ giáp ranh nên chọn đường nào cũng được, miễn là hiểu mình. Hãy dành một buổi tối viết ra điều mình đã làm.
+h4: Được xem vẻ sáng của một nước, hợp làm khách quý của vua. Đứng gần chỗ tốt thì hãy học và góp sức. Được mời đến nơi có người giỏi thì nên nhận lời.
+h5: Người trên nhìn lại việc mình làm bằng cách nhìn đời sống người dưới. Dân tốt thì mình làm đúng. Muốn biết mình thế nào, hãy xem người quanh mình ra sao.
+h6: Người khác nhìn vào đời mình. Tuy không còn giữ việc, cách sống vẫn làm gương. Giữ được đức thì không lỗi.
+- Nên quan sát thêm, chưa vội làm. Gió đi trên mặt đất, chạm vào mọi nơi, nên bạn cần nhìn đủ các phía. Và nhớ là người khác cũng đang nhìn bạn.
+- Rõ dần khi nhìn đủ. Chuyện chưa chắc xấu, chỉ là chưa đủ dữ kiện để quyết. Đặt một hạn cho việc quan sát, để nó không thành chần chừ.
+- Học hỏi, khảo sát, xem người giỏi làm việc. Làm điều gì cũng nghĩ có người đang học theo mình. Chưa phải lúc ra quyết định lớn, nhưng là lúc tốt để hiểu cả hệ thống.
+- Hợp đọc rộng, nghiên cứu, xem mẫu bài hay. Đừng dừng ở bề mặt như nhìn qua khe cửa. Sau mỗi buổi, viết lại điều mình thấy bằng lời của mình.
+- Theo dõi, chưa xuống tiền. Ghi giá và diễn biến trong vài tuần rồi mới tính. Người thúc bạn quyết ngay hôm nay thì nên tránh.
+- Tìm hiểu nhau kỹ hơn, nhất là cách người kia cư xử với người dưới và với gia đình. Đừng xét qua một lần gặp. Cũng để người ta thấy mình thật như mình là.
+- Con nhìn cha mẹ mà học, nhiều hơn là nghe. Hãy xem con đang bắt chước điều gì ở mình. Quan sát con chơi một buổi sẽ hiểu con hơn hỏi han.
+- Nên kiểm tra định kỳ dù không thấy đau. Theo dõi cân nặng, huyết áp, giấc ngủ và ghi lại. Có chỉ số lạ thì đưa cho bác sĩ xem, đừng tự kết luận.
+- Hợp tham quan, khảo sát, hành hương. Đi để nhìn chứ chưa phải đi để ký. Ghi chép lại thì chuyến đi thêm ích.
+- Xem xét đủ hai phía rồi hãy nói. Có thể bạn mới nghe một bên. Thái độ đàng hoàng của bạn lúc này được người ngoài ghi nhận.
+- Đi xem nhiều nơi rồi chọn, xem cả ban ngày lẫn ban đêm. Để ý gió, vì tượng quẻ là gió trên đất. Chưa ký vội dù chủ nhà giục.
+- Nhìn kỹ lại từ trên cao xuống, hoặc xem lại ảnh chụp hôm đó. Đồ ở chỗ thấy được nhưng mình lướt qua. Nhờ người khác nhìn giúp vì mắt mình quen rồi.
+- Đọc lại toàn bộ trước khi nộp, như người lạ đọc lần đầu. Hỏi xem hồ sơ được duyệt trông thế nào để làm theo. Chưa chắc thì chưa ký.
+trieu: Nắng hạn kéo dài, hồ cạn trơ bùn, lá sen cháy quăn hết mép. Ai cũng nghĩ sen chết rồi. Một đêm mưa về, nước dâng, vài hôm sau những chiếc lá non cuộn tròn nhú lên khỏi mặt hồ. Củ sen vẫn sống dưới bùn suốt thời gian ấy. Điềm này nói với người đang héo: phần gốc của bạn còn, và nước đang tới.
 hoi: Nếu có người đang nhìn mình để học, họ sẽ học được gì?
 @21 Bình
 nho: Có vật ngăn ở giữa thì phải cắn đứt.
 tu: gỡ trở ngại, xử lý dứt khoát, luật lệ
 loi: Hanh thông, hợp dùng việc xét xử. Trở ngại phải xử lý rõ ràng thì trên dưới mới khép lại được.
 tuong: Sấm và chớp cùng đến. Vua xưa làm rõ hình phạt và luật lệ. Hình quẻ giống cái miệng đang ngậm vật cứng, cắn đứt thì mới khép được.
-h1: Bị cùm chân vì lỗi nhỏ, nhờ vậy biết dừng nên không lỗi.
-h2: Cắn miếng thịt mềm đến ngập mũi: xử hơi mạnh nhưng không lỗi.
-h3: Cắn thịt khô gặp độc: xử việc khó bị oán, hơi tiếc nhưng không lỗi.
-h4: Cắn thịt có xương, được mũi tên bằng đồng: khó mà ngay thẳng thì tốt.
-h5: Cắn thịt khô được vàng: giữ chính đáng và biết lo thì không lỗi.
-h6: Mang gông che mất tai: không chịu nghe nên xấu.
-g: Có vật cản cần xử lý thẳng | Thông khi gỡ xong trở ngại | Xử việc khó cần rõ ràng | Gỡ chỗ khó nhất trước | Đòi nợ, làm rõ sổ sách | Có điều chưa nói, nên nói thẳng | Có lỗi thì sửa ngay, phạt vừa phải | Chú ý răng miệng và tiêu hóa | Có trở ngại, chuẩn bị giấy tờ | Hợp giải quyết theo luật | Phá bỏ vật cản, sửa cửa | Bị kẹt giữa hai vật | Vướng một điểm, xử lý dứt điểm
+h1: Chân bị cùm vì lỗi nhỏ. Đau một chút mà biết dừng thì tránh được lỗi lớn. Được nhắc nhở lúc này là may.
+h2: Cắn miếng thịt mềm, cắn mạnh đến ngập cả mũi. Xử việc dễ mà hơi quá tay, nhưng vì phải làm cho xong nên không lỗi. Lần sau thì nhẹ hơn một chút.
+h3: Cắn thịt khô để lâu gặp phải chỗ độc. Đụng vào việc cũ nên bị oán, hơi đáng tiếc. Nhưng làm đúng thì không lỗi, đừng nản.
+h4: Cắn thịt khô còn xương, tìm được mũi tên đồng ở trong. Việc rất khó, nhưng khó mà vẫn ngay thẳng thì tốt. Kiên trì sẽ tìm ra chỗ mấu chốt.
+h5: Cắn thịt khô được vàng. Người có quyền xử việc mà vẫn giữ mức giữa và biết lo. Cẩn thận từng lời thì không lỗi.
+h6: Vai mang gông nặng che mất cả tai. Đã được nhắc nhiều lần mà không chịu nghe nên xấu. Hãy tìm xem lời nhắc nào mình đang bỏ ngoài tai.
+- Có một vật cản ở giữa, giống miếng xương trong miệng làm hai hàm không khép được. Né thì nó vẫn ở đó. Hãy gọi tên nó ra và xử lý thẳng, rõ ràng, đúng mức.
+- Thông khi gỡ xong trở ngại. Có thể qua một hai lần va chạm rồi mới yên. Càng để lâu miếng thịt càng khô, càng khó cắn.
+- Phải xử một việc khó, có khi đụng tới người. Nêu sự việc và quy định, đừng nêu tính nết. Việc rõ ràng thì người ngay sẽ đứng về phía bạn.
+- Tìm chỗ khó nhất và gỡ nó trước, vì cả bài đang kẹt ở đó. Cắn từng miếng nhỏ, nhai cho kỹ. Mắc lỗi thì tự đặt cách phạt nhẹ để nhớ.
+- Đòi nợ, làm rõ sổ sách, cắt khoản không minh bạch. Có giấy tờ thì đưa ra. Làm dứt khoát một lần tốt hơn nhắc mãi.
+- Có điều chưa nói đang chắn giữa hai người. Hãy nói thẳng chuyện đó, bằng giọng bình tĩnh. Nếu có người thứ ba xen vào thì hai người phải cùng đặt ranh giới.
+- Con có lỗi thì sửa ngay từ lỗi nhỏ, phạt vừa phải và giải thích lý do. Phạt nặng lỗi nhẹ thì con chỉ sợ chứ không hiểu. Xong thì thôi, không nhắc lại.
+- Chú ý răng miệng, hàm, tiêu hóa, đúng tượng của quẻ. Nên đi khám răng nếu lâu rồi chưa khám. Nhai chậm và tránh đồ quá cứng, quá cay.
+- Có trở ngại ở cửa kiểm soát hoặc trên đường, nên chuẩn bị giấy tờ đầy đủ. Tuân thủ luật giao thông vì dễ bị phạt. Gỡ xong chỗ vướng thì đi tiếp được.
+- Hợp giải quyết theo luật, với chứng cứ rõ ràng. Quẻ này xưa dùng cho việc xét xử, nên cứ minh bạch là lợi. Đừng đòi mức phạt quá nặng.
+- Phá bỏ vật cản, sửa cửa, thông lối đi. Kiểm tra hệ thống điện vì quẻ có sấm và lửa. Tranh chấp ranh giới thì đo lại cho rõ.
+- Bị kẹt giữa hai vật: khe ghế, khe tủ, giữa hai chồng sách. Phải dời đồ ra mới thấy. Có thể gần bếp hoặc bàn ăn.
+- Vướng đúng một điểm, xử lý dứt điểm điểm ấy thì thông. Hỏi thẳng lý do bị giữ lại. Có sai phạm nhỏ thì nộp phạt sớm cho xong.
+trieu: Người đói đi đường xa, bụng rỗng, chân run. Gặp một quán nhỏ bên đường, chủ quán bưng ra bát cơm nóng, và người ấy ăn từng miếng thật kỹ. Quẻ Phệ Hạp vẽ đúng cái miệng đang nhai, nên điềm này rất hợp với nó. Cần gì thì được nấy, nhưng vẫn phải tự mình nhai. Đừng nuốt vội, dù đang đói.
 hoi: Vật cản thật sự ở giữa là gì, và mình đang né nó thế nào?
 @22 Bình
 nho: Trang sức làm đẹp cái đã có, không thay được cái gốc.
 tu: vẻ đẹp, trang sức, hình thức, tinh tế
 loi: Hanh thông, chỉ hơi lợi khi tiến hành. Hình thức giúp được việc nhỏ, việc lớn vẫn phải dựa vào thực chất.
 tuong: Lửa dưới chân núi soi cây cỏ rực rỡ. Người quân tử dùng để làm sáng việc thường, nhưng không dám dựa vào đó để xử án.
-h1: Trang sức cho bàn chân, bỏ xe mà đi bộ. Giữ mộc mạc.
-h2: Trang sức bộ râu: vẻ ngoài đi theo cái ở trong.
-h3: Đẹp óng mượt, giữ chính đáng mãi thì tốt.
-h4: Trắng giản dị, ngựa trắng chạy tới. Không phải giặc mà là người đến cầu hôn.
-h5: Trang sức ở gò vườn, bó lụa ít ỏi. Tuy đơn sơ nhưng cuối cùng tốt.
-h6: Trang sức bằng màu trắng, trở về giản dị thì không lỗi.
-g: Bề ngoài đẹp, nên xem kỹ bên trong | Khá, ở mức vừa | Hợp trình bày, thiết kế, tiếp khách | Trình bày bài đẹp, nhớ hiểu bản chất | Coi chừng chi cho vẻ ngoài | Hấp dẫn, cần tìm hiểu lâu hơn | Có khiếu thẩm mỹ | Chăm da và mắt, ngủ đủ | Hợp dạo chơi, chuyến ngắn | Nói lịch sự, đi vào thực chất | Hợp trang trí | Lẫn trong đồ trang trí, quần áo | Đúng mẫu, sạch đẹp thì thuận
+h1: Làm đẹp cho đôi chân mình, bỏ xe mà đi bộ. Hào này ở dưới, chọn sự mộc mạc vì thấy như vậy mới đúng. Không cần mượn cái sang của người khác.
+h2: Làm đẹp cho bộ râu: râu mọc theo cằm, cằm động thì râu động. Vẻ ngoài phải đi theo cái bên trong. Hãy sửa phần gốc trước, dáng vẻ sẽ theo sau.
+h3: Vẻ đẹp óng mượt, đầy đặn. Giữ chính đáng mãi thì tốt, còn đắm vào vẻ đẹp thì mất dần. Được khen lúc này, hãy giữ nếp làm việc như trước.
+h4: Trắng giản dị, ngựa trắng phi tới. Tưởng là giặc, hóa ra là người đến cầu hôn. Đừng vội nghi một người chỉ vì họ không trau chuốt.
+h5: Trang sức ở nơi gò vườn, chỉ có bó lụa mỏng. Ít ỏi nên hơi ngại, nhưng thật lòng nên cuối cùng tốt. Quà nhỏ mà đúng ý hơn quà lớn cho đẹp mặt.
+h6: Trang sức bằng màu trắng, trở về giản dị. Đẹp tới cùng thì không cần tô thêm gì nữa. Như vậy không lỗi, lòng cũng nhẹ.
+- Bề ngoài đang đẹp, nên xem kỹ bên trong. Lửa dưới chân núi soi cho cây cỏ sáng lên, nhưng núi vẫn là núi. Hãy hỏi phần cốt lõi của việc này đã vững chưa.
+- Khá, ở mức vừa. Việc nhỏ thì thuận, việc lớn cần thêm thực chất. Đừng để tiếng khen làm quên phần còn thiếu.
+- Hợp trình bày, thiết kế, tiếp khách, làm thương hiệu. Sửa cách trình bày cho gọn và sáng thì việc được chú ý hơn. Nhưng đừng hứa hơn điều mình làm được.
+- Trình bày bài sạch đẹp là điểm cộng. Tuy vậy phải hiểu bản chất, đừng chỉ tô màu vào sách. Thử gấp sách lại và kể nội dung cho người khác nghe.
+- Coi chừng chi cho vẻ ngoài. Trước khi mua hãy hỏi món này để dùng hay để được nhìn. Xem đầu tư thì nhìn số thật, đừng nhìn quảng cáo.
+- Hấp dẫn nhau rõ, nhưng cần tìm hiểu lâu hơn. Xem nhau trong lúc mệt, lúc khó, lúc không trang điểm. Cưới hỏi thì đơn giản mà ấm là đẹp nhất.
+- Con có khiếu thẩm mỹ, thích đẹp. Cho con vẽ, làm thủ công, tự chọn quần áo. Khen con ở sự cố gắng, tránh chỉ khen xinh.
+- Chăm da, mắt, và ngủ đủ. Đừng che triệu chứng bằng mỹ phẩm hoặc thuốc giảm đau. Có vết lạ trên da hoặc đau kéo dài thì đi khám.
+- Hợp dạo chơi, chuyến ngắn, chụp ảnh. Đi bộ cho thong thả, đúng ý hào đầu. Nơi quảng cáo quá đẹp thì đọc thêm nhận xét trước khi tới.
+- Nói lịch sự nhưng đi vào thực chất. Bên kia có thể đang giữ thể diện hơn là giữ lợi ích. Cho họ một cách rút lui đẹp thì xong. Việc lớn thì đừng quyết chỉ dựa vào lời hay.
+- Hợp trang trí, sơn sửa, trồng cây. Trước khi sơn hãy xử lý chỗ nứt, chỗ ẩm. Mua nhà thì nhìn qua lớp trang trí để thấy kết cấu.
+- Lẫn trong đồ trang trí, quần áo, hộp nữ trang, túi đẹp. Có thể ở gần gương hoặc đèn. Màu sắc giống nhau nên mắt bỏ qua, hãy sờ từng món.
+- Đúng mẫu, sạch, rõ thì thuận. Ảnh và chữ ký làm lại cho đẹp nếu bị mờ. Nội dung khai phải thật, vì phần bên trong sẽ bị xem.
+trieu: Sáng sớm, cửa nhà vừa mở đã thấy đèn hoa, họ hàng cười nói từ ngoài ngõ. Nhà đang có chuyện mừng, và niềm vui tràn cả sang nhà bên. Người xưa gọi đó là khí vui đầy cửa. Đèn hoa rồi sẽ tháo xuống, bàn ghế rồi sẽ cất đi. Điều còn lại là tình của những người đã đến, nên hãy giữ lấy phần ấy.
 hoi: Bỏ lớp trang trí đi thì việc này còn lại gì?
 @23 Khó
 nho: Bong tróc từng lớp, nên dừng và giữ cái gốc.
 tu: suy yếu, bong tróc, dừng lại, giữ gốc
 loi: Không lợi khi tiến hành việc gì. Thời đang mòn dần thì đứng yên là khôn.
 tuong: Núi tựa trên đất mà bị bào mòn. Người trên lo cho dưới dày dặn thì nhà mới yên. Chỉ còn một hào dương ở trên cùng, như quả cuối trên cành.
-h1: Mục từ chân giường, bỏ điều chính đáng thì xấu.
-h2: Mục tới thanh giường, không có ai giúp thì xấu.
-h3: Tách khỏi đám xấu thì không lỗi.
-h4: Mục đến da thịt, xấu, nguy đã sát người.
-h5: Như xâu cá, dẫn mọi người về với người trên. Không gì không lợi.
-h6: Quả lớn còn lại không bị ăn. Người có đức được dân nâng, kẻ nhỏ nhen thì sập nhà.
-g: Đang suy, nên giữ hơn là tiến | Còn một hạt giống để mọc lại | Thu gọn, đừng mở thêm | Củng cố căn bản | Cắt chi, tránh vay mượn | Nguội dần, cần chăm gốc | Con cần chỗ dựa | Sức xuống, nên nghỉ và đi khám | Không nên đi xa | Bất lợi, tránh gây thêm | Kiểm tra móng, tường, mái | Khó lấy lại nguyên vẹn | Dễ bị bác, chờ lúc khác
+h1: Mục từ chân giường. Chỗ hỏng bắt đầu ở dưới thấp, nơi ít ai nhìn. Bỏ mặc điều ngay thẳng từ việc nhỏ thì xấu.
+h2: Mục lan tới thanh giường mà không có ai giúp. Hào này lẻ loi, sức yếu nên càng nguy. Hãy gọi người giúp ngay lúc này, đừng chịu một mình.
+h3: Cả bầy đang làm mòn điều tốt, riêng hào này tách ra vì nó hướng về hào dương ở trên. Rời đám xấu thì mất bạn cũ, nhưng không lỗi. Chọn được như vậy là đáng.
+h4: Mục đã tới da thịt người nằm, tai họa sát bên. Không còn là lúc bàn bạc. Hãy bỏ lại đồ mà giữ lấy người.
+h5: Như xâu cá, một người dẫn cả bầy quay về với người trên. Sức xấu biết tự sắp hàng thì thành không hại. Đứng ra thu xếp cho êm thì không gì không lợi.
+h6: Trên cành còn một quả lớn chưa ai ăn. Quả ấy giữ hạt cho mùa sau, nên người có đức được dân nâng lên xe. Kẻ nhỏ nhen thì tự phá cả mái nhà che mình.
+- Việc đang xuống, bong ra từng lớp. Lúc này giữ được gốc quan trọng hơn tiến thêm. Hãy chọn một hai điều không được để mất và dồn sức vào đó.
+- Sẽ còn xuống thêm một đoạn rồi mới hồi. Sau quẻ Bác là quẻ Phục, nên quả cuối cùng trên cành sẽ thành cây mới. Giữ sức khỏe, giữ chữ tín, đó là hạt giống.
+- Thu gọn, đừng mở thêm. Chăm cho phần nền: người ở lại, khách quen, tay nghề. Lời Tượng dặn người trên hãy đối đãi dày dặn với người dưới thì chỗ ngồi mới yên.
+- Củng cố căn bản, bỏ bớt môn học thêm không cần. Đừng so mình với lúc trước. Học được một ít mà nhớ chắc là đủ cho giai đoạn này.
+- Cắt chi, tránh vay mượn, tránh bảo lãnh cho ai. Giữ lại một khoản đủ sống vài tháng. Tài sản đang mất giá thì đừng mua thêm để gỡ.
+- Tình đang nguội dần từ những việc nhỏ bị bỏ qua. Hãy chăm lại phần gốc: bữa cơm, lời hỏi thăm. Nếu bên kia làm hại mình thì tách ra là đúng.
+- Con cần chỗ dựa, nhất là khi nhà đang có chuyện. Đừng trút lo lắng lên con. Mỗi ngày nói với con một câu cho con yên lòng.
+- Sức xuống, nên nghỉ và đi khám sớm. Bỏ những việc làm mình mệt mà không cần. Đừng để bệnh nhẹ mòn thành bệnh nặng, và nhờ người nhà đi cùng.
+- Không nên đi xa vào lúc này, đúng lời quẻ. Việc gấp thì đi gần, đi ban ngày, có người đi cùng. Tránh núi, đường sạt lở.
+- Bất lợi, bên kia đông và đang mạnh. Tránh gây thêm, giữ im lặng và giữ chứng cứ. Chờ thời đổi rồi hãy nói.
+- Kiểm tra móng, tường, mái, trần, chỗ bong tróc. Sửa phần chịu lực trước, phần đẹp để sau. Chưa nên mua hoặc xây mới.
+- Khó lấy lại nguyên vẹn, có thể đã hỏng hoặc mất một phần. Tìm quanh giường, dưới tấm ván, chỗ gỗ mục. Nếu là giấy tờ thì nên báo mất sớm.
+- Dễ bị bác hoặc phải làm lại, nên chờ lúc khác nếu không gấp. Giữ lại bản gốc và biên nhận. Hỏi xem điều kiện tối thiểu là gì để giữ được quyền lợi.
+trieu: Chim oanh hót hay, chim thước kêu báo tin, hai loài cùng đậu một khu rừng. Lúc trời quang chúng ở với nhau yên ổn. Khi gió lớn nổi lên thì mỗi con bay một ngả, vì vốn không cùng tổ. Điềm này nhắc nhìn lại những người đang ở quanh mình. Ai chỉ cùng rừng, và ai cùng tổ với mình?
 hoi: Nếu chỉ giữ được một thứ, mình sẽ giữ hạt giống nào?
 @24 Cát
 nho: Một hào dương trở về: lỡ rồi thì quay lại sớm.
 tu: trở lại, hồi phục, bắt đầu lại, chu kỳ
 loi: Hanh thông, ra vào không hại, bạn bè đến không lỗi. Đi rồi trở lại theo vòng bảy ngày, lợi khi có hướng để đi.
 tuong: Sấm nằm trong đất vào giữa đông. Vua xưa đóng cửa ải ngày đông chí để mọi người nghỉ. Sức sống vừa về còn yếu, cần nuôi nhẹ.
-h1: Đi lạc chưa xa đã quay lại, không đến nỗi hối, rất tốt.
-h2: Quay lại một cách đẹp đẽ nhờ gần người hiền, tốt.
-h3: Quay lại nhiều lần, có nguy nhưng không lỗi.
-h4: Đi giữa đám đông mà một mình quay về đường phải.
-h5: Quay lại với lòng đôn hậu, không hối.
-h6: Lạc mà không biết quay lại, xấu, có tai họa. Việc lớn sẽ thất bại lâu dài.
-g: Bắt đầu hồi lại | Tốt dần từng bước | Quay về nghề cũ hoặc làm lại | Ôn lại từ đầu rất có ích | Vốn về dần | Có thể nối lại | Con biết sửa lỗi | Hồi phục, đừng vội gắng sức | Đi rồi về yên ổn | Làm hòa được | Hợp về nhà cũ | Dễ tìm lại, có thể sau vài ngày | Nộp lại lần nữa thì được
+h1: Đi lạc chưa xa đã quay lại. Không đến nỗi phải hối nên rất tốt. Đây là hào gốc của cả quẻ: sửa sớm thì nhẹ như không.
+h2: Quay lại một cách đẹp đẽ. Hào này ở ngay cạnh người hiền nên dễ học theo. Gần người tốt là cách sửa mình ít tốn sức nhất.
+h3: Quay lại rồi lại đi lạc, nhiều lần. Có nguy vì ý chưa vững, nhưng lần nào cũng chịu về nên không lỗi. Hãy tìm điều cứ kéo mình đi lệch.
+h4: Đi giữa đám đông mà một mình quay về đường phải. Không ai rủ, cũng không cần ai khen. Làm vì thấy đúng là đủ.
+h5: Quay lại với lòng đôn hậu, tự xét mình chứ không đợi ai trách. Vì vậy không có gì phải hối. Người lớn mà biết nhận sai thì càng đáng nể.
+h6: Lạc mà không biết đường về, xấu. Cố dùng sức đông để đi tiếp thì thất bại lớn, lâu lắm mới gượng lại. Hãy dừng ngay chỗ đang đứng và hỏi đường.
+- Mọi thứ bắt đầu hồi lại, sấm vừa động trong lòng đất. Sức mới còn nhỏ, nên giữ cho ấm, đừng phung phí. Hãy làm lại một việc tốt mà mình đã bỏ dở.
+- Tốt dần từng bước, như ngày dài ra sau đông chí. Quẻ nói bảy ngày thì trở lại, tức là theo vòng của nó. Đừng đòi có ngay kết quả như thời đỉnh cao.
+- Quay về nghề cũ, chỗ cũ, hoặc làm lại từ đầu với kinh nghiệm hơn. Người cũ vẫn chào đón. Bắt đầu bằng việc nhỏ, chắc tay rồi hãy mở rộng.
+- Ôn lại từ đầu rất có ích, chỗ từng không hiểu nay sẽ hiểu. Bỏ học một thời gian thì quay lại ngay hôm nay. Mỗi lần lơ là, chỉ cần về sớm hơn lần trước.
+- Vốn về dần, nợ cũ có người trả. Dùng tiền ấy lấp chỗ thiếu trước. Đừng thử lại đúng cách đã làm mình thua.
+- Có thể nối lại, nếu cả hai nhận ra vì sao đã xa. Một lời xin lỗi thật là cánh cửa. Quay lại rồi thì đừng tái diễn chuyện cũ, vì quay lại nhiều lần thì mỏi.
+- Con biết sửa lỗi, hãy đón con về nhẹ nhàng. Đừng đem lỗi cũ ra nhắc. Con cần biết là lúc nào cũng có đường về nhà.
+- Đang hồi phục, đừng vội gắng sức. Ngủ sớm, vận động nhẹ, giữ ấm. Bệnh cũ có thể trở lại nên vẫn theo lịch khám.
+- Đi rồi về yên ổn, bạn bè đến cũng không sao. Nếu đi nhầm đường thì quay đầu ngay, đừng cố. Chuyến về quê rất hợp.
+- Làm hòa được, nhất là khi bạn mở lời trước. Quay lại điểm hai bên từng đồng ý rồi đi tiếp từ đó. Đừng chờ tới khi quá xa.
+- Hợp về nhà cũ, sửa lại nhà cũ. Động thổ thì chọn việc nhỏ làm trước, vì sức mới hồi. Kiểm tra nền đất.
+- Dễ tìm lại, có thể sau vài ngày, nhiều nhất chừng một tuần theo lời quẻ. Quay lại đúng nơi đã đi qua. Có người mang trả thì nhớ cảm ơn.
+- Nộp lại lần nữa thì được. Xem lý do bị trả lần trước và sửa đúng chỗ ấy. Giấy tờ từ cơ quan cũ xin lại cũng dễ.
+trieu: Hai vợ chồng giận nhau, người quay ra cửa, người quay vào vách. Cơm nguội trên mâm, không ai chịu nói trước. Điềm này nghe buồn, nhưng tên quẻ là Phục, nghĩa là quay về. Chỉ cần một người xoay lại là hai người đã thấy mặt nhau. Chuyện giận trong nhà nên xong trước khi ngày hết.
 hoi: Mình đã đi lệch ở đâu, và quay lại từ hôm nay được không?
 @25 Bình
 nho: Không làm càn, cũng không mong cầu quá phận.
 tu: chân thật, tự nhiên, bất ngờ, không vọng tưởng
 loi: Rất hanh thông, lợi khi chính đáng. Không ngay thẳng thì có họa, có đi đâu cũng không lợi.
 tuong: Sấm đi dưới trời, muôn vật theo lẽ thật mà sinh. Vua xưa thuận thời mà nuôi muôn vật.
-h1: Không làm càn, cứ đi thì tốt.
-h2: Cày không chỉ nhắm vào gặt. Làm việc vì đúng việc thì lợi.
-h3: Họa không do mình: trâu buộc bên đường bị người qua dắt đi, người trong làng chịu nghi.
-h4: Giữ được chính đáng thì không lỗi.
-h5: Bệnh không do làm càn: đừng cuống lên chạy chữa lung tung, sẽ có tin vui.
-h6: Hết thời mà vẫn đi thì có họa, không lợi.
-g: Có điều ngoài dự tính, giữ lòng thẳng | Thuận theo tự nhiên thì ổn | Làm đúng phận sự | Học thật, đừng đoán đề | Tránh đầu cơ | Chân thật thì tốt | Để con phát triển tự nhiên | Có bệnh thì khám đúng nơi, đừng tự chữa | Dễ có chuyện bất ngờ | Có thể bị oan, giữ bằng chứng | Đừng thay đổi vội | Có thể người khác cầm nhầm | Khai đúng sự thật
+h1: Bước đi đầu tiên bằng lòng ngay thật, không toan tính. Cứ đi thì tốt, vì chưa có ý riêng nào làm lệch đường. Hãy làm theo điều đầu tiên mình thấy là đúng.
+h2: Cày mà không chỉ nghĩ tới gặt, vỡ đất mà không chỉ nghĩ tới ruộng tốt. Làm việc vì việc ấy cần làm thì lòng nhẹ. Kết quả tới sau, như lúa theo mùa.
+h3: Họa không do mình gây ra. Trâu buộc bên đường bị người qua dắt mất, người trong làng lại bị nghi. Gặp cảnh ấy thì giữ bình tĩnh, giữ chứng cứ, đừng vội oán ai.
+h4: Giữ được điều chính đáng vốn có trong mình thì không lỗi. Không cần làm thêm điều gì lạ. Lúc này đứng vững là đủ.
+h5: Bệnh không do mình làm càn thì đừng cuống lên uống thuốc lung tung. Hãy để yên cho nó qua, sẽ có tin vui. Với bệnh thật thì theo lời bác sĩ, đừng nghe mách nước.
+h6: Thời đã hết mà vẫn cứ đi. Dù lòng ngay, đi không đúng lúc cũng gặp họa. Dừng lại lúc này mới là không làm càn.
+- Có điều ngoài dự tính, hoặc bạn thấy mình bị cuốn vào chuyện không gây ra. Hãy giữ lòng thẳng và làm đúng phần mình. Đừng thêm mưu tính, vì ở quẻ này càng tính càng lệch.
+- Thuận theo tự nhiên thì ổn. Sẽ có việc bất ngờ, tốt hoặc không, nên đừng xếp lịch quá kín. Người sống thật thì gặp chuyện lạ cũng dễ được tin.
+- Làm đúng phận sự, đừng đi tắt và đừng nhận công của người khác. Làm vì việc cần chứ chưa vì thưởng. Lưu lại giấy tờ để khi bị hỏi nhầm thì có cái đưa ra.
+- Học thật, đừng đoán đề hay học tủ. Chỗ nào không biết thì ghi là không biết. Cách này chậm mà vào phòng thi không sợ.
+- Tránh đầu cơ, tránh lời hứa lãi lớn. Tiền kiếm bằng công sức thì giữ được. Coi chừng mất của vì bất cẩn, như con trâu buộc bên đường.
+- Chân thật thì tốt, thử lòng nhau thì hỏng. Nói điều mình nghĩ, và tin điều người kia nói cho tới khi có lý do để không tin. Đừng ghen vì chuyện mình đoán.
+- Để con phát triển tự nhiên, đừng đem ước mơ của mình đặt lên vai con. Con bị đổ lỗi thì nghe con kể hết đã. Dạy con nói thật bằng cách không phạt khi con nói thật.
+- Bệnh có thể tới bất ngờ mà không phải do mình ăn ở sai. Hãy khám đúng nơi, đừng tự chữa và đừng nghe đồn. Nhiều chứng nhẹ chỉ cần nghỉ ngơi là qua.
+- Dễ có chuyện bất ngờ như đổi giờ, đổi đường. Mang theo giấy tờ và chút tiền dự phòng. Không có việc chính đáng thì đừng đi cho vui vào lúc này.
+- Có thể bạn bị oan hoặc bị nghi lầm. Hãy giữ bằng chứng, trả lời đúng sự thật và ngắn gọn. Đừng trả đũa, vì làm vậy là đang đúng hóa sai.
+- Đừng thay đổi vội, cũng đừng nghe người bán giục. Nhà đang yên thì cứ để yên. Xem lại hệ thống điện và cột thu lôi vì tượng quẻ là sấm dưới trời.
+- Có thể người khác cầm nhầm hoặc người qua đường mang đi, đúng chuyện con trâu ở hào 3. Đừng nghi người nhà trước. Hỏi người bảo vệ và xem lại máy quay nếu có.
+- Khai đúng sự thật, kể cả điều bất lợi nhỏ. Sai lệch vì muốn cho đẹp hồ sơ sẽ thành chuyện lớn. Có trục trặc ngoài ý muốn thì giải thích bằng văn bản.
+trieu: Con chim mới bị nhốt, đập cánh vào nan lồng tới tróc cả lông. Lồng không rộng thêm chút nào, chỉ có cánh bị đau. Con chim khác đậu yên trên cành, ăn uống đều, giữ cho đôi cánh lành. Một hôm người ta quên cài cửa, và chỉ con chim còn khỏe cánh bay được. Điềm này nói với người đang bị bó: đừng làm hại đôi cánh của mình trong lúc chờ.
 hoi: Việc này mình làm vì đúng, hay vì mong một phần thưởng?
 @26 Cát
 nho: Tích lũy lớn, giữ sức lớn.
 tu: tích lũy lớn, kìm giữ, học rộng, chuẩn bị
 loi: Lợi khi giữ chính đáng. Ra ngoài giúp đời thì tốt, vượt được việc lớn.
 tuong: Trời nằm trong núi, sức lớn được giữ lại. Người quân tử học nhiều lời hay việc tốt của người trước để nuôi đức mình.
-h1: Có nguy, nên dừng lại.
-h2: Xe tự tháo trục, biết mình chưa nên đi.
-h3: Ngựa hay chạy đua, vẫn cần chịu khó tập luyện mỗi ngày rồi hãy đi.
-h4: Gắn thanh ngang vào sừng nghé: ngăn từ lúc còn nhỏ thì rất tốt.
-h5: Lợn đã thiến thì nanh không dữ: trị từ gốc, tốt.
-h6: Đường trời thênh thang, tích đủ rồi thì hanh thông.
-g: Đang tích lực, có vật giữ lại | Lớn, nhưng phải đủ chín | Nâng tay nghề, chờ việc lớn | Rất hợp học sâu | Tích lũy tốt, vốn dày dần | Chín chắn, tiến chậm | Uốn nắn từ nhỏ | Tập luyện đều, đừng quá sức | Chuẩn bị kỹ rồi mới đi xa | Kìm nóng nảy thì xong | Hợp tích đồ, xây kiên cố | Nằm trong kho, tủ kín | Đủ hồ sơ rồi sẽ thông
+h1: Có nguy ở phía trước nên dừng lại. Hào này nóng muốn đi mà bị giữ, dừng là có lợi. Đừng thử sức với điều mình chưa rõ.
+h2: Xe tự tháo trục, biết mình chưa nên đi. Đây không phải là hỏng, mà là chủ động nghỉ. Ở giữa nên biết lúc nào thôi, vì vậy không lo gì.
+h3: Ngựa hay đuổi nhau trên đường. Đã đi được nhưng vẫn nhớ khó, ngày ngày tập đánh xe và phòng thân. Tập như vậy rồi đi đâu cũng lợi.
+h4: Gắn thanh ngang lên trán con nghé khi sừng chưa mọc. Ngăn từ lúc nhỏ thì không ai đau, nên rất tốt. Thói xấu mới chớm là lúc dễ sửa nhất.
+h5: Con lợn đã thiến thì nanh không còn dữ. Không bẻ nanh mà trị từ gốc tính hung hăng, nên tốt. Hãy tìm nguyên nhân thay vì chống đỡ biểu hiện.
+h6: Đường trời thênh thang. Tích đủ rồi, cửa mở ra, đi lại thông suốt. Bao năm nhịn và học nay dùng được hết.
+- Bạn đang tích lực, và có một vật giữ lại không cho đi sớm. Trời nằm trong lòng núi: chứa được rất nhiều nếu chịu đứng yên. Hãy coi thời gian bị giữ là thời gian được học.
+- Lớn, nhưng phải đủ chín. Khi cửa mở thì đường rất rộng, đúng như hào trên cùng. Mỗi tuần thêm một điều vào kho của mình.
+- Nâng tay nghề và chờ việc lớn. Người trên đang thử độ bền của bạn. Khi được mời ra ngoài làm việc chung thì nên nhận, vì quẻ nói không ăn cơm nhà thì tốt.
+- Rất hợp học sâu, học lời hay việc tốt của người xưa. Đọc sách gốc, ghi chép thành hệ thống. Tập đều mỗi ngày như người tập ngựa.
+- Tích lũy tốt, vốn dày dần. Kìm việc chi tiêu theo hứng thì tiền ở lại. Nên đầu tư vào học nghề trước, vào chỗ khác sau.
+- Chín chắn, tiến chậm. Hãy cho nhau thời gian để biết thật kỹ. Có nóng giận thì dừng lại trước khi nói, vì quẻ này mạnh ở chỗ kìm được.
+- Uốn nắn từ nhỏ, đúng chuyện con nghé gắn thanh ngang. Đặt giới hạn sớm, nhẹ và rõ. Cho con làm việc nhà để con biết sức mình.
+- Tập luyện đều, đừng quá sức. Sức đang tích lại nên ăn đủ chất và ngủ đủ. Đầy bụng, tăng cân hoặc tức ngực thì nên đi khám.
+- Chuẩn bị kỹ rồi mới đi xa. Lần đầu có thể bị hoãn, hoãn là may. Khi đã đủ người đủ đồ thì đi việc lớn rất hợp.
+- Kìm nóng nảy thì xong. Đừng bẻ nanh con lợn, hãy tìm điều làm nó hung dữ. Hai bên ngồi lại sau khi nguội thì thỏa thuận được.
+- Hợp tích đồ, xây kiên cố, làm kho. Đất gần núi thì xem kỹ độ dốc và thoát nước. Đủ tiền rồi mới khởi công thì một lần là xong.
+- Nằm trong kho, tủ kín, hộp lớn, dưới nhiều lớp đồ. Đồ còn nguyên vì được chứa kín. Mở từng ngăn và xem tận đáy.
+- Đủ hồ sơ rồi sẽ thông. Hiện bị giữ lại để bổ sung, cứ bổ sung cho dày. Khi đã nhận thì các bước sau đi rất nhanh.
+trieu: Hai bên dàn trận giữ nhau, bên trong bị vây nhiều ngày. Tướng không cho xông ra ngay, mà bắt quân ăn no, mài gươm, tập hàng ngũ. Tới một buổi sương dày, ông mở cổng thành, và chỉ một đợt là phá được vòng vây. Người ngoài tưởng thắng trong một buổi sáng. Thật ra trận ấy thắng từ những ngày ngồi yên chuẩn bị.
 hoi: Mình đã tích đủ chưa, hay chỉ đang nóng lòng muốn đi?
 @27 Bình
 nho: Xem mình nuôi gì và nuôi bằng cách nào.
 tu: nuôi dưỡng, ăn uống, lời nói, tự lập
 loi: Giữ chính đáng thì tốt. Hãy xem người ta nuôi ai, và tự mình tìm cái ăn ra sao.
 tuong: Sấm dưới chân núi. Hình quẻ như cái miệng mở. Người quân tử cẩn thận lời nói và chừng mực ăn uống: một thứ đi ra, một thứ đi vào.
-h1: Bỏ rùa thiêng của mình mà thèm miếng ăn của người thì xấu.
-h2: Trông vào nơi không đúng để được nuôi, cứ đi thì xấu.
-h3: Nuôi sai đường, giữ mãi thì xấu, mười năm không dùng được.
-h4: Nhờ người dưới giúp để nuôi người thì tốt. Nhìn chăm chú như cọp, chí bền thì không lỗi.
-h5: Chưa đủ sức thì ở yên theo người hiền là tốt. Chưa nên vượt việc lớn.
-h6: Mọi người nhờ mình mà được nuôi. Biết lo thì tốt, làm được việc lớn.
-g: Cần xem lại nguồn nuôi dưỡng | Tốt nếu tự lập | Hợp việc chăm sóc, ăn uống, giáo dục | Đọc sách tốt như ăn món lành | Đủ ăn, đừng thèm của người | Chăm nhau từ bữa cơm, lời nói | Chú ý bữa ăn và lời dạy | Ăn uống điều độ | Mang đủ đồ ăn uống | Vạ từ miệng, nên nói ít | Sửa bếp thì hợp | Tìm ở bếp, bàn ăn | Đọc kỹ lời khai
+h1: Có con rùa thiêng của mình mà bỏ đó, lại nhìn người ta nhai tới chảy nước miếng. Tự mình có đủ mà đi thèm của người thì xấu. Hãy kể ra ba điều tốt mình đang có.
+h2: Lúc quay xuống dưới, lúc trèo lên gò cao để xin ăn. Trông vào nơi không đúng để được nuôi thì cứ đi là xấu. Hãy tự làm lấy phần cơ bản trước.
+h3: Nuôi trái đường, giữ mãi như vậy thì xấu. Mười năm cũng không dùng được gì. Có thói quen nào chỉ sướng lúc đầu mà hại về sau thì nên bỏ.
+h4: Nhờ người dưới giúp để nuôi được nhiều người nên tốt. Nhìn chăm chăm như cọp, muốn đuổi theo tới cùng. Lòng muốn ấy dùng cho việc chung thì không lỗi.
+h5: Chưa đủ sức nuôi người thì theo người hiền, ở yên giữ chính đáng là tốt. Chưa nên vượt việc lớn. Nhận sự giúp đỡ với lòng biết ơn.
+h6: Mọi người nhờ mình mà được nuôi. Trách nhiệm nặng nên phải biết lo, biết lo thì tốt. Đủ sức làm việc lớn.
+- Cần xem lại nguồn nuôi dưỡng của mình: ăn gì, đọc gì, nghe ai. Tượng quẻ là cái miệng đang mở. Lời nói ra và thức ăn đưa vào đều qua chỗ ấy, nên giữ cả hai.
+- Tốt nếu tự lập, xấu nếu trông chờ. Thời gian tới kết quả phụ thuộc vào thói quen hằng ngày hơn là may mắn. Bỏ một thói quen hại và thay bằng một thói quen lành.
+- Hợp việc chăm sóc, ăn uống, giáo dục, đào tạo. Nếu quản lý người khác, hãy xem họ có đủ điều kiện để làm việc không. Tránh nói nhiều về chuyện người khác.
+- Đọc sách tốt như ăn món lành, đọc vặt như ăn quà vặt. Chọn ít mà nhai kỹ. Bớt giờ lướt điện thoại, vì đó cũng là thứ mình đang ăn vào.
+- Đủ ăn, đừng thèm của người. So sánh với người khác là chỗ sinh ra chi tiêu sai. Dành tiền cho sức khỏe và việc học trước.
+- Chăm nhau từ bữa cơm và lời nói. Một người nuôi mãi thì mệt, nên hai bên phải cùng góp. Hãy hỏi người kia đang cần gì thay vì đoán.
+- Chú ý bữa ăn và lời dạy của con. Ăn cùng nhau, tắt màn hình. Con nghe cách cha mẹ nói về người khác và sẽ nói y như vậy.
+- Ăn uống điều độ, nhai kỹ, không ăn khuya. Đây là quẻ về nuôi thân nên thay đổi bữa ăn có tác dụng rõ. Vấn đề răng, dạ dày kéo dài thì nên đi khám.
+- Mang đủ đồ ăn uống, chú ý vệ sinh ăn dọc đường. Chưa hợp cho chuyến đi mạo hiểm qua sông biển. Đi để học hỏi người giỏi thì tốt.
+- Vạ từ miệng mà ra, nên nói ít lại. Ngừng nói về người kia với người ngoài. Một câu nhận lỗi đúng lúc hơn mười câu giải thích.
+- Sửa bếp thì hợp, đây là nơi nuôi cả nhà. Để ý nước sạch, chỗ chứa đồ ăn. Mua nhà thì xem gần chợ, gần trường có thuận không.
+- Tìm ở bếp, bàn ăn, tủ đồ ăn, túi đi chợ. Có khi đang ở trong hộp hoặc giữa hai vật úp lại. Hỏi người nấu cơm trong nhà.
+- Đọc kỹ lời khai, vì sai ở câu chữ. Trả lời đúng điều người ta hỏi, không thêm. Giấy tờ về thực phẩm, y tế, học tập thì thuận hơn loại khác.
+trieu: Khương Tử Nha ngồi câu bên sông Vị, tuổi đã cao mà vẫn thong thả. Vua Văn Vương đi săn ngang qua, nói chuyện một lúc thì mời ông lên xe cùng về. Về sau ông giúp nhà Chu dựng nên nghiệp lớn. Trước ngày ấy, không ai biết ông lão câu cá là ai. Điềm này khen người nuôi được tài và chí của mình cho tới khi gặp người hiểu.
 hoi: Mỗi ngày mình đang đưa gì vào miệng, vào mắt, vào tâm trí?
 @28 Khó
 nho: Xà nhà oằn vì quá tải: phải hành động khác thường.
 tu: quá tải, vượt mức, khẩn cấp, chống đỡ
 loi: Cột nhà cong xuống. Cần đi ngay tìm cách giải quyết thì hanh thông.
 tuong: Nước đầm ngập cả cây. Người quân tử đứng một mình không sợ, lánh đời không buồn. Bốn hào dương ở giữa quá nặng, hai đầu âm quá yếu.
-h1: Lót cỏ tranh trắng bên dưới: cẩn thận hết mức thì không lỗi.
-h2: Cây dương khô đâm rễ, ông già lấy vợ trẻ. Khác thường mà vẫn lợi.
-h3: Cột oằn xuống, xấu, vì cứng quá không ai đỡ được.
-h4: Cột được chống lên, tốt. Có lòng tính khác thì đáng tiếc.
-h5: Cây khô nở hoa, đẹp mà không lâu. Không lỗi cũng không khen.
-h6: Lội nước sâu ngập đầu. Xấu, nhưng dám làm việc phải làm nên không trách.
-g: Gánh quá nặng, cần giảm tải | Đổi được nếu xử lý sớm | Quá nhiều việc, phải chia bớt | Học quá tải, nên bỏ bớt | Nợ hoặc chi vượt sức, cần cắt ngay | Chênh lệch, cần cân lại | Đừng đặt kỳ vọng quá nặng | Coi chừng kiệt sức, nên nghỉ và đi khám | Tránh chở quá nặng, tránh nước sâu | Căng quá, cần người đỡ giữa | Kiểm tra dầm, cột, mái | Bị vật nặng đè lên | Quá hạn hoặc quá mức, xử lý gấp
+h1: Dùng cỏ tranh trắng lót dưới đồ lễ. Đặt xuống đất cũng được, nhưng lót thêm cho chắc, cẩn thận đến vậy thì không lỗi. Lúc nặng gánh, kỹ một chút không bao giờ thừa.
+h2: Cây dương khô đâm rễ mới, ông già lấy vợ trẻ. Chuyện khác thường mà vẫn có lợi, vì sức sống quay lại từ gốc. Một cách làm lạ lúc này có thể cứu được việc.
+h3: Cột oằn xuống, xấu. Hào này cứng quá, không nghe ai nên không ai đỡ được. Hãy để người khác giúp trước khi gãy.
+h4: Cột được chống cho cao lên nên tốt. Đỡ được rồi mà còn nghĩ ngợi điều khác thì đáng tiếc. Tập trung lo cho xong cái cột.
+h5: Cây dương khô nở hoa. Đẹp đấy, nhưng hoa làm cạn nhựa, không lâu. Không lỗi cũng chẳng đáng khen, đừng dồn sức cho cái vẻ bên ngoài.
+h6: Lội nước sâu tới ngập đầu. Kết quả xấu, nhưng dám làm việc phải làm thì không ai trách. Trước khi lội, hãy hỏi có cầu nào khác không.
+- Gánh đang quá nặng, giống cái xà nhà oằn ở giữa vì hai đầu yếu. Đây là lúc hành động nhanh chứ không phải chịu thêm. Hôm nay hãy bỏ bớt một việc và gọi một người giúp.
+- Đổi được nếu xử lý sớm. Quẻ này xấu ở chỗ để lâu, chứ đi ngay thì thông. Sau đợt này cần sắp xếp lại để không quá tải lần nữa.
+- Quá nhiều việc dồn vào một người. Nói thẳng với người trên bằng con số cụ thể, xin chia bớt hoặc dời hạn. Lúc bất thường thì cách làm khác lệ cũng được chấp nhận.
+- Học quá tải, nên bỏ bớt môn phụ, lớp phụ. Ngủ đủ quan trọng hơn thêm một giờ học khuya. Chỉ giữ phần chịu lực: vài chương quyết định điểm.
+- Nợ hoặc chi vượt sức, cần cắt ngay. Bán bớt thứ không cần để đỡ cái cột. Thương lượng với chủ nợ sớm thì còn đường, để muộn thì gãy.
+- Có sự chênh lệch về tuổi, về sức hoặc về công góp. Vẫn thành được nếu cả hai chịu san lại. Một người gánh hết thì sớm muộn cũng oằn.
+- Đừng đặt kỳ vọng quá nặng lên con. Con im lặng không có nghĩa là con chịu được. Bớt một lớp học thêm và hỏi con đang lo điều gì.
+- Coi chừng kiệt sức, huyết áp, lưng và cột sống. Nên nghỉ ngay và đi khám, đừng ráng thêm một tuần. Đau ngực, khó thở, yếu tay chân thì phải đi cấp cứu.
+- Tránh chở quá nặng, tránh lội nước sâu. Đi thì bớt đồ và chia chặng. Đường ngập thì quay lại, đừng đoán độ sâu.
+- Căng quá, cần một người đỡ ở giữa. Cả hai bên đều cứng nên nói tay đôi dễ gãy. Chấp nhận một giải pháp tạm để hạ nhiệt trước.
+- Kiểm tra dầm, cột, mái ngay, đặc biệt chỗ võng hoặc nứt. Bớt đồ nặng trên gác. Phải chống đỡ tạm trước, rồi mới tính sửa lớn.
+- Bị vật nặng đè lên, hoặc rơi xuống chỗ có nước. Nhấc những thùng to ra mới thấy. Có thể đã cong hoặc hỏng một phần.
+- Quá hạn hoặc quá mức quy định, phải xử lý gấp trong hôm nay. Xin gia hạn bằng văn bản và nêu rõ lý do. Làm đúng chỗ quan trọng nhất trước.
+trieu: Nằm mơ thấy tiền đầy tay, mừng tới bật dậy, mở tay ra thì chẳng có đồng nào. Ai cũng từng có giấc mơ như thế. Điềm này không chê người nghèo, chỉ nhắc rằng thứ vừa thấy chưa phải là của mình. Đừng đem tiền trong mơ ra tiêu, đừng gánh thêm vì tưởng sắp có. Thức dậy rồi thì hãy làm việc có thật trước mắt.
 hoi: Cây cột nào trong đời mình đang oằn, và bỏ bớt được gì ngay hôm nay?
 @29 Khó
 nho: Hiểm chồng hiểm: giữ lòng tin và cứ chảy như nước.
 tu: hiểm trở, thử thách, bền lòng, luyện tập
 loi: Có lòng thành, giữ được cái tâm thì hanh thông, hành động được quý trọng.
 tuong: Nước đến liên tiếp. Người quân tử giữ đức đều và tập đi tập lại việc dạy dỗ. Nước gặp hố thì chảy đầy rồi đi tiếp, không bỏ tính của mình.
-h1: Rơi vào hố trong hố, xấu, vì lạc đường.
-h2: Trong hố có nguy, chỉ nên cầu điều nhỏ.
-h3: Tới lui đều hiểm, hãy tạm dừng, đừng động.
-h4: Một chén rượu, một giỏ cơm, đồ sành đưa qua cửa sổ. Đơn sơ mà thật lòng thì cuối cùng không lỗi.
-h5: Hố chưa đầy, nước vừa bằng mặt. Sắp ra khỏi hiểm, không lỗi.
-h6: Bị trói bằng dây, đặt trong bụi gai ba năm. Xấu, vì bỏ đường phải.
-g: Khó khăn nối tiếp, cần bình tĩnh | Qua được nếu bền lòng | Nhiều thử thách, làm chắc từng bước | Khó, luyện nhiều lần sẽ qua | Tránh mạo hiểm và vay mượn | Có nỗi lo ngầm, nên nói thật | Con cần được trấn an | Đừng chủ quan, nên đi khám | Tránh sông nước và đường vắng | Dễ sa lầy, nên có người tư vấn | Đề phòng ngập, thấm | Rơi vào chỗ trũng, gần nước | Trắc trở, chuẩn bị phương án khác
+h1: Ở trong hố lại rơi vào hố nữa. Hào này yếu, ở tận đáy, quen với cái nguy mà không thấy nguy nên xấu. Hãy nhận ra mình đang ở đâu đã.
+h2: Trong hố còn hiểm, chỉ nên cầu điều nhỏ. Có chút sức ở giữa nên cầu nhỏ thì được. Mỗi ngày qua được một việc là thành công.
+h3: Tới cũng hiểm, lui cũng hiểm. Lúc này động vào chỉ lún sâu hơn. Tạm dừng, kê cái gối mà nghỉ, đừng làm gì vội.
+h4: Một chén rượu, hai giỏ cơm, đựng bằng đồ sành, đưa qua cửa sổ. Lúc khó, lễ nghi bớt hết, chỉ cần thật lòng. Nói thẳng, nói giản dị thì cuối cùng không lỗi.
+h5: Hố chưa đầy tràn, nước vừa bằng mặt. Sắp ra khỏi chỗ hiểm nên không lỗi. Đừng tham thêm gì vào lúc này, chỉ cần ra cho êm.
+h6: Bị trói bằng dây thừng, đặt trong bụi gai, ba năm không ra được. Vì bỏ đường phải mà tìm cách tắt. Quay lại cách ngay thẳng là cách cởi trói duy nhất.
+- Khó khăn nối tiếp nhau, qua một cái lại gặp cái khác. Nước chảy qua chỗ hiểm mà không đổi tính, bạn cũng giữ được điều mình tin. Chia việc thành từng bước nhỏ và chỉ nhìn bước kế tiếp.
+- Qua được nếu bền lòng. Đoạn khó này sẽ làm bạn quen với việc khó, chữ Tập trong tên quẻ cũng có nghĩa là luyện nhiều lần. Đừng tự cô lập, hãy có một người biết tình hình của mình.
+- Nhiều thử thách, làm chắc từng bước. Đừng nhận thêm rủi ro, đừng ký điều chưa rõ. Giữ chữ tín trong lúc khó thì về sau người ta nhớ.
+- Khó, nhưng luyện nhiều lần sẽ qua. Làm đi làm lại một dạng bài cho tới khi quen. Nghỉ đúng lúc, vì cố khi đầu óc lún thì chỉ thêm rối.
+- Tránh mạo hiểm và vay mượn, nhất là vay để trả nợ cũ. Chỉ nhắm mục tiêu nhỏ: đủ sống tháng này. Ai rủ gỡ nhanh thì đừng nghe.
+- Có nỗi lo ngầm chưa nói ra. Hãy nói thật, nói giản dị, như chén rượu đưa qua cửa sổ. Nếu mối quan hệ làm bạn sợ hoặc đau thì hãy tìm người giúp.
+- Con cần được trấn an. Hỏi nhẹ xem con có bị ai làm khó không. Để ý khi con chơi gần ao hồ, sông suối.
+- Đừng chủ quan với thận, tai, tiết niệu, máu huyết. Nên đi khám và theo đủ đợt chữa. Buồn lo kéo dài cũng là bệnh cần chữa, hãy nói với bác sĩ hoặc người thân.
+- Tránh sông nước, đường vắng và đi đêm. Hoãn được thì hoãn. Phải đi thì báo người nhà lịch trình và đi cùng người khác.
+- Dễ sa lầy, càng đẩy càng lún. Nên có người tư vấn giỏi luật trước khi trả lời. Chấp nhận một kết quả nhỏ mà chắc.
+- Đề phòng ngập, thấm, tầng hầm ẩm. Chưa nên mua hoặc động thổ. Xem lại đường thoát nước trước mùa mưa.
+- Rơi vào chỗ trũng, cống, gần nước. Khó thấy và có thể trôi đi rồi. Tìm chỗ thấp nhất trên đường mình đã đi.
+- Trắc trở nhiều nơi, chuẩn bị phương án khác. Mỗi lần chỉ giải quyết một yêu cầu. Giữ biên nhận và đừng nhờ đường tắt.
+trieu: Đêm rằm, mặt trăng nằm tròn dưới đáy nước, sáng và gần như với tay là tới. Người ta thò tay xuống vớt, nước động, trăng vỡ ra thành trăm mảnh. Đợi nước lặng, trăng lại tròn, lại vớt, lại vỡ. Điều mình muốn có thật, nhưng nó không nằm ở chỗ mình đang tìm. Hãy ngẩng đầu lên trước khi thò tay xuống lần nữa.
 hoi: Trong chỗ khó này, điều gì ở mình không thay đổi?
 @30 Cát
 nho: Sáng thì phải bám vào chỗ đúng.
 tu: ánh sáng, bám vào, văn minh, sáng suốt
 loi: Lợi khi giữ chính đáng thì hanh thông. Nuôi tính hiền thuận như bò cái thì tốt.
 tuong: Ánh sáng nối tiếp ánh sáng. Bậc đại nhân lấy cái sáng liên tục mà soi bốn phương. Lửa cần củi để cháy, người cần chỗ dựa đúng.
-h1: Bước đi còn rối, biết kính cẩn thì không lỗi.
-h2: Ánh vàng ở giữa, rất tốt.
-h3: Mặt trời xế, không gõ vò mà hát thì lại than già. Hãy vui với điều đang có.
-h4: Đến đột ngột, cháy bùng, rồi tắt, rồi bị bỏ. Nóng vội thì hỏng.
-h5: Nước mắt như mưa, lo buồn than thở, nhờ biết lo mà tốt.
-h6: Ra quân trừ kẻ cầm đầu, không bắt kẻ theo. Không lỗi.
-g: Sáng rõ, nhiều người biết đến | Tốt nếu giữ được lâu | Hợp văn hóa, truyền thông, kỹ thuật | Sáng dạ, học tốt | Có tiếng hơn có miếng, đừng phô | Nồng nhiệt, coi chừng nóng nảy | Thông minh, cần dạy điềm tĩnh | Nghỉ mắt, tránh thức khuya | Đi ban ngày thuận | Làm rõ sự thật thì thắng | Chú ý bếp lửa và điện | Ở chỗ sáng, gần bếp hoặc đèn | Rõ ràng, giấy tờ thuận
+h1: Sáng sớm, bước chân còn lộn xộn. Biết kính cẩn, chậm lại một chút thì tránh được lỗi. Hãy dành vài phút đầu ngày để xếp việc.
+h2: Ánh sáng màu vàng ở giữa trời, rất tốt. Vừa sáng vừa giữ mực, không chói ai. Làm việc theo lối ấy thì được bền.
+h3: Mặt trời xế. Không gõ vò mà hát thì lại ngồi than tuổi già. Điều gì đến lúc xế thì cứ xế, hãy vui với điều đang có.
+h4: Đến đột ngột, bùng lên, rồi cháy rụi, rồi bị bỏ. Lửa không có chỗ bám thì tắt ngay. Đừng làm gì theo cơn bốc đồng lúc này.
+h5: Nước mắt như mưa, buồn lo than thở. Người ở ngôi cao mà biết lo nên cuối cùng tốt. Lo lắng ở đây làm mình cẩn thận, đừng xấu hổ vì nó.
+h6: Vua sai ra quân, trừ kẻ cầm đầu mà tha người bị lôi theo. Sáng suốt thì biết đâu là gốc. Sửa đúng gốc thì không lỗi.
+- Việc đang sáng rõ, nhiều người biết đến. Lửa phải bám vào củi mới cháy, nên hãy hỏi mình đang bám vào điều gì. Bám đúng chỗ thì sáng lâu, bám sai thì bùng rồi tắt.
+- Tốt nếu giữ được lâu. Hai mặt trời nối nhau, hôm nay và ngày mai, nghĩa là phải sáng đều. Nuôi tính hiền hòa để bớt nóng.
+- Hợp văn hóa, truyền thông, kỹ thuật, giảng dạy. Bạn dễ được chú ý nên làm gì cũng nên minh bạch. Tránh hứa trong lúc hăng.
+- Sáng dạ, học tốt, hiểu nhanh. Phải có tài liệu và thầy để bám vào, đừng học lung tung theo hứng. Giữ mắt và giữ giấc ngủ.
+- Có tiếng hơn có miếng, đừng phô. Kiểm tra giấy tờ rõ ràng trước khi bỏ tiền. Hàng nóng, giá lên nhanh thì đừng chạy theo.
+- Nồng nhiệt, nhưng coi chừng nóng nảy. Giận thì đi ra ngoài một lúc rồi hãy nói. Tình cảm cần có việc chung để bám vào, không chỉ cảm xúc.
+- Con thông minh, nhanh ý, cần dạy điềm tĩnh. Cho con làm việc cần kiên nhẫn như trồng cây, xếp hình. Đừng khen con sáng dạ quá nhiều.
+- Nghỉ mắt, tránh thức khuya, tránh nóng trong. Tim và huyết áp nên được kiểm tra. Mắt mờ, đau đầu, hồi hộp kéo dài thì đi khám.
+- Đi ban ngày thuận, đi về phía nam cũng hợp tượng quẻ. Mang nước và che nắng. Chú ý xe quá nóng máy.
+- Làm rõ sự thật thì thắng. Đưa chứng cứ ra ánh sáng, nói ít mà rõ. Chỉ nhắm vào điểm gốc, bỏ qua người bị kéo theo.
+- Chú ý bếp lửa và điện, đây là lời nhắc đầu tiên của quẻ Hỏa. Nhà sáng, nhiều cửa thì hợp. Nên có bình chữa cháy.
+- Ở chỗ sáng, gần bếp, gần đèn hoặc cửa sổ hướng nắng. Có thể kẹp trong sách, giấy tờ. Bật đèn lên, nhìn ngang tầm mắt.
+- Rõ ràng, giấy tờ thuận. Giấy phép, chứng nhận, bằng cấp càng hợp. Kiểm tra lại chữ in và bản sao cho sắc nét.
+trieu: Ngày rằm tháng giêng, người xưa bày hương hoa đón ông Thiên Quan, vị quan nhà trời xuống ban phúc. Nhà nào cũng thắp đèn từ sớm để ông thấy lối vào. Phúc trong chuyện này không phải tự rơi xuống, mà đến nơi có đèn sáng. Đèn là lòng ngay, là việc làm rõ ràng. Gặp điềm này thì vui, và nhớ giữ cho ngọn đèn đừng tắt.
 hoi: Ngọn lửa của mình đang bám vào điều gì để cháy?
 @31 Cát
 nho: Cảm nhau tự nhiên, bằng lòng trống không thành kiến.
 tu: cảm ứng, rung động, giao cảm, gần nhau
 loi: Hanh thông, lợi khi chính đáng. Cưới gả thì tốt.
 tuong: Trên núi có đầm, nước thấm xuống, núi nhận lấy. Người quân tử để lòng trống mà tiếp nhận người khác.
-h1: Cảm ở ngón chân cái, mới rung động, chưa có gì.
-h2: Cảm ở bắp chân, động vội thì xấu, ở yên thì tốt.
-h3: Cảm ở đùi, cứ chạy theo người khác thì đáng tiếc.
-h4: Giữ chính đáng thì tốt, hết hối. Lòng lăng xăng thì chỉ bạn quen mới theo.
-h5: Cảm ở lưng, không hối nhưng cũng chưa rộng.
-h6: Cảm ở mép và lưỡi, chỉ nói suông.
-g: Có sự rung động và tương tác | Tốt nếu thật lòng | Hợp giao tiếp, thuyết phục | Hứng thú thì học nhanh | Được nhờ quan hệ | Rất hợp tình duyên và cưới hỏi | Gần gũi, hiểu nhau | Dễ nhạy cảm, nên thư giãn | Đi thăm người thân thì vui | Đồng cảm là hòa | Nhà ấm cúng | Người khác báo tin cho | Nói chuyện trực tiếp thì thuận
+h1: Cảm ở ngón chân cái. Mới có ý muốn đi chứ chưa đi được bước nào. Chưa cần kết luận gì, cứ để ý lòng mình thêm.
+h2: Cảm ở bắp chân, chân động trước khi đầu kịp nghĩ. Vội thì xấu, ở yên thì tốt. Hãy đợi người kia có dấu hiệu rõ.
+h3: Cảm ở đùi, đùi chỉ biết chạy theo thân. Cứ bám theo ý người khác mà đi thì đáng tiếc. Hãy hỏi điều này là mình muốn, hay mình bị cuốn.
+h4: Cảm từ lòng mình. Giữ chính đáng thì tốt và hết hối. Lòng lăng xăng tính toán thì chỉ vài bạn quen theo, lòng yên thì người ta tự đến.
+h5: Cảm ở lưng, chỗ ít động lòng nhất. Không hối, nhưng cũng chưa đi được sâu. Cần cởi mở thêm một chút.
+h6: Cảm ở mép, ở lưỡi. Chỉ là lời nói, chưa có gì phía sau. Nghe lời ngọt thì đợi xem việc làm.
+- Có sự rung động giữa bạn và người khác, hoặc giữa bạn và một việc. Đầm nước ở trên núi thấm xuống, núi rỗng nên nhận được. Muốn cảm được người thì lòng mình phải trống, đừng mang sẵn kết luận.
+- Tốt nếu thật lòng. Quan hệ sẽ nảy nở tự nhiên, càng ép càng chậm. Hãy để ý lời nói và việc làm có đi cùng nhau không.
+- Hợp giao tiếp, thuyết phục, chăm sóc khách. Lắng nghe trước rồi mới trình bày thì được việc. Hứa ít, làm hơn lời hứa.
+- Hứng thú thì học nhanh, nên bắt đầu từ phần mình thích. Học với người mình quý cũng vào hơn. Có hứng rồi phải có lịch, kẻo hứng qua là hết.
+- Được nhờ quan hệ. Người giới thiệu đáng tin thì việc thuận. Đừng chi tiền vì cảm động nhất thời, để qua một đêm.
+- Rất hợp tình duyên và cưới hỏi, đây là quẻ của trai gái cảm nhau. Người mạnh hơn nên hạ mình trước. Yêu thì nói ra, nhưng đừng chỉ nói.
+- Gần gũi, hiểu nhau không cần nhiều lời. Ngồi nghe con kể mà không ngắt. Con cảm được tâm trạng của cha mẹ nên hãy giữ nhà êm.
+- Dễ nhạy cảm, dễ lây cảm xúc của người khác nên cần thư giãn. Đi bộ, thở sâu, bớt cà phê. Đau chân, đau lưng lan dần thì nên đi khám.
+- Đi thăm người thân, người thương thì vui. Chưa hẹn rõ thì đừng tới bất ngờ. Đi vì lòng muốn, đừng đi vì bị rủ.
+- Đồng cảm là hòa. Hãy nhắc lại lời của bên kia cho đúng ý họ rồi mới nói ý mình. Đôi khi họ chỉ cần được nghe.
+- Nhà ấm cúng, hợp để đón người mới về. Chọn nhà nơi mình bước vào thấy nhẹ lòng, rồi vẫn phải kiểm tra kỹ. Để ý chỗ thấm nước từ trên cao.
+- Người khác báo tin cho, hoặc bạn chợt nhớ ra. Đừng lục tìm quá căng, nghỉ một lúc lại thấy. Hỏi người trẻ trong nhà.
+- Nói chuyện trực tiếp thì thuận hơn gửi giấy. Thái độ thật lòng làm người ta muốn giúp. Nhưng lời hứa miệng vẫn cần xin xác nhận bằng giấy.
+trieu: Hạt giống nằm dưới đất suốt mùa đông, không ai nhớ tới. Một buổi sáng có mưa phùn, mặt đất nứt một đường nhỏ, và một mầm xanh nhú lên. Nó bé tới mức chỉ người cúi xuống mới thấy. Chuyện mới giữa người với người cũng bắt đầu như thế. Đừng giẫm lên, đừng kéo cho mau lớn, chỉ cần tưới.
 hoi: Mình đang thật sự cảm, hay chỉ nói cho hay?
 @32 Cát
 nho: Lâu bền nhờ thay đổi mà vẫn giữ hướng.
 tu: bền lâu, ổn định, nhất quán, vợ chồng
 loi: Hanh thông, không lỗi, lợi khi chính đáng và có hướng để đi.
 tuong: Sấm và gió luôn đi với nhau. Người quân tử đứng vững không đổi phương hướng. Bền không phải là đứng im, mà là đổi trong một hướng không đổi.
-h1: Mới vào đã đòi sâu và bền ngay, xấu.
-h2: Hết hối, nhờ giữ được mức giữa.
-h3: Không giữ được đức của mình thì có khi phải xấu hổ.
-h4: Đi săn ở chỗ không có chim: bền sai chỗ thì vô ích.
-h5: Giữ một mực thuận theo thì hợp vai người theo, không hợp vai người quyết.
-h6: Lay động mãi không yên thì xấu.
-g: Ổn định, nên giữ nhịp | Bền nếu kiên trì | Hợp giữ nghề lâu dài | Đều mỗi ngày hơn gắng một lúc | Tích lũy dài hạn | Hợp gắn bó lâu dài | Dạy tính kiên trì | Giữ thói quen tốt | Đi quen đường thì thuận | Giữ lời thì xong | Ở lâu yên ổn | Vẫn ở chỗ thường để | Làm đúng nếp, thuận
+h1: Mới bắt đầu đã đòi sâu và bền ngay. Đào giếng mà muốn có nước từ nhát cuốc đầu thì xấu. Hãy để thời gian làm phần việc của nó.
+h2: Mọi điều hối đều hết, nhờ giữ được mức giữa trong thời gian dài. Không quá hăng, không quá lơi. Cứ như vậy mà tiếp tục.
+h3: Không giữ được đức của mình, lúc thế này lúc thế khác. Rồi sẽ có người làm mình xấu hổ. Đổi ý thì được, nhưng đừng đổi nguyên tắc.
+h4: Đi săn ở cánh đồng không có chim. Bền bỉ nhưng sai chỗ thì vô ích. Hãy đổi chỗ săn trước khi trách mình lười.
+h5: Giữ mãi một mực thuận theo. Người ở vai phụ làm vậy thì tốt, người phải quyết định mà làm vậy thì hỏng. Hãy xem mình đang ở vai nào.
+h6: Lay động mãi không yên. Ở cuối đường dài mà nay sửa mai đổi thì xấu. Ngồi yên một thời gian là việc có ích nhất.
+- Ổn định, nên giữ nhịp đang có. Sấm và gió luôn đi cùng nhau: bền không phải là đứng im mà là đổi trong một hướng không đổi. Hãy xem điều gì là hướng, điều gì chỉ là cách làm.
+- Bền nếu kiên trì. Kết quả tới theo năm chứ không theo ngày. Mỗi quý xem lại một lần, giữ mục tiêu và chỉnh cách làm.
+- Hợp giữ nghề lâu dài, đi sâu vào một việc. Nhảy việc liên tục lúc này sẽ mất nhiều hơn được. Nhưng nếu đã săn mãi nơi không có chim thì hãy đổi chỗ.
+- Đều mỗi ngày tốt hơn gắng một lúc. Chọn giờ cố định và giữ ít nhất một tháng. Mới học thì đừng đòi hiểu sâu ngay.
+- Tích lũy dài hạn, gửi đều hằng tháng. Đừng mua bán liên tục theo tin. Khoản nào giữ nhiều năm không sinh gì thì xem lại.
+- Hợp gắn bó lâu dài, đây là quẻ của vợ chồng. Tình bền nhờ những việc nhỏ lặp lại. Đừng đòi hỏi quá sâu khi mới quen.
+- Dạy tính kiên trì bằng cách cùng con làm một việc tới cùng. Quy tắc trong nhà nên giữ đều, đừng nay cho mai cấm. Con cần sự ổn định hơn là sự mới lạ.
+- Giữ thói quen tốt đang có: giờ ngủ, bữa ăn, đi bộ. Bệnh mạn tính thì theo thuốc lâu dài, đừng tự bỏ. Đổi cách chữa thì hỏi bác sĩ trước.
+- Đi quen đường thì thuận. Chuyến đi định kỳ nên giữ như cũ. Đường mới thì chưa cần thử vào lúc này.
+- Giữ lời thì xong, vì bên kia đang xem bạn có trước sau như một không. Nói một điều và giữ điều đó. Cần kiên nhẫn qua vài lần gặp.
+- Ở lâu yên ổn, không cần chuyển. Sửa chữa định kỳ tốt hơn để hỏng rồi làm lớn. Mua để ở lâu dài thì hợp hơn mua đi bán lại.
+- Vẫn ở chỗ thường để, chỉ là bị che. Tìm lại theo thói quen của mình, từng chỗ một. Đừng xáo tung cả nhà.
+- Làm đúng nếp cũ thì thuận. Theo mẫu đã được duyệt trước đây. Hồ sơ dài kỳ thì đánh dấu ngày gia hạn để khỏi quên.
+trieu: Người đánh cá thả lưới ở đúng khúc sông ấy mỗi sớm, hôm được hôm không. Người khác chê ông không biết đổi chỗ. Rồi tới mùa, đàn cá theo dòng về, tự chui đầy lưới, chỉ mình ông có lưới sẵn ở đó. Người ta bảo ông gặp may. Ông chỉ cười, vì may mắn này ông đã thả lưới chờ suốt cả năm.
 hoi: Điều gì mình muốn giữ mười năm, và cách làm nào cần đổi để giữ được nó?

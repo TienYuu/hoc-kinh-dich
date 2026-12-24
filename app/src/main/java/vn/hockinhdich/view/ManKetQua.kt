@@ -106,7 +106,7 @@ private fun KetLuanVaLyDo(k: KetQua) {
         val (tomTat, tongHop, thoiGian) = ganThuatNgu(cau)
         Text(tomTat, style = MaterialTheme.typography.titleMedium)
         Text(tongHop, style = MaterialTheme.typography.bodyLarge)
-        Text(chuDam("**${k.luot.viec.ten}:** ${k.goiY.trimEnd('.')}."), style = MaterialTheme.typography.bodyLarge)
+        Text(chuDam("**${k.luot.viec.ten}:** ${k.goiY}"), style = MaterialTheme.typography.bodyLarge)
         Text(thoiGian, style = MaterialTheme.typography.bodyLarge)
         Text(
             "Chạm vào từ gạch chân để xem giải thích.",

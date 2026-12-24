@@ -86,11 +86,12 @@ fun ManChiTietQue(c: TraCuuController, so: Int, quayLai: () -> Unit, moQue: (Int
         }
         SauHao(q)
         Muc("Gợi ý theo từng việc") {
-            q.goiY.forEach { (viec, noi) -> Text(chuDam("**$viec:** $noi."), style = MaterialTheme.typography.bodyLarge) }
+            q.goiY.forEach { (viec, noi) -> Text(chuDam("**$viec:** $noi"), Modifier.padding(bottom = 6.dp), style = MaterialTheme.typography.bodyLarge) }
         }
         Muc("Triệu cổ") {
             ChuHan(q.trieuHan)
             Text(chuDam("**${q.trieuTen}.** ${q.trieuNghia}"), style = MaterialTheme.typography.bodyLarge)
+            Text(q.trieuChuyen, style = MaterialTheme.typography.bodyLarge)
         }
         Muc("Quẻ liên quan") {
             for ((nhan, n) in listOf("Quẻ hỗ" to q.queHo, "Quẻ đảo" to q.queDao, "Quẻ đối" to q.queDoi))

@@ -11,8 +11,8 @@
 - [x] Bản web dùng chung mã với app
 - [x] Chạm vào thuật ngữ để xem giải thích
 - [x] Đối chiếu quy tắc Lục Hào với sách, luận riêng từng việc, đoạn đọc chung với lời quẻ
-- [ ] Bổ sung nội dung 64 quẻ: gợi ý có lý do, giảng hào kỹ hơn, chuyện của triệu cổ
-- [ ] Tranh minh họa tượng của 64 quẻ (vẽ 4 mẫu trước để duyệt kiểu)
+- [x] Bổ sung nội dung 64 quẻ: gợi ý có lý do, giảng hào kỹ hơn, chuyện của triệu cổ
+- [x] Tranh minh họa tượng của 64 quẻ, kiểu nét mảnh
 - [ ] Người dùng chạy thử trên điện thoại và góp ý
 
 ## Lệnh thường dùng
@@ -51,9 +51,9 @@ Chiều gọi: View gửi thao tác cho Controller, Controller gọi Model, rồ
 | File | Nội dung |
 |---|---|
 | `noi-dung/mau-kiem-thu.json`, `mau-luc-hao.json` | Kết quả của bộ tính Python, để test Kotlin so từng ô |
-| `noi-dung/nguon/que/*.txt` | Luận giải tự soạn. Khóa: `@số loại`, `nho`, `tu`, `loi`, `tuong`, `h1`..`h6`, `g` (13 gợi ý, cách nhau bằng dấu gạch đứng), `hoi` |
+| `noi-dung/nguon/que/*.txt` | Luận giải tự soạn. Khóa: `@số loại`, `nho`, `tu`, `loi`, `tuong`, `h1`..`h6`, 13 dòng `- ` (gợi ý theo thứ tự `VIEC` trong `dong_goi.py`), `trieu` (chuyện của triệu cổ), `hoi` |
 | `noi-dung/nguon/cach.txt` | Số quẻ, cách cư xử quẻ khuyên (đọc nối sau chữ "khuyên"), chiều của sáu hào: `+` thuận, `=` vừa, `-` khó. Dùng cho đoạn đọc chung ở `TongHop` |
-| `noi-dung/nguon/trieu.txt` | Triệu cổ: số, Hán, Hán Việt, nghĩa |
+| `noi-dung/nguon/trieu.txt` | Triệu cổ: số, Hán, Hán Việt, nghĩa ngắn |
 | `noi-dung/nguon/bai-hoc/*.md` | Bài học. `#` là bài, `?` câu hỏi, `+` đúng, `-` sai, `=` giải thích |
 | `noi-dung/nguon/thuat-ngu.txt` | Thuật ngữ chạm được ở màn hình kết quả: các cách viết, lời giải ngắn, bài liên quan |
 | `noi-dung/du-lieu/64-que.json` | Cấu trúc quẻ, họ, thế ứng, nạp giáp, lục thân, phục thần |
@@ -289,21 +289,21 @@ Ngũ hành, can chi, tám quẻ đơn và các quan hệ sinh, khắc, xung, h�
 - 61: `enum class Quai( val ten: String, val hao: String, val hanh: Hanh, val tuong: String, val nguoi: String, val coThe: String, val huong: String, )`
 - 83: `enum class VuongSuy(val ten: String)`
 
-### `app/src/main/java/vn/hockinhdich/model/NoiDung.kt` (89 dòng)
+### `app/src/main/java/vn/hockinhdich/model/NoiDung.kt` (90 dòng)
 Kiểu dữ liệu nội dung (quẻ, bài học) và kho đọc JSON; hàm mở file được truyền vào để không phụ thuộc Android.
 - 7: `data class QueTomTat( val so: Int, val ten: String, val tenDayDu: String, val chuHan: String, val hao: String, val loai: String, val cauNho: String, )`
 - 13: `data class DoanLoi(val han: String, val hanViet: String, val ngoTatTo: String, val giai: String, val chieu: Muc)`
-- 15: `data class QueDayDu( val tomTat: QueTomTat, val queHo: Int, val queDao: Int, val queDoi: Int, val tuKhoa: List<String>, val loiQue: DoanLoi, val tuongHan: String, val tuongGiai: String, val loiHao: List<DoanLoi>, val loiDung: DoanLoi?, /** Cách cư xử mà quẻ khuyên, đọc nối sau chữ "khuyên". */ val cach: String, val trieuHan: String, val trieuTen: String, val trieuNghia: String, val goiY: Map<String, String>, val tuHoi: String, val coTranh: Boolean, )`
-- 25: `data class CauHoi(val hoi: String, val phuongAn: List<String>, val dung: Int, val giaiThich: String)`
-- 27: `data class BaiHoc( val id: String, val nhom: String, val thuTu: Int, val tieuDe: String, val noiDung: String, val cauHoi: List<CauHoi>, )`
-- 42: `· fun tomTat(so: Int): QueTomTat`
-- 43: `· fun theoHao(hao: String): QueTomTat = theoHao.getValue(hao)`
-- 44: `· fun bai(id: String): BaiHoc`
-- 45: `· fun que(so: Int): QueDayDu = daDoc.getOrPut(so)`
-- 48: `· fun tranh(so: Int): Tranh? = if (que(so).coTranh) docTranh(JSONObject(doc("tranh/$)`
-- 53: `· fun loi(que: QueDayDu, viTri: Int?): DoanLoi = when (viTri)`
-- 88: `internal fun JSONArray.doiTuong(): List<JSONObject> = List(length())`
-- 89: `internal fun JSONArray.chuoi(): List<String> = List(length())`
+- 15: `data class QueDayDu( val tomTat: QueTomTat, val queHo: Int, val queDao: Int, val queDoi: Int, val tuKhoa: List<String>, val loiQue: DoanLoi, val tuongHan: String, val tuongGiai: String, val loiHao: List<DoanLoi>, val loiDung: DoanLoi?, /** Cách cư xử mà quẻ khuyên, đọc nối sau chữ "khuyên". */ val cach: String, val trieuHan: String, val trieuTen: String, val trieuNghia: String, val trieuChuyen: String, val goiY: Map<String, String>, val tuHoi: String, val coTranh: Boolean, )`
+- 26: `data class CauHoi(val hoi: String, val phuongAn: List<String>, val dung: Int, val giaiThich: String)`
+- 28: `data class BaiHoc( val id: String, val nhom: String, val thuTu: Int, val tieuDe: String, val noiDung: String, val cauHoi: List<CauHoi>, )`
+- 43: `· fun tomTat(so: Int): QueTomTat`
+- 44: `· fun theoHao(hao: String): QueTomTat = theoHao.getValue(hao)`
+- 45: `· fun bai(id: String): BaiHoc`
+- 46: `· fun que(so: Int): QueDayDu = daDoc.getOrPut(so)`
+- 49: `· fun tranh(so: Int): Tranh? = if (que(so).coTranh) docTranh(JSONObject(doc("tranh/$)`
+- 54: `· fun loi(que: QueDayDu, viTri: Int?): DoanLoi = when (viTri)`
+- 89: `internal fun JSONArray.doiTuong(): List<JSONObject> = List(length())`
+- 90: `internal fun JSONArray.chuoi(): List<String> = List(length())`
 
 ### `app/src/main/java/vn/hockinhdich/model/SucHao.kt` (100 dòng)
 Xét sức của một hào: với tháng, với ngày, tuần không, hào biến; và hào động có đủ lực tác động hay không.
@@ -393,7 +393,7 @@ Màn hình kết quả: kết luận trước, rồi lý do, lời cần đọc,
 Nhật ký các lần gieo: xem lại, xóa, hoàn tác xóa.
 - 26: `fun ManNhatKy(c: NhatKyController, moKetQua: (Long) -> Unit, diGieo: () -> Unit)`
 
-### `app/src/main/java/vn/hockinhdich/view/ManTraCuu.kt` (119 dòng)
+### `app/src/main/java/vn/hockinhdich/view/ManTraCuu.kt` (120 dòng)
 Tra cứu 64 quẻ: ô tìm, danh sách, và trang chi tiết một quẻ.
 - 31: `fun ManTraCuu(c: TraCuuController, cuon: LazyListState, moQue: (Int) -> Unit)`
 - 63: `fun ManChiTietQue(c: TraCuuController, so: Int, quayLai: () -> Unit, moQue: (Int) -> Unit)`
@@ -409,9 +409,9 @@ Thành phần dùng chung: hình vẽ quẻ, đầu trang đỏ, dòng chọn, �
 - 112: `fun LoiCo(l: DoanLoi)`
 - 123: `fun chuDam(s: String): AnnotatedString`
 
-### `app/src/main/java/vn/hockinhdich/view/TranhView.kt` (60 dòng)
-Vẽ tranh minh họa của một quẻ bằng nét vector, sắc nét ở mọi cỡ.
-- 43: `fun TranhView(t: Tranh, modifier: Modifier = Modifier)`
+### `app/src/main/java/vn/hockinhdich/view/TranhView.kt` (58 dòng)
+Vẽ tranh minh họa của một quẻ bằng nét vector mảnh trên nền giấy, sắc nét ở mọi cỡ.
+- 41: `fun TranhView(t: Tranh, modifier: Modifier = Modifier)`
 
 ### `app/src/test/java/vn/hockinhdich/model/DoiChieuTest.kt` (84 dòng)
 So phần tính Kotlin với bộ tính tham chiếu Python (noi-dung/mau-*.json) và với dữ liệu 64 quẻ.
@@ -482,8 +482,8 @@ Gộp nội dung nguồn thành JSON cho app và kiểm tra. Chạy: python3 con
 - 14: `doc(ten)`
 - 15: `can(dk, tin)`
 - 19: `doc_luan_giai()`
-- 38: `doc_cach()`
-- 50: `gop_que()`
+- 39: `doc_cach()`
+- 51: `gop_que()`
 - 86: `doc_bai_hoc()`
 - 108: `doc_thuat_ngu(bai)`
 - 124: `bang_tra()`
@@ -515,29 +515,134 @@ Bộ tính tham chiếu: Mai Hoa, Lục Hào, can chi. Bản Kotlin phải cho k
 - 80: `ho_que(hao)`
 - 88: `lap_luc_hao(hao, dong=(), can_ngay=None, chi_ngay=None, chi_thang=None)`
 
-### `cong-cu/tranh/co_ban.py` (155 dòng)
-Bút vẽ cho tranh minh họa: nét khắc gỗ, núi, sóng nước, mây xoắn, lửa, tre; xuất ra SVG và JSON cho app.
-- 9: `so(x)`
-- 10: `gap(ds, kin=True)`
-- 13: `cong(ds, kin=False, cang=0.5)`
-- 26: `diem_cong(ds, buoc=8)`
-- 37: `net(ds, day, dau=0.0, cuoi=0.0, giua=0.45)`
-- 52: `tron(x, y, r, ry=None)`
-- 57: `class Tranh`
-- 86: `may(t, x, y, k=1.0, lat=1, mau='t', vien='d')`
-- 96: `song(t, x0, x1, y0, hang, r=26, nen='c', net_='v', day=2.6, lech=0.0)`
-- 108: `nui(t, song_nui, day_y, mau='v', vien='d', khac='d', so_net=9, sau=0.55, hat=1, day=4.5, net_day=6.0)`
-- 126: `lua(t, x, y, k=1.0, mau=('s', 'v', 't'), vien='d')`
-- 136: `tre(t, x, y0, y1, day=22, dot=64, nghieng=0.0, mau='v', lech=0)`
-- 149: `la(t, x, y, dai, goc, mau='v', day=0.24, vien='d')`
+### `cong-cu/tranh/co_ban.py` (177 dòng)
+Bút vẽ nét mảnh cho tranh minh họa: đường cong, lớp Tranh và các hình thiên nhiên dùng lại (mây, núi, nước, cây, lửa).
+- 10: `so(x)`
+- 11: `gap(ds, kin=True)`
+- 12: `thang(*cap)`
+- 13: `dat(x, y, k=1.0, lat=1, goc=0)`
+- 19: `cong(ds, kin=False, cang=0.5)`
+- 31: `diem_cong(ds, buoc=8)`
+- 42: `ben(ds, day)`
+- 53: `tron(x, y, r, ry=None)`
+- 56: `tiep(d)`
+- 57: `hop(x, y, w, h)`
+- 60: `class Tranh`
+- 86: `mat_troi(t, x, y, r=40)`
+- 89: `trang_khuyet(t, x, y)`
+- 92: `nuoc(t, *hang, day=VUA)`
+- 97: `song(t, x0, x1, y, dai=48, cao=9, day=DAM, lech=0)`
+- 105: `may(t, x, y, k=1.0, lat=1, day=DAM, mau='n')`
+- 113: `gio(t, x, y, dai=110, k=1.0, lat=1, day=VUA)`
+- 119: `nui(t, ds, nep=(), day=DAM)`
+- 127: `co(t, x, y, k=1.0, n=3, day=VUA)`
+- 136: `cay(t, x, y, k=1.0, day=DAM, mau='n')`
+- 143: `thong(t, x, y, k=1.0, lat=1)`
+- 152: `lua(t, x, y, k=1.0, ruot=True)`
+- 160: `tre(t, x, y0, y1, day=13, dot=54, nghieng=0.0, lech=0)`
+- 172: `la(t, x, y, dai, goc, mau='n', day=VUA, beo=0.2)`
 
-### `cong-cu/tranh/mau.py` (102 dòng)
-Bốn tranh mẫu để duyệt kiểu vẽ: Tiết, Cấn, Đỉnh, Tiệm.
-- 6: `que_60()`
-- 24: `que_52()`
-- 36: `que_50()`
-- 63: `ngong_troi(t, x, y, k=1.0, lat=1)`
-- 78: `que_53()`
+### `cong-cu/tranh/nguoi_vat.py` (128 dòng)
+Người, con vật, nhà cửa và đồ dùng vẽ nét mảnh, dùng lại trong tranh nhiều quẻ.
+- 5: `nguoi(t, x, y, k=1.0, lat=1, gay=False, non=True)`
+- 17: `ngong(t, x, y, k=1.0, goc=-16, lat=1)`
+- 28: `chim_xa(t, *cho)`
+- 33: `ngua(t, x, y, k=1.0, lat=1, mau='n')`
+- 44: `trau(t, x, y, k=1.0, lat=1)`
+- 55: `nha(t, x, y, k=1.0, mai='n')`
+- 65: `thuyen(t, x, y, k=1.0, lat=1, mui=True)`
+- 72: `vit(t, x, y, k=1.0, lat=1)`
+- 80: `chim_dau(t, x, y, k=1.0, lat=1, mau='n')`
+- 89: `de(t, x, y, k=1.0, lat=1)`
+- 108: `hac(t, x, y, k=1.0, lat=1)`
+- 120: `cao(t, x, y, k=1.0, lat=1)`
+
+### `cong-cu/tranh/que_01_16.py` (214 dòng)
+Tranh nét mảnh của quẻ 1 đến 16.
+- 5: `rong_bay(t, song_lung, k=1.0, lat=1)`
+- 22: `chan_rong(t, x, y, k=1.0, lat=1)`
+- 28: `que_01()`
+- 35: `que_02()`
+- 42: `que_03()`
+- 51: `que_04()`
+- 59: `que_05()`
+- 68: `que_06()`
+- 75: `que_07()`
+- 83: `que_08()`
+- 92: `banh(t, x, y, r, rx=None)`
+- 99: `que_09()`
+- 107: `banh_nam(t, x, y)`
+- 114: `cop_nam(t, x, y, k=1.0)`
+- 131: `que_10()`
+- 137: `cong_lang(t, mo)`
+- 148: `que_11()`
+- 153: `que_12()`
+- 159: `que_13()`
+- 166: `que_14()`
+- 173: `bong_lua(t, x, y, cao, nga)`
+- 182: `que_15()`
+- 189: `que_16()`
+
+### `cong-cu/tranh/que_17_32.py` (198 dòng)
+Tranh nét mảnh của quẻ 17 đến 32.
+- 5: `que_17()`
+- 15: `que_18()`
+- 26: `que_19()`
+- 36: `que_20()`
+- 46: `que_21()`
+- 58: `hoa(t, x, y, r)`
+- 64: `que_22()`
+- 75: `que_23()`
+- 85: `que_24()`
+- 95: `que_25()`
+- 104: `que_26()`
+- 113: `chim_non(t, x, y)`
+- 121: `que_27()`
+- 133: `que_28()`
+- 144: `que_29()`
+- 154: `que_30()`
+- 163: `que_31()`
+- 171: `que_32()`
+
+### `cong-cu/tranh/que_33_48.py` (201 dòng)
+Tranh nét mảnh của quẻ 33 đến 48.
+- 5: `que_33()`
+- 14: `que_34()`
+- 23: `que_35()`
+- 30: `que_36()`
+- 40: `que_37()`
+- 48: `que_38()`
+- 56: `que_39()`
+- 68: `que_40()`
+- 83: `gio_com(t, x, y, k=1.0, nap=True)`
+- 97: `que_41()`
+- 104: `que_42()`
+- 114: `que_43()`
+- 126: `que_44()`
+- 138: `que_45()`
+- 145: `que_46()`
+- 155: `que_47()`
+- 171: `que_48()`
+
+### `cong-cu/tranh/que_49_64.py` (191 dòng)
+Tranh nét mảnh của quẻ 49 đến 64.
+- 5: `que_49()`
+- 15: `que_50()`
+- 28: `que_51()`
+- 37: `que_52()`
+- 48: `que_53()`
+- 57: `que_54()`
+- 68: `que_55()`
+- 76: `que_56()`
+- 85: `que_57()`
+- 95: `sen(t, x, y, k=1.0)`
+- 102: `que_58()`
+- 112: `que_59()`
+- 124: `que_60()`
+- 134: `que_61()`
+- 144: `que_62()`
+- 154: `que_63()`
+- 165: `que_64()`
 
 ### `cong-cu/tranh/xuat.py` (21 dòng)
 Xuất tranh các quẻ ra JSON cho app (assets/noi-dung/tranh/NN.json). Chạy: python3 cong-cu/tranh/xuat.py

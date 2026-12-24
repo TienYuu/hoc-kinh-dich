@@ -1,10 +1,10 @@
 """Xuất tranh các quẻ ra JSON cho app (assets/noi-dung/tranh/NN.json). Chạy: python3 cong-cu/tranh/xuat.py"""
 import json
 from pathlib import Path
-from mau import TRANH as MAU_DUYET
+import que_01_16, que_17_32, que_33_48, que_49_64
 
 RA = Path(__file__).resolve().parents[2] / 'app/src/main/assets/noi-dung/tranh'
-CAC_TRANH = {**MAU_DUYET}
+CAC_TRANH = {k: v for m in (que_01_16, que_17_32, que_33_48, que_49_64) for k, v in m.TRANH.items()}
 
 
 def chay():

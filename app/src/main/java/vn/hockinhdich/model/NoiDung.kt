@@ -16,7 +16,8 @@ data class QueDayDu(
     val tomTat: QueTomTat, val queHo: Int, val queDao: Int, val queDoi: Int, val tuKhoa: List<String>,
     val loiQue: DoanLoi, val tuongHan: String, val tuongGiai: String, val loiHao: List<DoanLoi>, val loiDung: DoanLoi?,
     /** Cách cư xử mà quẻ khuyên, đọc nối sau chữ "khuyên". */
-    val cach: String, val trieuHan: String, val trieuTen: String, val trieuNghia: String, val goiY: Map<String, String>, val tuHoi: String,
+    val cach: String, val trieuHan: String, val trieuTen: String, val trieuNghia: String, val trieuChuyen: String,
+    val goiY: Map<String, String>, val tuHoi: String,
     val coTranh: Boolean,
 ) {
     val so: Int get() = tomTat.so
@@ -71,7 +72,7 @@ class KhoNoiDung(private val doc: (String) -> String) {
             docTomTat(o), o.getInt("queHo"), o.getInt("queDao"), o.getInt("queDoi"), o.getJSONArray("tuKhoa").chuoi(),
             docLoi(o.getJSONObject("loiQue")), tuong.getString("daiTuongHan"), tuong.getString("giai"),
             o.getJSONArray("loiHao").doiTuong().map(::docLoi), o.optJSONObject("loiDung")?.let(::docLoi),
-            o.getString("cach"), trieu.getString("han"), trieu.getString("ten"), trieu.getString("nghia"),
+            o.getString("cach"), trieu.getString("han"), trieu.getString("ten"), trieu.getString("nghia"), trieu.getString("chuyen"),
             o.getJSONArray("goiY").doiTuong().associate { it.getString("viec") to it.getString("noiDung") }, o.getString("tuHoi"),
             o.getBoolean("coTranh"),
         )

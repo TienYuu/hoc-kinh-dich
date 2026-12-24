@@ -1,4 +1,4 @@
-// Vẽ tranh minh họa của một quẻ bằng nét vector, sắc nét ở mọi cỡ.
+// Vẽ tranh minh họa của một quẻ bằng nét vector mảnh trên nền giấy, sắc nét ở mọi cỡ.
 package vn.hockinhdich.view
 
 import androidx.compose.foundation.Canvas
@@ -23,14 +23,12 @@ import androidx.compose.ui.semantics.semantics
 import vn.hockinhdich.model.HinhVe
 import vn.hockinhdich.model.Tranh
 
+private val GIAY = Color(0xFFFBF8F1)
+
 private fun mau(c: Char): Color = when (c) {
-    'n' -> SonMai.nen
-    'c' -> SonMai.nenChim
-    's' -> Color(0xFFBE2A2C)
-    'v' -> SonMai.vang
-    'g' -> Color(0xFFD9942B)
-    't' -> Color(0xFFFFF0D2)
-    'd' -> Color(0xFF35050A)
+    'n' -> GIAY
+    'd' -> Color(0xFF2F3B45)
+    's' -> Color(0xFFD9583B)
     else -> error("Khóa màu lạ: $c")
 }
 
@@ -44,7 +42,7 @@ fun TranhView(t: Tranh, modifier: Modifier = Modifier) {
     val net = remember(t) { dung(t.hinh) }
     Canvas(modifier.fillMaxWidth().aspectRatio(Tranh.RONG / Tranh.CAO).semantics { contentDescription = t.moTa }) {
         clipRect {
-            drawRect(SonMai.nen)
+            drawRect(GIAY)
             scale(size.width / Tranh.RONG, Offset.Zero) { net.forEach { ve(it) } }
         }
     }
