@@ -4,21 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Học Kinh Dịch</title>
-<meta name="claude:search" content="Bản web chạy thử của app Học Kinh Dịch: gieo quẻ bằng ba đồng xu hoặc Mai Hoa, xem lời luận và bảng Lục Hào, tra cứu 64 quẻ, 30 bài học, thẻ ghi nhớ và nhật ký. Nền đỏ sơn mài, chữ vàng và trắng.">
+<meta name="claude:search" content="Bản web chạy thử của app Học Kinh Dịch: gieo quẻ bằng ba đồng xu hoặc Mai Hoa, xem lời luận và bảng Lục Hào, tra cứu 64 quẻ, 41 bài học, quiz, thẻ ghi nhớ và nhật ký. Cài được vào máy và dùng khi không có mạng. Nền đỏ sơn mài, chữ vàng và trắng.">
 <meta name="theme-color" content="#8E1018">
+<meta name="apple-mobile-web-app-title" content="Kinh Dịch">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="bieu-tuong/180.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%238E1018' d='M0 0h24v24H0z'/%3E%3Cpath fill='%23FFD25E' d='M4 4h7v2H4zM13 4h7v2h-7zM4 7h16v2H4zM4 10h7v2H4zM13 10h7v2h-7zM4 13h7v2H4zM13 13h7v2h-7zM4 16h16v2H4zM4 19h16v2H4z'/%3E%3C/svg%3E">
 <style>
 html,body{margin:0;height:100%;background:#8E1018;overflow:hidden;overscroll-behavior:none}
 #app{position:fixed;inset:0}
 #cho{position:fixed;inset:0;display:grid;place-content:center;gap:8px;padding:24px;text-align:center;color:#fff;font:17px/1.5 system-ui,sans-serif}
 #cho b{font-size:28px}
+#thanh{position:fixed;inset:0 0 auto 0;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;padding:8px 16px;background:#6F0A11;color:#fff;font:15px/1.4 system-ui,sans-serif}
+#thanh span{flex:1 1 120px}
+#thanh button{min-height:44px;padding:0 14px;border:0;border-radius:22px;background:none;color:#FFD25E;font:600 15px system-ui,sans-serif;cursor:pointer}
+#thanh button:first-of-type{background:#FFD25E;color:#3A0508}
+#thanh button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 </style>
 </head>
 <body>
 <div id="app"></div>
 <div id="cho"><b>Học Kinh Dịch</b><span id="tin">Đang tải, lần đầu có thể mất vài chục giây.</span></div>
 <script>
-window.kinhDichXong = () => document.getElementById('cho').remove();
+window.kinhDichXong = () => { document.getElementById('cho').remove(); window.kinhDichLuu?.(); };
 const baoLoi = () => { const t = document.getElementById('tin'); if (t) t.textContent = 'Không mở được trên trình duyệt này. Hãy cập nhật Chrome hoặc Safari rồi tải lại trang.'; };
 addEventListener('error', baoLoi);
 addEventListener('unhandledrejection', baoLoi);
@@ -28,6 +36,7 @@ addEventListener('popstate', () => {
   if (window.kinhDichQuayLai) { window.kinhDichQuayLai(); history.pushState(1, ''); } else history.back();
 });
 </script>
+<script src="cai-dat.js"></script>
 <script src="web.js"></script>
 </body>
 </html>
