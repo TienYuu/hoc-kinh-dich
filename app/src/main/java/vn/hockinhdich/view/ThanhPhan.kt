@@ -26,6 +26,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.semantics.contentDescription
@@ -33,7 +34,6 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
-import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.Dp
@@ -75,7 +75,7 @@ fun HinhQue(hao: String, rong: Dp, mau: Color, modifier: Modifier = Modifier, do
 @Composable
 fun DauTrang(tieuDe: String, quayLai: (() -> Unit)? = null, phu: @Composable ColumnScope.() -> Unit = {}) {
     Column(Modifier.fillMaxWidth().background(SonMai.nen).statusBarsPadding().padding(horizontal = 16.dp).padding(bottom = 16.dp)) {
-        if (quayLai != null) TextButton(quayLai, Modifier.heightIn(min = 48.dp), contentPadding = PaddingValues(end = 16.dp)) { Text("← Quay lại", color = SonMai.vang) }
+        if (quayLai != null) TextButton(quayLai, Modifier.heightIn(min = 48.dp), shape = RectangleShape, contentPadding = PaddingValues(end = 16.dp)) { Text("← Quay lại", color = SonMai.vang) }
         Text(
             tieuDe, Modifier.padding(top = if (quayLai == null) 20.dp else 0.dp),
             color = SonMai.chu, style = MaterialTheme.typography.headlineMedium,
@@ -105,7 +105,7 @@ fun DongBam(bam: () -> Unit, noiDung: @Composable RowScope.() -> Unit) {
 
 @Composable
 fun ChuHan(chu: String, co: Int = 20, mau: Color = Color.Unspecified) =
-    Text(chu, color = mau, fontFamily = FontFamily.Serif, fontWeight = FontWeight.SemiBold, fontSize = co.sp, lineHeight = (co * 1.5).sp)
+    Text(chu, color = mau, fontFamily = LocalPhongHan.current, fontWeight = FontWeight.SemiBold, fontSize = co.sp, lineHeight = (co * 1.5).sp)
 
 /** Lời giảng đứng trước vì dễ hiểu nhất, rồi tới nguyên văn và bản dịch cổ. */
 @Composable

@@ -24,6 +24,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -89,7 +90,7 @@ private fun HinhVaTen(nhan: String, q: QueTomTat, dong: List<Int>, modifier: Mod
     Column(modifier, Arrangement.spacedBy(6.dp)) {
         Text(nhan, color = SonMai.chu, style = MaterialTheme.typography.bodyMedium)
         HinhQue(q.hao, 104.dp, SonMai.chu, dong = dong, vachDong = SonMai.vang, dauDong = SonMai.nen)
-        TextButton({ moQue(q.so) }, contentPadding = PaddingValues(0.dp)) {
+        TextButton({ moQue(q.so) }, shape = RectangleShape, contentPadding = PaddingValues(0.dp)) {
             Text("${q.so}. ${q.tenDayDu}", color = SonMai.vang, style = MaterialTheme.typography.titleMedium)
         }
     }

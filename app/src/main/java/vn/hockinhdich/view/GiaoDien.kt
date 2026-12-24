@@ -16,12 +16,12 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.key
 import androidx.compose.ui.Modifier
+import vn.hockinhdich.controller.BoDieuKhien
 import vn.hockinhdich.controller.Man
 import vn.hockinhdich.controller.Tab
-import vn.hockinhdich.controller.UngDung
 
 @Composable
-fun GiaoDien(u: UngDung) {
+fun GiaoDien(u: BoDieuKhien) {
     val d = u.dieuHuong
     val cuonQue = rememberLazyListState()
     val cuonBai = rememberLazyListState()

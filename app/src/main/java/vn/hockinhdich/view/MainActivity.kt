@@ -16,6 +16,6 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         // Đầu mọi màn hình là nền đỏ, nên biểu tượng thanh trạng thái luôn màu sáng.
         enableEdgeToEdge(statusBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT))
-        setContent { ChuDe { GiaoDien(ungDung) } }
+        setContent { ChuDe { GiaoDien(ungDung.bo) } }
     }
 }

@@ -7,3 +7,4 @@ khoa-ky.properties
 *.jks
 __pycache__/
 *.apk
+web/src/webMain/composeResources/files/noi-dung.json

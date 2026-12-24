@@ -4,6 +4,7 @@ package vn.hockinhdich.controller
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import java.time.Instant
 import java.time.LocalDateTime
 import vn.hockinhdich.model.CachGieo
 import vn.hockinhdich.model.GieoXu
@@ -94,7 +95,7 @@ class GieoQueController(
     }
 
     private fun luu(hao: String, dong: List<Int>, luc: LocalDateTime) {
-        val id = maxOf(System.currentTimeMillis(), (nhatKy.tatCa.firstOrNull()?.id ?: 0) + 1)
+        val id = maxOf(Instant.now().toEpochMilli(), (nhatKy.tatCa.firstOrNull()?.id ?: 0) + 1)
         nhatKy.them(LuotGieo(id, luc.withNano(0), cach, cauHoi.trim(), viec, hao, dong, viec.dungThan))
         gieoLai()
         cauHoi = ""

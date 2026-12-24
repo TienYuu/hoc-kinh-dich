@@ -7,8 +7,10 @@ import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
@@ -50,7 +52,18 @@ private val chu = Typography(
     labelLarge = TextStyle(fontSize = 15.sp, lineHeight = 20.sp, fontWeight = FontWeight.SemiBold),
 )
 
+/** Phông cho chữ Hán. Android có sẵn phông serif, bản web phải nạp riêng. */
+val LocalPhongHan = staticCompositionLocalOf<FontFamily> { FontFamily.Serif }
+
+private fun Typography.doiPhong(p: FontFamily) = copy(
+    headlineMedium = headlineMedium.copy(fontFamily = p), titleLarge = titleLarge.copy(fontFamily = p),
+    titleMedium = titleMedium.copy(fontFamily = p), titleSmall = titleSmall.copy(fontFamily = p),
+    bodyLarge = bodyLarge.copy(fontFamily = p), bodyMedium = bodyMedium.copy(fontFamily = p), bodySmall = bodySmall.copy(fontFamily = p),
+    labelLarge = labelLarge.copy(fontFamily = p), labelMedium = labelMedium.copy(fontFamily = p), labelSmall = labelSmall.copy(fontFamily = p),
+)
+
+/** [phong] null thì dùng phông của máy. */
 @Composable
-fun ChuDe(noiDung: @Composable () -> Unit) {
-    MaterialTheme(colorScheme = if (isSystemInDarkTheme()) toi else sang, typography = chu, content = noiDung)
+fun ChuDe(phong: FontFamily? = null, noiDung: @Composable () -> Unit) {
+    MaterialTheme(colorScheme = if (isSystemInDarkTheme()) toi else sang, typography = if (phong == null) chu else chu.doiPhong(phong), content = noiDung)
 }

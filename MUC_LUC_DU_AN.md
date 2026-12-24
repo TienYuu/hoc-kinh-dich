@@ -8,12 +8,14 @@
 - [x] Khung Android, Model đọc nội dung
 - [x] Màn hình bài học, tra cứu quẻ, thẻ ôn tập
 - [x] Gieo quẻ ba đồng xu, Mai Hoa theo giờ và theo số, luận quẻ, nhật ký
+- [x] Bản web dùng chung mã với app
 - [ ] Người dùng chạy thử trên điện thoại và góp ý
 
 ## Lệnh thường dùng
 
 - Kiểm thử: `./gradlew testDebugUnitTest`. Ảnh chụp các màn hình nằm ở `app/build/anh/`.
 - Đóng gói APK: `./gradlew assembleRelease`, file ở `app/build/outputs/apk/release/`.
+- Dựng bản web: `sh cong-cu/dong_goi_web.sh`, thêm `--day` để đẩy lên github.io.
 - Khóa ký không nằm trong repo. Chép `khoa-ky.properties` vào thư mục gốc trước khi đóng gói. Mất khóa thì bản mới không cài đè lên bản cũ được.
 - Tăng `versionCode` trong `app/build.gradle.kts` mỗi khi gửi bản mới.
 
@@ -35,6 +37,8 @@ Chiều gọi: View gửi thao tác cho Controller, Controller gọi Model, rồ
 | Model, mã | `java/.../model/` | Kiểu dữ liệu, đọc kho, tính quẻ, nhật ký | Gọi View hoặc Controller |
 | Controller | `java/.../controller/` | Nhận thao tác, giữ trạng thái màn hình | Vẽ giao diện, tự tính quẻ |
 | View | `java/.../view/` | Vẽ màn hình | Đọc JSON, tính toán |
+
+**Bản web:** module `web/` biên dịch lại nguyên mã `model`, `controller`, `view` của app bằng Compose Multiplatform. Các lớp `java.*`, `org.json` mà app dùng được thay bằng bản nhỏ trong `web/src/webMain/kotlin/thay-the/`. Khi Model dùng thêm hàm mới của `java.*` thì phải bổ sung ở đó. `MainActivity` và `UngDung` chỉ có trên Android. Thêm chữ Hán mới vào nội dung thì phải tạo lại phông `han_600.ttf`.
 
 **Đường đi của một lần gieo:** `ManGieoQue` gọi `GieoQueController`, lưu `LuotGieo` vào `KhoNhatKy`, rồi `KetQuaController` tính lại từ lượt đã lưu bằng `LucHao` và `LuanLucHao` (hoặc `MaiHoa` và `LuanMaiHoa`), và `ManKetQua` hiển thị.
 
@@ -73,9 +77,15 @@ Chuỗi `hao` luôn viết từ hào 1 (dưới cùng) lên hào 6; `1` là dư�
 - Nguyên văn chữ Hán: trích từ wengua-data 0.2.0, CC BY-SA 4.0. App phải ghi nguồn này.
 - Tên triệu cổ: đối chiếu từ blog.udn.com/akiralee/6861426; lời giải nghĩa tự viết.
 
+- Phông bản web: Roboto, Noto Serif TC, Noto Sans Symbols 2, giấy phép SIL OFL 1.1.
+
 ## Mục lục mã
 
 <!-- MUC-LUC:BAT-DAU -->
+### `app/src/main/java/vn/hockinhdich/controller/BoDieuKhien.kt` (18 dòng)
+Tạo mọi controller từ kho nội dung và thư mục lưu dữ liệu; dùng chung cho bản Android và bản web.
+- 9: `class BoDieuKhien(kho: KhoNoiDung, thuMuc: File)`
+
 ### `app/src/main/java/vn/hockinhdich/controller/DieuHuong.kt` (42 dòng)
 Điều hướng: bốn tab, mỗi tab giữ chồng màn hình riêng để nút Quay lại hoạt động đúng.
 - 9: `enum class Tab(val ten: String, val chu: String)`
@@ -90,19 +100,19 @@ Chuỗi `hao` luôn viết từ hào 1 (dưới cùng) lên hào 6; `1` là dư�
 - 35: `· fun mo(m: Man)`
 - 39: `· fun quayLai()`
 
-### `app/src/main/java/vn/hockinhdich/controller/GieoQueController.kt` (105 dòng)
+### `app/src/main/java/vn/hockinhdich/controller/GieoQueController.kt` (106 dòng)
 Màn hình gieo quẻ: câu hỏi, việc, cách gieo, từng lần tung xu; xong thì lưu nhật ký và mở kết quả.
-- 19: `class GieoQueController( private val nhatKy: KhoNhatKy, private val moKetQua: (Long) -> Unit, private val bayGio: () -> LocalDateTime = LocalDateTime::now, )`
-- 45: `· fun chonCach(c: CachGieo)`
-- 49: `· fun nhapSoTren(s: String)`
-- 53: `· fun nhapSoDuoi(s: String)`
-- 57: `· fun tung()`
-- 64: `· fun nhapSoNgua(ngua: Int)`
-- 70: `· fun boLanCuoi()`
-- 75: `· fun gieoLai()`
-- 80: `· fun thoiDiemNay(): ThoiDiem = LichAm.thoiDiem(bayGio())`
-- 82: `· fun xemKetQua()`
-- 86: `· fun lapMaiHoa()`
+- 20: `class GieoQueController( private val nhatKy: KhoNhatKy, private val moKetQua: (Long) -> Unit, private val bayGio: () -> LocalDateTime = LocalDateTime::now, )`
+- 46: `· fun chonCach(c: CachGieo)`
+- 50: `· fun nhapSoTren(s: String)`
+- 54: `· fun nhapSoDuoi(s: String)`
+- 58: `· fun tung()`
+- 65: `· fun nhapSoNgua(ngua: Int)`
+- 71: `· fun boLanCuoi()`
+- 76: `· fun gieoLai()`
+- 81: `· fun thoiDiemNay(): ThoiDiem = LichAm.thoiDiem(bayGio())`
+- 83: `· fun xemKetQua()`
+- 87: `· fun lapMaiHoa()`
 
 ### `app/src/main/java/vn/hockinhdich/controller/HocController.kt` (70 dòng)
 Bài học và ôn tập: danh sách bài, câu hỏi cuối bài, thẻ ghi nhớ 64 quẻ.
@@ -141,9 +151,9 @@ Màn hình tra cứu 64 quẻ: tìm không dấu theo tên, số, chữ Hán ho�
 - 26: `· fun que(so: Int): QueDayDu = kho.que(so)`
 - 27: `· fun tomTat(so: Int): QueTomTat = kho.tomTat(so)`
 
-### `app/src/main/java/vn/hockinhdich/controller/UngDung.kt` (21 dòng)
-Nơi tạo kho dữ liệu và mọi controller; sống qua lần xoay màn hình.
-- 11: `class UngDung(app: Application) : AndroidViewModel(app)`
+### `app/src/main/java/vn/hockinhdich/controller/UngDung.kt` (12 dòng)
+Giữ bộ điều khiển của bản Android để dữ liệu sống qua lần xoay màn hình.
+- 8: `class UngDung(app: Application) : AndroidViewModel(app)`
 
 ### `app/src/main/java/vn/hockinhdich/model/GieoXu.kt` (31 dòng)
 Gieo quẻ bằng ba đồng xu: sinh ngẫu nhiên và đổi sáu lần gieo thành quẻ.
@@ -263,14 +273,15 @@ Phép tính trên quẻ sáu hào: hào biến, quẻ hỗ, và quy tắc chọn
 Bảng Lục Hào sáu hàng, hào 6 ở trên: lục thú, lục thân, can chi, vạch, Thế Ứng, hào biến.
 - 24: `fun BangLucHaoView(b: BangLucHao)`
 
-### `app/src/main/java/vn/hockinhdich/view/ChuDe.kt` (56 dòng)
+### `app/src/main/java/vn/hockinhdich/view/ChuDe.kt` (69 dòng)
 Màu sắc và kiểu chữ: đỏ sơn mài, vàng thếp, có bản sáng và tối.
-- 16: `object SonMai`
-- 54: `fun ChuDe(noiDung: @Composable () -> Unit)`
+- 18: `object SonMai`
+- 56: `val LocalPhongHan`
+- 67: `fun ChuDe(phong: FontFamily? = null, noiDung: @Composable () -> Unit)`
 
 ### `app/src/main/java/vn/hockinhdich/view/GiaoDien.kt` (64 dòng)
 Khung app: thanh bốn tab ở dưới, chọn màn hình theo điều hướng, nút Quay lại.
-- 24: `fun GiaoDien(u: UngDung)`
+- 24: `fun GiaoDien(u: BoDieuKhien)`
 
 ### `app/src/main/java/vn/hockinhdich/view/MainActivity.kt` (21 dòng)
 Điểm vào của app Android.
@@ -287,10 +298,10 @@ Bài học: danh sách ba nhóm bài, trang đọc bài kèm câu hỏi, và mà
 Màn hình gieo quẻ: nhập câu hỏi, chọn việc và cách gieo, tung ba đồng xu hoặc lập Mai Hoa.
 - 55: `fun ManGieoQue(c: GieoQueController)`
 
-### `app/src/main/java/vn/hockinhdich/view/ManKetQua.kt` (186 dòng)
+### `app/src/main/java/vn/hockinhdich/view/ManKetQua.kt` (187 dòng)
 Màn hình kết quả: kết luận trước, rồi lý do, lời cần đọc, bảng Lục Hào hoặc Thể Dụng, ghi chú.
-- 38: `internal val dinhDangLuc: DateTimeFormatter = DateTimeFormatter.ofPattern("HH:mm, d/M/yyyy")`
-- 41: `fun ManKetQua(c: KetQuaController, id: Long, quayLai: () -> Unit, moQue: (Int) -> Unit)`
+- 39: `internal val dinhDangLuc: DateTimeFormatter = DateTimeFormatter.ofPattern("HH:mm, d/M/yyyy")`
+- 42: `fun ManKetQua(c: KetQuaController, id: Long, quayLai: () -> Unit, moQue: (Int) -> Unit)`
 
 ### `app/src/main/java/vn/hockinhdich/view/ManNhatKy.kt` (64 dòng)
 Nhật ký các lần gieo: xem lại, xóa, hoàn tác xóa.
@@ -388,5 +399,78 @@ Bộ tính tham chiếu: Mai Hoa, Lục Hào, can chi. Bản Kotlin phải cho k
 - 74: `nap_giap(hao)`
 - 80: `ho_que(hao)`
 - 88: `lap_luc_hao(hao, dong=(), can_ngay=None, chi_ngay=None, chi_thang=None)`
+
+### `web/src/webMain/kotlin/thay-the/DinhDangNgay.kt` (24 dòng)
+Thay thế DateTimeFormatter cho bản web; chỉ hiểu HH, mm, d, M, yyyy.
+- 8: `· internal fun ghi(t: LocalDateTime): String`
+
+### `web/src/webMain/kotlin/thay-the/JavaIo.kt` (28 dòng)
+Thay thế java.io.File cho bản web: mỗi "file" là một mục trong localStorage của trình duyệt.
+- 17: `class File(val path: String)`
+- 21: `· fun exists(): Boolean = docMuc(path) != null`
+- 22: `· fun mkdirs(): Boolean`
+- 23: `· fun readText(): String = docMuc(path) ?: error("Không có $path")`
+- 24: `· fun writeText(s: String)`
+- 25: `· fun delete(): Boolean = true.also`
+- 26: `· fun renameTo(dich: File): Boolean = true.also`
+- 27: `· fun copyTo(dich: File, @Suppress("UNUSED_PARAMETER") overwrite: Boolean): File = dich.also`
+
+### `web/src/webMain/kotlin/thay-the/JavaSecurity.kt` (12 dòng)
+Thay thế SecureRandom cho bản web, dùng bộ sinh ngẫu nhiên an toàn của trình duyệt.
+- 10: `class SecureRandom`
+- 11: `· fun nextBoolean(): Boolean = byteNgauNhien() and 1 == 1`
+
+### `web/src/webMain/kotlin/thay-the/JavaText.kt` (14 dòng)
+Thay thế Normalizer cho bản web, dùng String.normalize của trình duyệt.
+- 10: `object Normalizer`
+- 11: `· enum class Form`
+- 13: `· fun normalize(s: String, @Suppress("UNUSED_PARAMETER") f: Form): String = tachDau(s)`
+
+### `web/src/webMain/kotlin/thay-the/JavaTime.kt` (82 dòng)
+Thay thế phần java.time mà Model dùng, cho bản web.
+- 16: `· fun toEpochMilli(): Long`
+- 41: `· fun plusDays(n: Long)`
+- 42: `· fun getLong(@Suppress("UNUSED_PARAMETER") f: JulianFields): Long`
+- 43: `· override fun compareTo(other: LocalDate)`
+- 44: `· override fun equals(other: Any?)`
+- 45: `· override fun hashCode()`
+- 46: `· override fun toString()`
+- 63: `· fun toLocalDate()`
+- 64: `· fun withNano(@Suppress("UNUSED_PARAMETER") n: Int)`
+- 65: `· fun format(f: DateTimeFormatter): String = f.ghi(this)`
+- 66: `· override fun toString()`
+- 82: `internal fun hai(n: Int)`
+
+### `web/src/webMain/kotlin/thay-the/JavaTimePhu.kt` (4 dòng)
+Thay thế JulianFields cho bản web.
+- 4: `enum class JulianFields`
+
+### `web/src/webMain/kotlin/thay-the/NutQuayLai.kt` (25 dòng)
+Thay thế BackHandler cho bản web: nút Quay lại của trình duyệt đi theo điều hướng trong app.
+- 19: `fun BackHandler(enabled: Boolean, onBack: () -> Unit)`
+
+### `web/src/webMain/kotlin/thay-the/OrgJson.kt` (51 dòng)
+Thay thế org.json cho bản web, dựa trên kotlinx-serialization.
+- 29: `· fun put(k: String, v: Any): JSONObject = apply`
+- 30: `· fun getString(k: String): String = m.getValue(k).jsonPrimitive.content`
+- 31: `· fun getInt(k: String): Int = m.getValue(k).jsonPrimitive.int`
+- 32: `· fun getLong(k: String): Long = m.getValue(k).jsonPrimitive.long`
+- 33: `· fun getJSONObject(k: String)`
+- 34: `· fun getJSONArray(k: String)`
+- 35: `· fun optString(k: String): String`
+- 36: `· fun optJSONObject(k: String): JSONObject? = (m[k] as? JsonObject)?.let`
+- 37: `· fun keys(): Iterator<String> = m.keys.iterator()`
+- 38: `· internal fun thanh()`
+- 39: `· override fun toString()`
+- 42: `class JSONArray internal constructor(internal val goc: JsonArray)`
+- 46: `· fun length(): Int`
+- 47: `· fun getJSONObject(i: Int)`
+- 48: `· fun getString(i: Int): String`
+- 49: `· fun getInt(i: Int): Int`
+- 50: `· override fun toString()`
+
+### `web/src/webMain/kotlin/vn/hockinhdich/web/Main.kt` (75 dòng)
+Điểm vào bản web: nạp nội dung và phông chữ, rồi mở đúng giao diện của app Android.
+- 39: `fun main()`
 
 <!-- MUC-LUC:KET-THUC -->

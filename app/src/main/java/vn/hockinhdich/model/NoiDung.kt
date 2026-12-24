@@ -35,7 +35,7 @@ class KhoNoiDung(private val doc: (String) -> String) {
     fun tomTat(so: Int): QueTomTat = mucLuc[so - 1]
     fun theoHao(hao: String): QueTomTat = theoHao.getValue(hao)
     fun bai(id: String): BaiHoc = baiHoc.first { it.id == id }
-    fun que(so: Int): QueDayDu = daDoc.getOrPut(so) { docQue(JSONObject(doc("que/%02d.json".format(so)))) }
+    fun que(so: Int): QueDayDu = daDoc.getOrPut(so) { docQue(JSONObject(doc("que/${so.toString().padStart(2, '0')}.json"))) }
 
     /** Lời ứng với quy tắc chọn; `que` là quẻ chứa đoạn đó. */
     fun loi(que: QueDayDu, viTri: Int?): DoanLoi = when (viTri) {
