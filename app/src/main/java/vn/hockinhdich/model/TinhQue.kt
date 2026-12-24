@@ -32,6 +32,9 @@ object TinhQue {
 
 /** Một đoạn cần đọc. `viTri` null là lời quẻ, 1..6 là lời hào, [DUNG] là lời Dụng Cửu hoặc Dụng Lục. */
 data class LoiCanDoc(val oQueBien: Boolean, val viTri: Int?, val chinh: Boolean) {
+    /** Tên viết thường để ghép vào giữa câu. */
+    val ten: String get() = if (viTri == null || viTri == DUNG) "lời quẻ" else "lời hào $viTri"
+
     companion object {
         const val DUNG = 7
     }

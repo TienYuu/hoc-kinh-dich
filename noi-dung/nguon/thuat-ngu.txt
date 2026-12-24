@@ -20,6 +20,12 @@ Họ quẻ; Họ | 64 quẻ chia thành tám họ, mỗi họ tám quẻ, đứn
 tuần không; Tuần không | Mỗi mười ngày là một tuần, thừa ra hai chi gọi là trống. Hào gặp tuần không thì chưa có lực ngay. Hào mạnh thì chờ hết tuần, hào yếu thì việc dễ hụt. | luc-hao-08
 nhập mộ | Hào vào chỗ cất giữ của hành mình, như bị khóa trong kho. Phải chờ ngày xung để mở ra. | luc-hao-08
 hợp giữ; hợp với; có hợp | Hai chi hợp nhau thì gắn kết, nhưng cũng dễ bị giữ chân, chưa đi được. | luc-hao-08
+hợp vượng | Hào yếu nhưng chi của nó hợp với chi của tháng, được tháng kéo lên nên coi là có lực. | luc-hao-06
+tam hợp; Tam hợp | Ba chi hợp thành một nhóm cùng hành, như Dần Ngọ Tuất thành Hỏa. Lực của cả nhóm lớn hơn từng hào. | luc-hao-12
+lục hợp | Hào 1 với 4, 2 với 5, 3 với 6 đều hợp nhau. Có tám quẻ như vậy. Việc bền, dễ gắn kết. | luc-hao-12
+lục xung | Hào 1 với 4, 2 với 5, 3 với 6 đều xung nhau. Có mười quẻ như vậy. Việc nhanh nhưng dễ tan. | luc-hao-12
+du hồn | Quẻ thứ bảy của mỗi họ. Lòng chưa yên, việc còn hay thay đổi. | luc-hao-12
+quy hồn | Quẻ cuối của mỗi họ. Việc có xu hướng quay về chỗ cũ, ở yên một chỗ. | luc-hao-12
 nguyệt phá | Hào bị chi của tháng xung, như bị vỡ, rất yếu trong tháng đó. | luc-hao-06
 nhật phá | Hào đang yếu lại bị chi của ngày xung, nên gần như không còn lực. | luc-hao-06
 xung | Hai chi đối nhau, như Tý với Ngọ. Xung làm hào lung lay, có khi làm nó vỡ, có khi làm nó động lên. | luc-hao-06

@@ -3,7 +3,7 @@ package vn.hockinhdich.model
 
 /** Điểm số là cách giản lược của app để cộng các lực lại, không có trong sách cổ. */
 object LuanMaiHoa {
-    fun luan(q: QueMaiHoa, chiThang: Chi): KetLuan {
+    fun luan(q: QueMaiHoa, chiThang: Chi, viec: Viec): KetLuan {
         val the = q.the
         val cuoi = TheDung.xet(the.hanh, q.dungBien.hanh)
         val lyDo = buildList {
@@ -14,9 +14,8 @@ object LuanMaiHoa {
             add(xetHo(the, "dưới", TinhQue.quaiDuoi(q.ho)))
             add(YLuan(diemCuoi(cuoi), "Kết cục, Dụng biến thành ${ten(q.dungBien)}: ${cuoi.ten}, ${cuoi.nghia.lowercase()}."))
         }
-        val tong = lyDo.sumOf { it.diem }
-        val muc = if (tong >= 3) Muc.THUAN else if (tong >= 0) Muc.TRUNG else Muc.KHO
-        return KetLuan(muc, tomTat(muc, diemDau(q.quanHe), diemCuoi(cuoi)), lyDo, thoiGian(q))
+        val muc = Muc.theoDiem(lyDo.sumOf { it.diem })
+        return KetLuan(muc, tomTat(viec, muc, q.quanHe, cuoi), lyDo, thoiGian(q))
     }
 
     private fun ten(q: Quai) = "${q.ten} (${q.tuong}, ${q.hanh.ten})"
@@ -58,18 +57,13 @@ object LuanMaiHoa {
         }
     }
 
-    private fun tomTat(muc: Muc, dau: Int, cuoi: Int): String {
-        val nen = when (muc) {
-            Muc.THUAN -> "Việc nghiêng về thuận."
-            Muc.TRUNG -> "Việc có cả thuận lẫn khó."
-            Muc.KHO -> "Việc nghiêng về khó, nên giữ sức và đừng vội."
-        }
+    private fun tomTat(viec: Viec, muc: Muc, dau: TheDung, cuoi: TheDung): String {
         val dien = when {
-            dau < 0 && cuoi > 0 -> " Trước khó sau dễ, đáng để kiên nhẫn."
-            dau > 0 && cuoi < 0 -> " Trước dễ sau khó, nên chốt sớm và phòng phần cuối."
+            diemDau(dau) < 0 && diemCuoi(cuoi) > 0 -> " Trước khó sau dễ, đáng để kiên nhẫn."
+            diemDau(dau) > 0 && diemCuoi(cuoi) < 0 -> " Trước dễ sau khó, nên chốt sớm và phòng phần cuối."
             else -> ""
         }
-        return nen + dien
+        return "${dau.ten}: ${TongHop.khaNang(viec, muc)}.$dien"
     }
 
     /** Lấy hành của quẻ sinh Thể; không có thì xem hành khắc Thể để đề phòng. */

@@ -22,10 +22,25 @@ enum class DungThan(val ten: String, val nghia: String, val lucThan: LucThan?) {
     QUAN_QUY("Quan Quỷ", "công việc, chức vụ, chồng hoặc bạn trai", LucThan.QUAN_QUY),
 }
 
-enum class Muc(val ten: String) { THUAN("Thuận"), TRUNG("Lưng chừng"), KHO("Khó") }
+enum class Muc(val ten: String) {
+    THUAN("Thuận"), TRUNG("Lưng chừng"), KHO("Khó");
+
+    companion object {
+        /** Hai mốc chọn sao cho gieo ngẫu nhiên thì ba mức ra gần đều nhau. */
+        const val TU_THUAN = 2
+        const val DEN_KHO = -3
+
+        fun theoDiem(tong: Int): Muc = if (tong >= TU_THUAN) THUAN else if (tong > DEN_KHO) TRUNG else KHO
+    }
+}
+
+/** Nhóm lý do, để màn hình xếp các ý theo thứ tự luận. */
+enum class Nhom(val ten: String) {
+    SUC("Sức của dụng thần"), DONG("Các hào đang động"), CA_QUE("Cả quẻ, Thế và Ứng"), VIEC("Riêng việc này")
+}
 
 /** Một lý do trong lời luận. Điểm dương là giúp, âm là cản, 0 là thông tin thêm. */
-data class YLuan(val diem: Int, val chu: String)
+data class YLuan(val diem: Int, val chu: String, val nhom: Nhom = Nhom.SUC)
 
 data class KetLuan(val muc: Muc, val tomTat: String, val lyDo: List<YLuan>, val thoiGian: String) {
     val tongDiem: Int get() = lyDo.sumOf { it.diem }

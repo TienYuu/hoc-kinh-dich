@@ -46,12 +46,13 @@ class ThuatNguTest {
             for (i in 0 until 6) {
                 val x = q.so * 7 + n * 5 + i
                 val b = LucHao.lap(q.hao, dong, CanChi(Can.entries[x % 10], Chi.entries[x % 12]), Chi.entries[(q.so + n + i * 5) % 12])
-                val k = LuanLucHao.luan(b, DungThan.entries[(x + i) % 7])
+                val k = LuanLucHao.luan(b, DungThan.entries[(x + i) % 7], Viec.entries[(x + n) % 13])
                 (k.lyDo.map { it.chu } + k.tomTat + k.thoiGian).forEach { gap += ten(it) }
             }
         }
         val phaiGap = listOf("dụng thần", "nguyên thần", "kỵ thần", "tuần không", "nguyệt phá", "nhật phá", "nhập mộ", "hợp giữ",
-            "ám động", "hồi đầu sinh", "hồi đầu khắc", "tiến thần", "thoái thần", "phục ngâm", "phản ngâm", "xung")
+            "ám động", "hồi đầu sinh", "hồi đầu khắc", "tiến thần", "thoái thần", "phục ngâm", "phản ngâm", "xung",
+            "tam hợp", "lục xung", "lục hợp", "du hồn", "quy hồn", "hợp vượng")
         assertEquals(emptyList<String>(), phaiGap.filter { it !in gap })
     }
 }

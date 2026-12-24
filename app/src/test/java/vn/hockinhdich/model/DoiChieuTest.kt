@@ -78,7 +78,7 @@ class DoiChieuTest {
             val b = LucHao.lap(t.hao, listOf(), CanChi(Can.GIAP, Chi.TY), Chi.TY)
             assertEquals(t.ten, mong.toSet(), b.phucThan.map { "${it.viTri} ${it.canChi} ${it.lucThan.ten}" }.toSet())
         }
-        assertEquals(30, kho.baiHoc.size)
+        assertEquals(32, kho.baiHoc.size)
         assertTrue(kho.baiHoc.all { b -> b.cauHoi.all { it.dung in it.phuongAn.indices } })
     }
 }

@@ -151,7 +151,15 @@ Mỗi quẻ đơn có sẵn bộ can chi, khác nhau khi ở dưới và khi ở
 - **Kỵ thần:** khắc dụng thần, là người cản.
 - **Cừu thần:** sinh kỵ thần và khắc nguyên thần.
 
-**Hai hào cùng loại thì chọn hào nào?** Thường ưu tiên hào động, rồi hào giữ Thế hoặc gần Thế, rồi hào vượng hơn.
+**Hai hào cùng loại thì chọn hào nào?** Xét lần lượt, gặp điều nào trước thì dừng:
+
+- Hào động.
+- Hào gặp tuần không hoặc nguyệt phá.
+- Hào bị ngày xung, hoặc hợp với ngày.
+- Hào giữ Thế hoặc giữ Ứng.
+- Hào gần Ứng hơn.
+
+Chọn hào trống hay hào bị phá nghe lạ, nhưng lý do là: chỗ có vấn đề thường chính là chỗ việc sẽ xảy ra.
 ? Hỏi về tiền thì dụng thần là gì?
 - Quan Quỷ
 + Thê Tài
@@ -177,7 +185,8 @@ Mỗi quẻ đơn có sẵn bộ can chi, khác nhau khi ở dưới và khi ở
 - Sinh cho tháng: **hưu**.
 - Khắc tháng: **tù**.
 - Bị tháng khắc: **tử**.
-- Bị tháng xung: **nguyệt phá**, như bị vỡ, rất yếu trong tháng đó.
+- Bị tháng xung: **nguyệt phá**, như bị vỡ, rất yếu trong tháng đó. Qua tháng thì hết phá.
+- Yếu nhưng chi hợp với chi của tháng: **hợp vượng**, vẫn coi là có lực.
 
 **Xét với ngày:**
 
@@ -185,6 +194,9 @@ Mỗi quẻ đơn có sẵn bộ can chi, khác nhau khi ở dưới và khi ở
 - Bị ngày khắc: yếu.
 - Hào tĩnh mà vượng bị ngày xung: **ám động**, coi như động ngầm.
 - Hào tĩnh mà suy bị ngày xung: **nhật phá**, vô lực.
+- Hào động mà vượng bị ngày xung: càng động mạnh. Hào động mà suy thì lực bị tan.
+
+**Tháng và ngày trái nhau:** tháng khắc mà ngày sinh thì coi như hòa, phải xem thêm các hào động.
 
 **Lục xung:** Tý Ngọ, Sửu Mùi, Dần Thân, Mão Dậu, Thìn Tuất, Tỵ Hợi.
 
@@ -208,6 +220,8 @@ Mỗi quẻ đơn có sẵn bộ can chi, khác nhau khi ở dưới và khi ở
 **Hào động** là hào đang tác động. Hào tĩnh gần như không tác động tới hào động.
 
 - Hào động sinh, khắc được hào khác.
+- Hào động bị tuần không hoặc nguyệt phá mà vẫn được tháng, ngày nâng đỡ thì vẫn có tác dụng, chỉ là chậm.
+- Nguyên thần và kỵ thần **cùng động:** kỵ thần quay sang sinh nguyên thần, nguyên thần sinh dụng thần, nên không đáng ngại.
 - **Hào biến** chỉ sinh, khắc lại chính hào động sinh ra nó, không tác động hào khác.
 
 **Các kiểu biến cần nhớ:**
@@ -325,6 +339,7 @@ Lục thú chỉ tả tính chất, **không quyết định tốt xấu**. Dụ
 - **Hào động:** hào 2 Tử Tôn Mão Mộc là nguyên thần, đang động và sinh cho Tài. Rất tốt.
 - **Hào biến:** Mão hóa Dần là thoái thần, nên lực giúp giảm dần.
 - **Hào Ứng:** Thân Kim gặp tuần không, phía bên kia chưa sẵn sàng.
+- **Cả quẻ:** Tiết là quẻ lục hợp, việc có chiều gắn kết.
 
 **Kết luận mẫu:** có khả năng thu được, nên làm sớm khi lực còn mạnh, và cần chủ động nhắc bên kia.
 ? Trong ví dụ, nguyên thần là hào nào?
@@ -351,6 +366,8 @@ Lục thú chỉ tả tính chất, **không quyết định tốt xấu**. Dụ
 - Dụng thần **nhập mộ:** chờ ngày xung mở mộ.
 - Dụng thần **quá yếu:** chờ tháng hoặc ngày sinh cho nó.
 - Dụng thần bị **hợp giữ:** chờ ngày xung để gỡ.
+- Dụng thần bị **nguyệt phá:** chờ qua tháng, rồi xem ngày trùng hoặc ngày hợp.
+- **Tam hợp** còn thiếu một chi: chờ ngày của chi ấy.
 
 **Đơn vị thời gian** tùy câu hỏi: việc gấp tính theo giờ và ngày, việc dài tính theo tháng và năm.
 
@@ -372,3 +389,72 @@ Hãy ghi lại dự đoán trước khi biết kết quả. Chỉ khi ghi trư�
 - Để quẻ linh hơn
 - Để nhớ câu hỏi
 = Người ta hay nhớ lần đúng, quên lần sai.
+# Tam hợp, quẻ lục hợp và quẻ lục xung
+Đến đây bạn đã xét từng hào. Bài này xét cách các hào **kết lại** hoặc **đẩy nhau**.
+
+**Tam hợp cục:** ba chi hợp thành một nhóm cùng hành.
+
+- Thân Tý Thìn thành Thủy
+- Hợi Mão Mùi thành Mộc
+- Dần Ngọ Tuất thành Hỏa
+- Tỵ Dậu Sửu thành Kim
+
+**Ai được góp vào cục:** hào động, hào ám động, hào biến. Tháng và ngày có thể bù chi còn thiếu. Hào tĩnh thì không. Chi ở giữa (Tý, Mão, Ngọ, Dậu) bắt buộc phải có trong quẻ, vì nó quyết định hành của cục.
+
+- Cục **cùng hành hoặc sinh** dụng thần: như nhiều người chung sức giúp.
+- Cục **khắc** dụng thần: nhiều lực cản kết lại.
+- Mới có **hai chi:** chờ ngày của chi thứ ba.
+
+**Quẻ lục hợp:** hào 1 với 4, 2 với 5, 3 với 6 đều hợp nhau. Có tám quẻ: Bĩ, Thái, Bí, Khốn, Lữ, Tiết, Dự, Phục. Việc bền, dễ gắn kết.
+
+**Quẻ lục xung:** ba đôi hào ấy đều xung nhau. Có mười quẻ: tám quẻ thuần, Đại Tráng, Vô Vọng. Việc nhanh nhưng dễ tan.
+
+- Xung biến thành hợp: trước tan sau hợp.
+- Hợp biến thành xung: trước gắn sau tan.
+- Tranh chấp thì lại mừng gặp xung, vì chuyện dễ tan.
+
+**Du hồn, quy hồn:** quẻ thứ bảy và thứ tám của mỗi họ. Du hồn là lòng chưa yên, hay thay đổi. Quy hồn là quay về, ở yên. Hai loại này chỉ tả thêm, không tự quyết định tốt xấu.
+? Hào tĩnh có được góp vào tam hợp cục không?
+- Có
++ Không
+- Chỉ khi hào ấy vượng
+= Chỉ hào động, hào ám động, hào biến; tháng ngày bù thêm.
+? Quẻ nào là quẻ lục xung?
+- Thủy Trạch Tiết
+- Địa Thiên Thái
++ Thuần Cấn
+= Cả tám quẻ thuần đều là lục xung. Tiết và Thái là lục hợp.
+? Lục xung biến thành lục hợp thì đọc thế nào?
++ Trước tan sau hợp
+- Trước gắn sau tan
+- Không có ý nghĩa
+= Bản quái là lúc đầu, quẻ biến là về sau.
+# Mỗi việc có một chỗ cần xem riêng
+Cùng một bảng Lục Hào, hỏi việc khác nhau thì chỗ cần nhìn cũng khác. Sau khi xét sức của dụng thần, hãy xem thêm:
+
+- **Công việc:** Tử Tôn giữ Thế hoặc động thì dễ mất hứng, khó giữ việc. Quan Quỷ khắc Thế là áp lực. Phụ Mẫu là nơi làm, Thê Tài là tiền công.
+- **Học tập, thi cử:** xem cả Phụ Mẫu (bài vở, điểm) lẫn Quan Quỷ (thứ hạng). Tử Tôn động là ham chơi.
+- **Tiền bạc:** Tử Tôn là nguồn sinh tiền, có lực thì được lâu dài. Huynh Đệ giữ Thế hoặc động thì dễ hao. Thê Tài khắc Thế lại tốt, vì là tiền tìm đến mình.
+- **Tình cảm:** xem Thế và Ứng sinh, hợp hay xung. Hào ở giữa hai hào ấy là người thứ ba hoặc người làm mối.
+- **Tranh chấp:** so sức Thế với Ứng. Quan Quỷ là người phân xử.
+- **Đi lại:** Ứng là nơi đến, hào 5 là đường đi. Tử Tôn động thì đi vui. Thế động mà bị hợp là có việc giữ chân.
+- **Tìm đồ:** dụng thần khắc Thế thì dễ tìm, Thế khắc dụng thần thì khó. Quẻ dưới là gần, quẻ trên là xa.
+- **Nhà cửa:** hào 2 là ngôi nhà. **Giấy tờ:** Quan Quỷ là nơi duyệt.
+- **Sức khỏe:** Tử Tôn là thuốc men, Quan Quỷ là chỗ yếu. Quẻ chỉ để suy ngẫm, có bệnh thì phải đi khám.
+
+**Khi lời quẻ và Lục Hào nói khác nhau:** Lục Hào cho biết việc có lực hay không, lời quẻ cho biết nên cư xử thế nào. Ví dụ Lục Hào thuận mà gặp quẻ Cấn (dừng): việc có thể thành, nhưng thành nhờ biết dừng đúng lúc, không phải nhờ lao tới.
+? Hỏi tiền mà Thê Tài khắc Thế thì sao?
+- Luôn xấu
++ Tiền tìm đến mình
+- Mất tiền
+= Đây là chỗ riêng của việc hỏi tiền.
+? Hỏi tranh chấp thì so sức hai hào nào?
+- Phụ Mẫu và Tử Tôn
++ Thế và Ứng
+- Hào 1 và hào 6
+= Thế là mình, Ứng là phía bên kia.
+? Lục Hào thuận mà lời quẻ khuyên dừng thì hiểu ra sao?
+- Bỏ lời quẻ
+- Bỏ Lục Hào
++ Việc có lực, nhưng phải làm theo cách biết dừng
+= Một bên nói khả năng, một bên nói cách làm.

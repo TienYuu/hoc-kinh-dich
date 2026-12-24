@@ -32,6 +32,8 @@ import java.time.format.DateTimeFormatter
 import vn.hockinhdich.controller.KetQua
 import vn.hockinhdich.controller.KetQuaController
 import vn.hockinhdich.model.DungThan
+import vn.hockinhdich.model.Muc as MucKetLuan
+import vn.hockinhdich.model.Nhom
 import vn.hockinhdich.model.QueMaiHoa
 import vn.hockinhdich.model.QueTomTat
 import vn.hockinhdich.model.Viec
@@ -99,10 +101,11 @@ private fun HinhVaTen(nhan: String, q: QueTomTat, dong: List<Int>, modifier: Mod
 @Composable
 private fun KetLuanVaLyDo(k: KetQua) {
     Muc(k.luan.muc.ten) {
-        val cau = listOf(k.luan.tomTat, "**Thời gian:** ${k.luan.thoiGian}")
-        val (tomTat, thoiGian) = ganThuatNgu(cau)
-        Text(tomTat, style = MaterialTheme.typography.bodyLarge)
-        Text(chuDam("**${k.luot.viec.ten}:** ${k.goiY}."), style = MaterialTheme.typography.bodyLarge)
+        val cau = listOf(k.luan.tomTat, "**Đọc chung với lời quẻ:** ${k.tongHop}", "**Thời gian:** ${k.luan.thoiGian}")
+        val (tomTat, tongHop, thoiGian) = ganThuatNgu(cau)
+        Text(tomTat, style = MaterialTheme.typography.titleMedium)
+        Text(tongHop, style = MaterialTheme.typography.bodyLarge)
+        Text(chuDam("**${k.luot.viec.ten}:** ${k.goiY.trimEnd('.')}."), style = MaterialTheme.typography.bodyLarge)
         Text(thoiGian, style = MaterialTheme.typography.bodyLarge)
         Text(
             "Chạm vào từ gạch chân để xem giải thích.",
@@ -111,7 +114,12 @@ private fun KetLuanVaLyDo(k: KetQua) {
     }
     Muc("Vì sao luận như vậy") {
         val chu = ganThuatNgu(k.luan.lyDo.map { it.chu })
+        val nhieuNhom = k.luan.lyDo.distinctBy { it.nhom }.size > 1
         k.luan.lyDo.forEachIndexed { i, y ->
+            if (nhieuNhom && (i == 0 || k.luan.lyDo[i - 1].nhom != y.nhom)) {
+                val ten = if (y.nhom == Nhom.VIEC) "Riêng việc ${k.luot.viec.ten.lowercase()}" else y.nhom.ten
+                Text(ten, Modifier.padding(top = 8.dp), style = MaterialTheme.typography.titleMedium)
+            }
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(
                     if (y.diem > 0) "+${y.diem}" else if (y.diem < 0) "−${-y.diem}" else "•", Modifier.width(28.dp),
@@ -124,7 +132,7 @@ private fun KetLuanVaLyDo(k: KetQua) {
         val tong = k.luan.tongDiem
         Text(
             "Tổng ${if (tong > 0) "+" else if (tong < 0) "−" else ""}${kotlin.math.abs(tong)}. " +
-                "Từ +3 là thuận, dưới 0 là khó. Cách chấm điểm này là của app, để dễ cộng các lực.",
+                "Từ +${MucKetLuan.TU_THUAN} trở lên là thuận, từ −${-MucKetLuan.DEN_KHO} trở xuống là khó. Cách chấm điểm này là của app, để dễ cộng các lực.",
             color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyMedium,
         )
     }

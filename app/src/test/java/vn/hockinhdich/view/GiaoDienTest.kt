@@ -70,6 +70,18 @@ class GiaoDienTest {
         bam("Hoàn tác"); r.onNodeWithText("Khoản tiền này có thu được không?").assertIsDisplayed()
     }
 
+    /** Quẻ khuyên dừng: phần tính và lời quẻ phải được ghép thành một ý. */
+    @Test
+    fun `Thuan Can hoi su nghiep co doan doc chung`() {
+        bamCuon("Sự nghiệp")
+        bamCuon("Tôi tung xu thật")
+        for (n in listOf("2", "2", "1", "2", "2", "1")) bamCuon(n)
+        bamCuon("Xem lời luận")
+        r.onNodeWithText("Quẻ Cấn khuyên dừng đúng lúc", substring = true).assertExists()
+        r.onNodeWithText("Đọc chung với lời quẻ", substring = true).performScrollTo(); chup("ket-qua-can-1")
+        r.onNodeWithText("Riêng việc sự nghiệp").performScrollTo(); chup("ket-qua-can-2")
+    }
+
     @Test
     fun `cham thuat ngu roi doc bai va quay lai dung cho`() {
         for (i in 1..6) bamCuon("Tung lần $i trong 6")

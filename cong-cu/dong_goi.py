@@ -32,11 +32,26 @@ def doc_luan_giai():
     return kq
 
 
+CHIEU = {'+': 'THUAN', '=': 'TRUNG', '-': 'KHO'}
+
+
+def doc_cach():
+    """Đọc nguon/cach.txt: số | cách cư xử quẻ khuyên | chiều của sáu hào (+ thuận, = vừa, - khó)."""
+    kq = {}
+    for d in (NG / 'cach.txt').read_text('utf-8').splitlines():
+        so, cach, chieu = (x.strip() for x in d.split('|'))
+        can(len(chieu) == 6 and set(chieu) <= set(CHIEU), f'quẻ {so}: chiều sáu hào sai mẫu')
+        can(int(so) not in kq, f'cach.txt trùng quẻ {so}')
+        kq[int(so)] = (cach, [CHIEU.get(x, 'TRUNG') for x in chieu])
+    can(set(kq) == set(range(1, 65)), 'cach.txt chưa đủ 64 quẻ')
+    return kq
+
+
 def gop_que():
     """Gộp cấu trúc, chữ Hán, Ngô Tất Tố, triệu và luận giải thành 64 quẻ."""
     ct, han, ntt = (doc(f)['que'] for f in ('64-que.json', 'nguyen-van-han.json', 'ngo-tat-to-64-que.json'))
     trieu = {int(p[0]): p for p in (d.split('|') for d in (NG / 'trieu.txt').read_text('utf-8').splitlines())}
-    lg, kq = doc_luan_giai(), []
+    lg, cach, kq = doc_luan_giai(), doc_cach(), []
     for c, h, n in zip(ct, han, ntt):
         so, g, t = c['so'], lg.get(c['so'], {}), trieu[c['so']]
         thieu = [k for k in ('loai', 'nho', 'tu', 'loi', 'tuong', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'g', 'hoi') if not g.get(k)]
@@ -50,13 +65,14 @@ def gop_que():
         q = {k: c[k] for k in ('so', 'ten', 'tenDayDu', 'chuHan', 'kyHieu', 'hao', 'thuongQuai', 'haQuai', 'nguHanhThuong',
                                'nguHanhHa', 'queHo', 'queDao', 'queDoi', 'hoQue', 'nguHanhHo', 'theHe', 'the', 'ung', 'lucHao', 'phucThan')}
         q.update(loai=g['loai'], cauNho=g['nho'], tuKhoa=[x.strip() for x in g['tu'].split(',')],
-                 loiQue=dict(han=h['loiQue'], hanViet=n['loiQue']['dichAm'], ngoTatTo=n['loiQue']['dichNghia'], giai=g['loi']),
+                 loiQue=dict(han=h['loiQue'], hanViet=n['loiQue']['dichAm'], ngoTatTo=n['loiQue']['dichNghia'], giai=g['loi'],
+                             chieu={'Cát': 'THUAN', 'Bình': 'TRUNG', 'Khó': 'KHO'}[g['loai']]), cach=cach[so][0],
                  thoanHan=h['thoan'], tuong=dict(daiTuongHan=h['daiTuong'], giai=g['tuong']),
                  loiHao=[dict(hao=i, nhan=x['nhan'], han=x['loi'], tieuTuongHan=x['tieuTuong'], hanViet=nh[i]['dichAm'],
-                              ngoTatTo=nh[i]['dichNghia'], giai=g[f'h{i}']) for i, x in enumerate(h['hao'], 1)],
+                              ngoTatTo=nh[i]['dichNghia'], giai=g[f'h{i}'], chieu=cach[so][1][i - 1]) for i, x in enumerate(h['hao'], 1)],
                  trieu=dict(han=t[1], ten=t[2], nghia=t[3]), goiY=[dict(viec=a, noiDung=b) for a, b in zip(VIEC, viec)],
                  tuHoi=g['hoi'])
-        if 'dụng' in nh: q['loiDung'] = dict(hanViet=nh['dụng']['dichAm'], ngoTatTo=nh['dụng']['dichNghia'])
+        if 'dụng' in nh: q['loiDung'] = dict(hanViet=nh['dụng']['dichAm'], ngoTatTo=nh['dụng']['dichNghia'], chieu='THUAN')
         # tính lại độc lập
         b = T.lap_luc_hao(c['hao'])
         can((b['ho'], b['the'], b['ung']) == (c['hoQue'], c['the'], c['ung']), f'quẻ {so} lệch họ, thế ứng')

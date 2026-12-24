@@ -11,7 +11,7 @@ class LuanQueTest {
     @Test
     fun `vi du tien bac trong bai Luc Hao 10`() {
         val b = LucHao.lap("110010", listOf(2), kyMao, Chi.DAN)
-        val k = LuanLucHao.luan(b, DungThan.THE_TAI)
+        val k = LuanLucHao.luan(b, DungThan.THE_TAI, Viec.TIEN_BAC)
         val chu = k.lyDo.joinToString("\n") { it.chu }
         assertEquals(Muc.THUAN, k.muc)
         for (s in listOf("đang giữ Thế", "ở thế tướng", "nguyên thần", "giảm dần", "Ứng gặp tuần không")) assertTrue(s, s in chu)
@@ -33,11 +33,11 @@ class LuanQueTest {
             assertTrue(TinhQue.chonLoi(q.hao, dong).first().chinh)
             for (d in DungThan.entries) for (thang in listOf(Chi.TY, Chi.THIN, Chi.NGO)) {
                 val ngay = CanChi(Can.entries[(q.so + n) % 10], Chi.entries[(q.so + n) % 12])
-                val k = LuanLucHao.luan(LucHao.lap(q.hao, dong, ngay, thang), d)
+                val k = LuanLucHao.luan(LucHao.lap(q.hao, dong, ngay, thang), d, Viec.entries[(q.so + n + d.ordinal) % 13])
                 assertTrue(k.lyDo.size >= 3 && k.thoiGian.isNotBlank())
             }
         }
-        for (a in 1..8) for (b in 1..8) for (d in 1..6) for (c in Chi.entries) LuanMaiHoa.luan(MaiHoa.lap(a, b, d), c)
+        for (a in 1..8) for (b in 1..8) for (d in 1..6) for (c in Chi.entries) LuanMaiHoa.luan(MaiHoa.lap(a, b, d), c, Viec.entries[(a + b + d) % 13])
     }
 
     @Test
