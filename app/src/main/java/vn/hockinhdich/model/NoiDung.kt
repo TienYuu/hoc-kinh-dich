@@ -1,6 +1,7 @@
 // Kiểu dữ liệu nội dung (quẻ, bài học) và kho đọc JSON; hàm mở file được truyền vào để không phụ thuộc Android.
 package vn.hockinhdich.model
 
+import java.time.LocalDateTime
 import org.json.JSONArray
 import org.json.JSONObject
 
@@ -23,10 +24,16 @@ data class QueDayDu(
     val so: Int get() = tomTat.so
 }
 
-data class CauHoi(val hoi: String, val phuongAn: List<String>, val dung: Int, val giaiThich: String)
+/** `rieng` là câu chỉ hiểu được khi đang đọc bài, nên không đưa vào quiz. */
+data class CauHoi(val hoi: String, val phuongAn: List<String>, val dung: Int, val giaiThich: String, val rieng: Boolean = false)
+
+/** Quẻ mẫu của bài có ví dụ; `mongDoi` là kết luận mà lời giảng dựa vào, để test canh khi quy tắc luận đổi. */
+data class GieoMau(val luot: LuotGieo, val mongDoi: Muc)
 
 data class BaiHoc(
     val id: String, val nhom: String, val thuTu: Int, val tieuDe: String, val noiDung: String, val cauHoi: List<CauHoi>,
+    /** Phần chỉ hiện sau khi người học bấm mở; null là bài không có lời giải riêng. */
+    val loiGiai: String?, val gieo: GieoMau?,
 )
 
 class KhoNoiDung(private val doc: (String) -> String) {
@@ -81,9 +88,20 @@ class KhoNoiDung(private val doc: (String) -> String) {
     private fun docBai(o: JSONObject) = BaiHoc(
         o.getString("id"), o.getString("nhom"), o.getInt("thuTu"), o.getString("tieuDe"), o.getString("noiDung"),
         o.getJSONArray("cauHoi").doiTuong().map {
-            CauHoi(it.getString("hoi"), it.getJSONArray("phuongAn").chuoi(), it.getInt("dung"), it.getString("giaiThich"))
+            CauHoi(it.getString("hoi"), it.getJSONArray("phuongAn").chuoi(), it.getInt("dung"), it.getString("giaiThich"), it.getBoolean("rieng"))
         },
+        o.optString("loiGiai").ifEmpty { null }, o.optJSONObject("gieo")?.let(::docGieo),
     )
+
+    private fun docGieo(o: JSONObject): GieoMau {
+        val viec = Viec.valueOf(o.getString("viec"))
+        val dong = o.getJSONArray("dong").let { a -> List(a.length()) { a.getInt(it) } }
+        val luot = LuotGieo(
+            0, LocalDateTime.parse(o.getString("luc")), CachGieo.valueOf(o.getString("cach")), o.getString("cauHoi"), viec,
+            tomTat(o.getInt("que")).hao, dong, viec.dungThan,
+        )
+        return GieoMau(luot, Muc.valueOf(o.getString("mongDoi")))
+    }
 }
 
 internal fun JSONArray.doiTuong(): List<JSONObject> = List(length()) { getJSONObject(it) }

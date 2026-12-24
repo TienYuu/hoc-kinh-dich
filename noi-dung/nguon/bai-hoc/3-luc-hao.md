@@ -342,12 +342,12 @@ Lục thú chỉ tả tính chất, **không quyết định tốt xấu**. Dụ
 - **Cả quẻ:** Tiết là quẻ lục hợp, việc có chiều gắn kết.
 
 **Kết luận mẫu:** có khả năng thu được, nên làm sớm khi lực còn mạnh, và cần chủ động nhắc bên kia.
-? Trong ví dụ, nguyên thần là hào nào?
+?* Trong ví dụ, nguyên thần là hào nào?
 + Hào 2 Tử Tôn Mão
 - Hào 4 Phụ Mẫu Thân
 - Hào 6 Huynh Đệ Tý
 = Mộc sinh Hỏa, nên Tử Tôn sinh Thê Tài.
-? Vì sao nên làm sớm?
+?* Vì sao nên làm sớm?
 - Vì Thế ở hào 1
 + Vì hào động hóa thoái thần
 - Vì ngày Mão

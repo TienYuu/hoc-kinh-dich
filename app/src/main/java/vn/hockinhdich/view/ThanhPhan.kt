@@ -64,9 +64,10 @@ fun DrawScope.veHao(duong: Boolean, dong: Boolean, y: Float, day: Float, mau: Co
 @Composable
 fun HinhQue(hao: String, rong: Dp, mau: Color, modifier: Modifier = Modifier, dong: List<Int> = emptyList(), vachDong: Color = mau, dauDong: Color = SonMai.vang) {
     val moTa = "Hình quẻ, từ dưới lên: " + hao.map { if (it == '1') "dương" else "âm" }.joinToString()
-    Canvas(modifier.width(rong).aspectRatio(1.05f).semantics { contentDescription = moTa }) {
-        val day = size.height / 9f
-        val buoc = (size.height - day) / 5f
+    // Quẻ đơn ba vạch thấp bằng nửa quẻ sáu vạch, bề dày vạch giữ nguyên.
+    Canvas(modifier.width(rong).aspectRatio(1.05f * 6 / hao.length).semantics { contentDescription = moTa }) {
+        val day = size.height / (hao.length * 1.5f)
+        val buoc = (size.height - day) / (hao.length - 1)
         hao.forEachIndexed { i, c -> veHao(c == '1', i + 1 in dong, size.height - day - buoc * i, day, if (i + 1 in dong) vachDong else mau, dauDong) }
     }
 }

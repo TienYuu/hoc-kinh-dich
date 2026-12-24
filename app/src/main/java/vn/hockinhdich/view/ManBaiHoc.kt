@@ -1,8 +1,6 @@
-// Bài học: danh sách ba nhóm bài, trang đọc bài kèm câu hỏi, và màn hình thẻ ghi nhớ.
+// Tab Bài học: danh sách bài theo nhóm, lối vào ôn tập và quiz; màn hình thẻ ghi nhớ.
 package vn.hockinhdich.view
 
-import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -26,17 +24,16 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import vn.hockinhdich.controller.HocController
-import vn.hockinhdich.model.BaiHoc
+import vn.hockinhdich.controller.QuizController
 
 @Composable
-fun ManBaiHoc(c: HocController, cuon: LazyListState, moBai: (String) -> Unit, moOnTap: () -> Unit) {
+fun ManBaiHoc(c: HocController, quiz: QuizController, cuon: LazyListState, moBai: (String) -> Unit, moOnTap: () -> Unit, moQuiz: () -> Unit) {
     LazyColumn(Modifier.fillMaxSize(), cuon) {
         item {
             DauTrang("Bài học") {
-                Text("Đã xong ${c.baiXong.size} trong 30 bài, thuộc ${c.soThuoc} trong 64 quẻ.", color = SonMai.chu)
+                Text("Đã xong ${c.baiXong.size} trong ${c.tongSoBai} bài, thuộc ${c.soThuoc} trong 64 quẻ.", color = SonMai.chu)
             }
         }
         item {
@@ -46,6 +43,18 @@ fun ManBaiHoc(c: HocController, cuon: LazyListState, moBai: (String) -> Unit, mo
                 Column(Modifier.weight(1f)) {
                     Text("Ôn tập 64 quẻ", style = MaterialTheme.typography.titleMedium)
                     Text(if (n == 0) "Hôm nay đã ôn xong" else "$n thẻ cho hôm nay", style = MaterialTheme.typography.bodyMedium)
+                }
+            }
+        }
+        item {
+            DongBam(moQuiz) {
+                ChuHan("試", 26, MaterialTheme.colorScheme.primary)
+                Column(Modifier.weight(1f)) {
+                    Text("Quiz", style = MaterialTheme.typography.titleMedium)
+                    Text(
+                        if (quiz.dangLam) "Đang làm dở: câu ${quiz.viTri + 1} trong ${quiz.bo.size}" else "Tự kiểm tra theo chủ đề, câu hỏi mới mỗi lần",
+                        style = MaterialTheme.typography.bodyMedium,
+                    )
                 }
             }
         }
@@ -59,52 +68,6 @@ fun ManBaiHoc(c: HocController, cuon: LazyListState, moBai: (String) -> Unit, mo
                 }
             }
         }
-    }
-}
-
-@Composable
-fun ManDocBai(c: HocController, id: String, quayLai: () -> Unit, moBai: (String) -> Unit) {
-    val b = c.bai(id)
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
-        DauTrang(b.tieuDe, quayLai)
-        Column(Modifier.padding(16.dp), Arrangement.spacedBy(12.dp)) { VanBan(b.noiDung) }
-        Muc("Ôn tập") { b.cauHoi.indices.forEach { CauHoiView(c, b, it) } }
-        c.baiSau(id)?.let { sau -> Button({ moBai(sau.id) }, Modifier.padding(16.dp)) { Text("Bài sau: ${sau.tieuDe}") } }
-    }
-}
-
-/** Nội dung bài gồm đoạn văn, danh sách "- " và "1. ", cách nhau bằng dòng trống. */
-@Composable
-private fun VanBan(noiDung: String) {
-    val muc = Regex("^(-|\\d+\\.) (.*)$")
-    noiDung.split("\n").filter { it.isNotBlank() }.forEach { d ->
-        val m = muc.find(d)
-        if (m == null) Text(chuDam(d), style = MaterialTheme.typography.bodyLarge)
-        else Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Text(if (m.groupValues[1] == "-") "•" else m.groupValues[1], Modifier.width(22.dp), color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.bodyLarge)
-            Text(chuDam(m.groupValues[2]), Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
-        }
-    }
-}
-
-@Composable
-private fun CauHoiView(c: HocController, b: BaiHoc, cau: Int) {
-    val h = b.cauHoi[cau]
-    val chon = c.luaChon(b.id, cau)
-    Column(Modifier.fillMaxWidth().padding(bottom = 12.dp), Arrangement.spacedBy(8.dp)) {
-        Text(h.hoi, style = MaterialTheme.typography.titleMedium)
-        h.phuongAn.forEachIndexed { i, p ->
-            val dung = chon != null && i == h.dung
-            val sai = chon == i && i != h.dung
-            Text(
-                p + if (dung) "  (đúng)" else if (sai) "  (chưa đúng)" else "",
-                Modifier.fillMaxWidth()
-                    .background(if (dung) Color(0xFF1D6B3A) else if (sai) SonMai.nen else MaterialTheme.colorScheme.surfaceContainer, RoundedCornerShape(8.dp))
-                    .clickable { c.traLoi(b.id, cau, i) }.heightIn(min = 48.dp).padding(14.dp),
-                color = if (dung || sai) Color.White else MaterialTheme.colorScheme.onSurface, style = MaterialTheme.typography.bodyLarge,
-            )
-        }
-        if (chon != null) Text(h.giaiThich, style = MaterialTheme.typography.bodyMedium)
     }
 }
 

@@ -57,14 +57,15 @@ fun GiaoDien(u: BoDieuKhien) {
                 // Mỗi màn hình giữ vị trí cuộn riêng, nên đọc bài xong quay lại vẫn đúng chỗ đang xem.
                 giuCho.SaveableStateProvider("${d.tab}/${d.man}") {
                     when (val m = d.man) {
-                        is Man.KetQua -> ManKetQua(u.ketQua, m.id, quayLai, moQue)
+                        is Man.KetQua -> ManKetQua(u.ketQua, m.id, quayLai, moQue, moBai)
                         is Man.ChiTietQue -> ManChiTietQue(u.traCuu, m.so, quayLai, moQue)
-                        is Man.DocBai -> ManDocBai(u.hoc, m.id, quayLai, moBai)
+                        is Man.DocBai -> ManDocBai(u.hoc, m.id, quayLai, moBai, moQue)
                         Man.OnTap -> ManOnTap(u.hoc, quayLai)
+                        Man.Quiz -> ManQuiz(u.quiz, quayLai, moBai)
                         Man.Goc -> when (d.tab) {
                             Tab.GIEO -> ManGieoQue(u.gieoQue)
                             Tab.QUE -> ManTraCuu(u.traCuu, cuonQue, moQue)
-                            Tab.HOC -> ManBaiHoc(u.hoc, cuonBai, moBai) { u.hoc.batDauOn(); d.mo(Man.OnTap) }
+                            Tab.HOC -> ManBaiHoc(u.hoc, u.quiz, cuonBai, moBai, { u.hoc.batDauOn(); d.mo(Man.OnTap) }) { d.mo(Man.Quiz) }
                             Tab.NHAT_KY -> ManNhatKy(u.nhatKy, { d.mo(Man.KetQua(it)) }) { d.chonTab(Tab.GIEO) }
                         }
                     }

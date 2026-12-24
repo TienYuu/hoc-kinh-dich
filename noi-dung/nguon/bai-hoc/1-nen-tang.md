@@ -316,3 +316,92 @@ Chưa có bằng chứng khoa học cho thấy gieo quẻ đoán trước đư�
 + Đi khám
 - Gieo lại đến khi tốt
 = Quẻ không thay được bác sĩ.
+# Nhớ 64 quẻ: ghép hai hình thành một cảnh
+Không cần học thuộc 64 hình. Bạn chỉ cần nhớ **tám hình**, rồi ghép chúng lại.
+
+**Tám chữ hay gặp trong tên quẻ:**
+
+- **Thiên** là trời, quẻ Càn ☰.
+- **Trạch** là đầm, quẻ Đoài ☱.
+- **Hỏa** là lửa, quẻ Ly ☲.
+- **Lôi** là sấm, quẻ Chấn ☳.
+- **Phong** là gió, quẻ Tốn ☴. Tốn cũng chỉ cây gỗ.
+- **Thủy** là nước, quẻ Khảm ☵.
+- **Sơn** là núi, quẻ Cấn ☶.
+- **Địa** là đất, quẻ Khôn ☷.
+
+**Ba bước nhớ một quẻ:**
+
+1. Che nửa trên, đọc ba vạch dưới. Rồi che nửa dưới, đọc ba vạch trên.
+2. Đặt hai hình đúng chỗ trên dưới để thành một cảnh.
+3. Hỏi cảnh ấy gợi điều gì. Câu trả lời thường chính là tên quẻ.
+
+**Thử với bốn quẻ:**
+
+- **Nước trên đầm.** Đầm có bờ nên giữ nước vừa đủ. Đó là Tiết: có chừng mực.
+- **Núi nằm dưới đất.** Cao mà chịu ở dưới. Đó là Khiêm: khiêm tốn.
+- **Suối chảy ra dưới chân núi.** Dòng nước còn nhỏ, chưa biết đường. Đó là Mông: còn non, cần học.
+- **Lửa cháy trên gỗ.** Có bếp thì có nồi. Đó là Đỉnh: cái vạc nấu ăn.
+!tranh 60,15,4,50
+**Vài quẻ dễ nhớ bằng hình của vạch hơn là bằng cảnh:**
+
+- **Di:** hai vạch liền ở ngoài, giữa toàn vạch đứt, giống cái miệng đang mở. Di là nuôi dưỡng.
+- **Phệ Hạp:** vẫn cái miệng ấy nhưng có một vạch liền chắn ngang, như đang cắn một khúc xương.
+- **Đại Quá:** bốn vạch liền nặng ở giữa, hai đầu yếu, giống cây đòn nóc bị oằn.
+- **Tiểu Quá:** hai vạch liền ở giữa là thân, vạch đứt hai bên là cánh, giống con chim đang bay.
+!tranh 27,21,28,62
+Trong trang 64 quẻ, mỗi quẻ có một tranh vẽ theo cảnh hoặc theo lời của quẻ. Hãy tự hình dung trước, rồi mở tranh ra so.
+? Chữ Lôi trong tên quẻ chỉ hình gì?
+- Gió
++ Sấm
+- Núi
+= Lôi là sấm, tức quẻ Chấn ☳.
+? Mặt trời lặn xuống dưới đất là cảnh của quẻ nào?
++ Địa Hỏa Minh Di
+- Hỏa Địa Tấn
+- Hỏa Thiên Đại Hữu
+= Đất ở trên, lửa ở dưới: ánh sáng bị che. Lật ngược lại, mặt trời lên khỏi mặt đất, là quẻ Tấn.
+? Quẻ nào có hình giống cái miệng đang mở?
+- Thái
+- Tiết
++ Di
+= Hai vạch liền ở ngoài như hai môi, bốn vạch đứt ở giữa là khoảng trống.
+# Nhớ 64 quẻ: học theo cặp và theo nhóm
+Bài trước chỉ cách nhớ từng quẻ. Bài này chỉ cách xếp 64 quẻ để học cho nhẹ.
+
+**Học theo cặp.** Hầu hết các quẻ đi thành đôi: lật ngược quẻ này thì ra quẻ kia, và ý nghĩa cũng thường trái nhau. Học một được hai.
+
+- **Thái và Bĩ:** thông và tắc.
+- **Tổn và Ích:** bớt đi và thêm vào.
+- **Tấn và Minh Di:** mặt trời mọc và mặt trời lặn.
+- **Ký Tế và Vị Tế:** đã xong và chưa xong.
+!tranh 11,12
+**Nhóm tám quẻ thuần.** Trên và dưới giống nhau, nên nhớ tám hình là nhớ luôn tám quẻ: Càn, Khôn, Khảm, Ly, Chấn, Cấn, Tốn, Đoài.
+
+**Nhóm mười hai quẻ của mười hai tháng.** Vạch liền mọc dần từ dưới lên, đầy sáu vạch rồi vơi dần:
+
+- **Dương lớn lên:** Phục có một vạch liền (tháng 11 âm lịch), rồi Lâm, Thái, Đại Tráng, Quải, tới Càn đủ sáu vạch (tháng 4).
+- **Âm lớn lên:** Cấu có một vạch đứt (tháng 5), rồi Độn, Bĩ, Quan, Bác, tới Khôn đủ sáu vạch đứt (tháng 10).
+!tranh 24,19,43,44
+**Lịch học gợi ý, khoảng hai tháng:**
+
+1. Tuần 1: tám quẻ thuần.
+2. Tuần 2: mười quẻ còn lại của nhóm mười hai tháng.
+3. Từ tuần 3: mỗi tuần bốn cặp, tức tám quẻ, theo thứ tự trong sách.
+
+**Cách ôn trong app:** mục Ôn tập 64 quẻ đưa thẻ cũ quay lại đúng lúc sắp quên. Mục Quiz có chủ đề Nhận mặt 64 quẻ để tự kiểm tra. Mỗi ngày mười phút đều đặn tốt hơn một buổi dài.
+? Lật ngược quẻ Tổn thì được quẻ nào?
++ Ích
+- Thái
+- Hàm
+= Tổn là bớt, Ích là thêm. Hai quẻ là một cặp.
+? Quẻ nào có đúng một vạch liền nằm dưới cùng?
+- Bác
++ Phục
+- Cấu
+= Phục là dương trở lại, ứng với tháng 11 âm lịch. Bác thì vạch liền nằm trên cùng.
+? Vì sao nên học theo cặp?
++ Hai quẻ trong cặp giúp nhớ nhau
+- Vì sách chỉ có 32 quẻ
+- Vì phải gieo hai quẻ mỗi lần
+= Hình lật ngược nhau, nghĩa thường trái nhau, nên nhớ quẻ này thì gợi ra quẻ kia.

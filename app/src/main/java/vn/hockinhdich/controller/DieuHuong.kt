@@ -16,6 +16,7 @@ sealed interface Man {
     data class ChiTietQue(val so: Int) : Man
     data class DocBai(val id: String) : Man
     data object OnTap : Man
+    data object Quiz : Man
 }
 
 class DieuHuong {

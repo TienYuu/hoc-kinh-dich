@@ -38,9 +38,9 @@ private fun dung(ds: List<HinhVe>): List<NetVe> =
     ds.map { NetVe(PathParser().parsePathString(it.d).toPath(), it, it.trong?.let(::dung)) }
 
 @Composable
-fun TranhView(t: Tranh, modifier: Modifier = Modifier) {
+fun TranhView(t: Tranh, modifier: Modifier = Modifier, moTa: String = t.moTa) {
     val net = remember(t) { dung(t.hinh) }
-    Canvas(modifier.fillMaxWidth().aspectRatio(Tranh.RONG / Tranh.CAO).semantics { contentDescription = t.moTa }) {
+    Canvas(modifier.fillMaxWidth().aspectRatio(Tranh.RONG / Tranh.CAO).semantics { contentDescription = moTa }) {
         clipRect {
             drawRect(GIAY)
             scale(size.width / Tranh.RONG, Offset.Zero) { net.forEach { ve(it) } }

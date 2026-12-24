@@ -8,12 +8,15 @@ import vn.hockinhdich.model.KhoTienDo
 
 class BoDieuKhien(kho: KhoNoiDung, thuMuc: File) {
     private val khoNhatKy = KhoNhatKy(File(thuMuc, "nhat-ky.json"))
+    private val khoTienDo = KhoTienDo(File(thuMuc, "tien-do.json"))
+    private val tinhKetQua = TinhKetQua(kho)
 
     val dieuHuong = DieuHuong()
     val gieoQue = GieoQueController(khoNhatKy, moKetQua = { dieuHuong.mo(Man.KetQua(it)) })
-    val ketQua = KetQuaController(kho, khoNhatKy)
+    val ketQua = KetQuaController(tinhKetQua, khoNhatKy)
     val thuatNgu = ThuatNguController(kho)
     val traCuu = TraCuuController(kho)
-    val hoc = HocController(kho, KhoTienDo(File(thuMuc, "tien-do.json")))
+    val hoc = HocController(kho, khoTienDo, tinhKetQua)
+    val quiz = QuizController(kho, khoTienDo)
     val nhatKy = NhatKyController(kho, khoNhatKy)
 }

@@ -83,25 +83,59 @@ def gop_que():
     return kq
 
 
+MA_VIEC = ['HIEN_TAI', 'TUONG_LAI', 'SU_NGHIEP', 'HOC_TAP', 'TIEN_BAC', 'TINH_CAM', 'CON_CAI', 'SUC_KHOE', 'DI_LAI', 'TRANH_CHAP',
+           'NHA_CUA', 'TIM_DO', 'GIAY_TO']
+
+
+def doc_gieo(d, noi):
+    """Dòng `!gieo cách | lúc | số quẻ | hào động | việc | câu hỏi | kết luận mong đợi` của bài có ví dụ."""
+    o = [x.strip() for x in d.split('|')]
+    can(len(o) == 7, f'{noi}: dòng !gieo sai mẫu')
+    if len(o) != 7: return None
+    dong = [int(x) for x in o[3].split(',') if x]
+    can(o[0] in ('DONG_XU', 'MAI_HOA_GIO', 'MAI_HOA_SO') and o[4] in MA_VIEC and o[6] in CHIEU.values(), f'{noi}: dòng !gieo có mã lạ')
+    can(1 <= int(o[2]) <= 64 and all(1 <= x <= 6 for x in dong), f'{noi}: dòng !gieo sai số quẻ hoặc hào')
+    return dict(cach=o[0], luc=o[1], que=int(o[2]), dong=dong, viec=o[4], cauHoi=o[5], mongDoi=o[6])
+
+
+def kiem_lenh(noi, chu, gieo):
+    """Lệnh trong bài: `!bang` bảng quẻ, `!luan` lời luận của app, `!tranh 1,2` tranh các quẻ."""
+    for d in chu.split('\n'):
+        if not d.startswith('!'): continue
+        if d in ('!bang', '!luan'): can(gieo, f'{noi}: {d} cần dòng !gieo')
+        else: can(re.fullmatch(r'!tranh \d+(,\d+)*', d) and all(1 <= int(x) <= 64 for x in d[7:].split(',')), f'{noi}: lệnh lạ {d}')
+
+
 def doc_bai_hoc():
-    """Đọc nguon/bai-hoc/*.md: '# ' là bài, '?' câu hỏi, '+' đúng, '-' sai, '=' giải thích."""
+    """Đọc nguon/bai-hoc/*.md: '# ' là bài, '?' câu hỏi, '?*' câu chỉ dùng trong bài, '+' đúng, '-' sai, '=' giải thích."""
     kq = []
     for f in sorted((NG / 'bai-hoc').glob('*.md')):
         nhom, stt = f.stem.split('-', 1)[1], 0
         for khoi in re.split(r'^# ', f.read_text('utf-8'), flags=re.M)[1:]:
             stt += 1
-            dau, *cau = re.split(r'^\? ', khoi, flags=re.M)
+            dau, *cau = re.split(r'^\?(?=\*? )', khoi, flags=re.M)
             ten, noi = dau.split('\n', 1)
+            gieo = None
+            if noi.startswith('!gieo '):
+                d, noi = noi.split('\n', 1)
+                gieo = doc_gieo(d[6:], f'{f.stem} bài {stt}')
+            noi, _, giai = noi.partition('\n!mo\n')
+            kiem_lenh(f'{f.stem} bài {stt}', noi + '\n' + giai, gieo)
             hoi = []
             for c in cau:
                 d = c.strip().split('\n')
+                cau_hoi = d[0].removeprefix('*').strip()
                 pa = [x for x in d[1:] if x[:2] in ('+ ', '- ')]
-                can(sum(x[0] == '+' for x in pa) == 1 and len(pa) >= 2, f'{f.stem} bài {stt}: "{d[0]}" sai số đáp án đúng')
+                can(sum(x[0] == '+' for x in pa) == 1 and len(pa) >= 2, f'{f.stem} bài {stt}: "{cau_hoi}" sai số đáp án đúng')
                 gt = [x[2:] for x in d if x.startswith('= ')]
-                can(len(gt) == 1, f'{f.stem} bài {stt}: "{d[0]}" thiếu giải thích')
-                hoi.append(dict(hoi=d[0], phuongAn=[x[2:] for x in pa], dung=[x[0] for x in pa].index('+'), giaiThich=gt[0] if gt else ''))
+                can(len(gt) == 1, f'{f.stem} bài {stt}: "{cau_hoi}" thiếu giải thích')
+                hoi.append(dict(hoi=cau_hoi, phuongAn=[x[2:] for x in pa], dung=[x[0] for x in pa].index('+'), giaiThich=gt[0] if gt else '',
+                                rieng=d[0].startswith('*') or bool(gieo and giai)))
             can(len(hoi) >= 3, f'{f.stem} bài {stt} chỉ có {len(hoi)} câu')
-            kq.append(dict(id=f'{nhom}-{stt:02d}', nhom=nhom, thuTu=stt, tieuDe=ten.strip(), noiDung=noi.strip(), cauHoi=hoi))
+            b = dict(id=f'{nhom}-{stt:02d}', nhom=nhom, thuTu=stt, tieuDe=ten.strip(), noiDung=noi.strip(), cauHoi=hoi)
+            if giai: b['loiGiai'] = giai.strip()
+            if gieo: b['gieo'] = gieo
+            kq.append(b)
     return kq
 
 
@@ -181,8 +215,8 @@ def mau_doi_chieu():
 
 def kiem_van_ban(que, bai):
     """Bắt chữ lạ trong phần tiếng Việt tự soạn."""
-    for noi, s in [(f"quẻ {q['so']}", ' '.join([q['cauNho'], q['loiQue']['giai'], q['tuong']['giai'], q['tuHoi'], q['trieu']['nghia'], q['trieu']['chuyen']] + [x['giai'] for x in q['loiHao']] + [x['noiDung'] for x in q['goiY']])) for q in que] + [(b['id'], b['noiDung']) for b in bai]:
-        la = set(re.findall(r'[^\w\s.,:;?!()×/+=*"\'-]', s)) - set('⚊⚋☰☱☲☳☴☵☶☷')
+    for noi, s in [(f"quẻ {q['so']}", ' '.join([q['cauNho'], q['loiQue']['giai'], q['tuong']['giai'], q['tuHoi'], q['trieu']['nghia'], q['trieu']['chuyen']] + [x['giai'] for x in q['loiHao']] + [x['noiDung'] for x in q['goiY']])) for q in que] + [(b['id'], b['noiDung'] + b.get('loiGiai', '')) for b in bai]:
+        la = set(re.findall(r'[^\w\s.,:;?!()×/+=*"\'−-]', s)) - set('⚊⚋☰☱☲☳☴☵☶☷')
         if noi.startswith('quẻ'): la |= set(re.findall(r'[\u0400-\u04ff\u3400-\u9fff]', s))
         can(not la, f'{noi} có ký tự lạ {la}')
 

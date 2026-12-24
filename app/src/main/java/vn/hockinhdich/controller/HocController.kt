@@ -1,4 +1,4 @@
-// Bài học và ôn tập: danh sách bài, câu hỏi cuối bài, thẻ ghi nhớ 64 quẻ.
+// Bài học và ôn tập: danh sách bài, câu hỏi, ví dụ kèm lời giải, thẻ ghi nhớ 64 quẻ.
 package vn.hockinhdich.controller
 
 import androidx.compose.runtime.getValue
@@ -13,12 +13,14 @@ import vn.hockinhdich.model.QueTomTat
 import vn.hockinhdich.model.Tranh
 
 class HocController(
-    private val kho: KhoNoiDung, private val tienDo: KhoTienDo, private val homNay: () -> LocalDate = LocalDate::now,
+    private val kho: KhoNoiDung, private val tienDo: KhoTienDo, private val tinhKetQua: TinhKetQua,
+    private val homNay: () -> LocalDate = LocalDate::now,
 ) {
     val nhom: List<Pair<String, List<BaiHoc>>> by lazy {
-        val ten = mapOf("nen-tang" to "Nền tảng", "mai-hoa" to "Mai Hoa Dịch Số", "luc-hao" to "Lục Hào")
+        val ten = mapOf("nen-tang" to "Nền tảng", "mai-hoa" to "Mai Hoa Dịch Số", "luc-hao" to "Lục Hào", "thuc-hanh" to "Thực hành luận quẻ")
         kho.baiHoc.groupBy { it.nhom }.map { (k, v) -> ten.getValue(k) to v }
     }
+    val tongSoBai: Int get() = kho.baiHoc.size
     var baiXong by mutableStateOf(tienDo.baiXong)
         private set
 
@@ -39,6 +41,20 @@ class HocController(
             baiXong = tienDo.baiXong
         }
     }
+
+    private val viDu = HashMap<String, KetQua?>()
+    private var daMoGiai by mutableStateOf(emptySet<String>())
+
+    /** Quẻ mẫu của bài, tính bằng đúng bộ luận của màn hình kết quả. */
+    fun viDu(id: String): KetQua? = viDu.getOrPut(id) { bai(id).gieo?.let { tinhKetQua.tinh(it.luot) } }
+
+    fun daMoLoiGiai(id: String): Boolean = id in daMoGiai
+
+    fun moLoiGiai(id: String) {
+        daMoGiai = daMoGiai + id
+    }
+
+    fun tomTat(so: Int): QueTomTat = kho.tomTat(so)
 
     // Thẻ ghi nhớ
     private var hangDoi by mutableStateOf(emptyList<Int>())

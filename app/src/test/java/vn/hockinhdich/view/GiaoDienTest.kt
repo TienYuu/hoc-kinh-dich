@@ -4,6 +4,7 @@ package vn.hockinhdich.view
 import android.graphics.Bitmap
 import android.graphics.Canvas
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
@@ -14,7 +15,9 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performFirstLinkClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
+import androidx.lifecycle.ViewModelProvider
 import java.io.File
 import org.junit.Rule
 import org.junit.Test
@@ -22,6 +25,7 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
+import vn.hockinhdich.controller.UngDung
 
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
@@ -79,6 +83,9 @@ class GiaoDienTest {
         for (n in listOf("2", "2", "1", "2", "2", "1")) bamCuon(n)
         bamCuon("Xem lời luận")
         r.onNodeWithText("Quẻ Cấn khuyên dừng đúng lúc", substring = true).assertExists()
+        bamCuon("Xem cách đọc trang này")
+        r.onNodeWithText("Đọc trang kết quả từng dòng").assertIsDisplayed()
+        bam("← Quay lại")
         r.onNodeWithText("Đọc chung với lời quẻ", substring = true).performScrollTo(); chup("ket-qua-can-1")
         r.onNodeWithText("Riêng việc sự nghiệp").performScrollTo(); chup("ket-qua-can-2")
         r.onNodeWithText("Tự hỏi mình", substring = true).performScrollTo(); chup("ket-qua-can-3")
@@ -133,5 +140,54 @@ class GiaoDienTest {
         bam("← Quay lại"); bam("Âm và dương"); chup("doc-bai")
         bamCuon("Hào âm"); chup("cau-hoi")
         r.onNodeWithText("Hào âm  (đúng)").assertIsDisplayed()
+    }
+
+    @Test
+    fun `bai vi du doan truoc roi mo loi giai`() {
+        bam("Bài học")
+        r.onNode(hasScrollToNodeAction()).performScrollToNode(hasText("Đọc trang kết quả từng dòng")); bam("Đọc trang kết quả từng dòng"); chup("vi-du-doc")
+        r.onNodeWithText("App chấm: thuận").performScrollTo(); chup("vi-du-doc-luan")
+        bamCuon("Bài sau: Ví dụ 1: Xin lên vị trí cao hơn"); chup("vi-du-1")
+        r.onNodeWithText("Phần kết luận", substring = true).assertDoesNotExist()
+        r.onNodeWithText("Kết luận mẫu", substring = true).assertDoesNotExist()
+        bamCuon("Kỵ thần, cản việc này"); chup("vi-du-1-cau")
+        bamCuon("Mở lời giải")
+        r.onNodeWithText("App chấm: khó").performScrollTo(); chup("vi-du-1-giai")
+        r.onNodeWithText("Kết luận mẫu", substring = true).assertExists()
+        for (ten in listOf("Ví dụ 2: Chờ kết quả hồ sơ", "Ví dụ 3: Tìm cuốn sổ", "Ví dụ 4: Bán một lô hàng", "Ví dụ 5: Chuyến đi ngày mai")) {
+            bamCuon("Bài sau: $ten"); bamCuon("Mở lời giải")
+        }
+        chup("vi-du-5-cuoi")
+        r.onNodeWithText("Quẻ hỗ").performScrollTo(); chup("vi-du-5")
+    }
+
+    @Test
+    fun `quiz tu chon chu de den bang diem`() {
+        bam("Bài học")
+        bam("Quiz"); chup("quiz-0")
+        bam("5 câu"); bam("Nhận mặt 64 quẻ")
+        for (i in 1..5) {
+            r.onNodeWithText("Câu $i trong 5").assertIsDisplayed()
+            if (i == 2) { bam("← Quay lại"); r.onNodeWithText("Đang làm dở: câu 2 trong 5").assertIsDisplayed(); bam("Quiz") }
+            chup("quiz-$i")
+            // Chọn phương án đầu tiên, đúng hay sai đều được.
+            r.runOnUiThread { ViewModelProvider(r.activity)[UngDung::class.java].bo.quiz.chon(0) }
+            if (i == 5) chup("quiz-5-dap-an")
+            bamCuon(if (i < 5) "Câu tiếp" else "Xem điểm")
+        }
+        r.onNodeWithText("Bộ mới cùng chủ đề").assertIsDisplayed(); chup("quiz-diem")
+        bamCuon("Đổi chủ đề")
+        r.onNodeWithText("cao nhất, 1 lần").assertIsDisplayed()
+        bam("Trộn tất cả"); r.onNodeWithText("Câu 1 trong 5").assertIsDisplayed()
+    }
+
+    @Test
+    fun `bai nho que co tranh va mo duoc que`() {
+        bam("Bài học")
+        val ten = "Nhớ 64 quẻ: ghép hai hình thành một cảnh"
+        r.onNode(hasScrollToNodeAction()).performScrollToNode(hasText(ten)); bam(ten)
+        r.onNodeWithText("60. Thủy Trạch Tiết").performScrollTo(); chup("nho-que")
+        bam("60. Thủy Trạch Tiết")
+        r.onNodeWithText("Biết giới hạn", substring = true).assertIsDisplayed()
     }
 }

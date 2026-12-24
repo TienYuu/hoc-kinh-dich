@@ -22,7 +22,7 @@ import vn.hockinhdich.model.HaoLucHao
 
 @Composable
 fun BangLucHaoView(b: BangLucHao) {
-    Muc("Bảng Lục Hào") {
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text(
             ganThuatNgu(listOf("Họ ${b.ho.ten} (${b.ho.hanh.ten}), ${b.theHe.lowercase()}. Tháng ${b.chiThang.ten}, ngày ${b.ngay}, " +
                 "tuần không ${b.ngay.tuanKhong.joinToString(", ") { it.ten }}."))[0],

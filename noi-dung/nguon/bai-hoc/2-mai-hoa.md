@@ -212,12 +212,12 @@ Thể giữ nguyên trong suốt quá trình. Lấy Thể so với từng quẻ 
 **Lời đoán trong sách:** tối hôm sau có cô gái đến bẻ hoa, bị người giữ vườn đuổi nên ngã, đau chân nhưng không nguy hiểm.
 
 Hãy xem đây là mẫu cách lập luận, hơn là bằng chứng lịch sử.
-? Trong ví dụ, Thể là quẻ nào?
+?* Trong ví dụ, Thể là quẻ nào?
 + Đoài
 - Ly
 - Cấn
 = Hào động ở quẻ dưới, nên quẻ trên là Thể.
-? Vì sao cô gái không nguy hiểm?
+?* Vì sao cô gái không nguy hiểm?
 - Vì Hỏa khắc Kim
 + Vì quẻ biến có Cấn Thổ sinh Kim
 - Vì quẻ hỗ có Tốn

@@ -26,23 +26,23 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.RectangleShape
-import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import java.time.format.DateTimeFormatter
 import vn.hockinhdich.controller.KetQua
 import vn.hockinhdich.controller.KetQuaController
 import vn.hockinhdich.model.DungThan
-import vn.hockinhdich.model.Muc as MucKetLuan
-import vn.hockinhdich.model.Nhom
 import vn.hockinhdich.model.QueMaiHoa
 import vn.hockinhdich.model.QueTomTat
 import vn.hockinhdich.model.Viec
 
+/** Bài "Đọc trang kết quả từng dòng". */
+private const val BAI_DOC_KET_QUA = "thuc-hanh-01"
+
 internal val dinhDangLuc: DateTimeFormatter = DateTimeFormatter.ofPattern("HH:mm, d/M/yyyy")
 
 @Composable
-fun ManKetQua(c: KetQuaController, id: Long, quayLai: () -> Unit, moQue: (Int) -> Unit) {
+fun ManKetQua(c: KetQuaController, id: Long, quayLai: () -> Unit, moQue: (Int) -> Unit, moBai: (String) -> Unit) {
     val k = c.xem(id)
     if (k == null) {
         DauTrang("Lượt gieo này đã bị xóa", quayLai)
@@ -50,10 +50,10 @@ fun ManKetQua(c: KetQuaController, id: Long, quayLai: () -> Unit, moQue: (Int) -
     }
     Column(Modifier.fillMaxSize().imePadding().verticalScroll(rememberScrollState())) {
         DauKetQua(k, quayLai, moQue)
-        KetLuanVaLyDo(k)
+        KetLuanVaLyDo(k, moBai)
         if (k.bang != null) ChonDungThan(c, k)
         CanDoc(k)
-        k.bang?.let { BangLucHaoView(it) }
+        k.bang?.let { Muc("Bảng Lục Hào") { BangLucHaoView(it) } }
         k.maiHoa?.let { TheDungView(it) }
         GhiChu(c, k)
         Muc("Đọc thêm") {
@@ -89,10 +89,10 @@ private fun DauKetQua(k: KetQua, quayLai: () -> Unit, moQue: (Int) -> Unit) {
 }
 
 @Composable
-private fun HinhVaTen(nhan: String, q: QueTomTat, dong: List<Int>, modifier: Modifier, moQue: (Int) -> Unit) {
+internal fun HinhVaTen(nhan: String, q: QueTomTat, dong: List<Int>, modifier: Modifier, moQue: (Int) -> Unit, rong: Dp = 104.dp) {
     Column(modifier, Arrangement.spacedBy(6.dp)) {
         OThuatNgu(nhan, MaterialTheme.typography.bodyMedium, SonMai.chu)
-        HinhQue(q.hao, 104.dp, SonMai.chu, dong = dong, vachDong = SonMai.vang, dauDong = SonMai.nen)
+        HinhQue(q.hao, rong, SonMai.chu, dong = dong, vachDong = SonMai.vang, dauDong = SonMai.nen)
         TextButton({ moQue(q.so) }, shape = RectangleShape, contentPadding = PaddingValues(0.dp)) {
             Text("${q.so}. ${q.tenDayDu}", color = SonMai.vang, style = MaterialTheme.typography.titleMedium)
         }
@@ -100,7 +100,7 @@ private fun HinhVaTen(nhan: String, q: QueTomTat, dong: List<Int>, modifier: Mod
 }
 
 @Composable
-private fun KetLuanVaLyDo(k: KetQua) {
+private fun KetLuanVaLyDo(k: KetQua, moBai: (String) -> Unit) {
     Muc(k.luan.muc.ten) {
         val cau = listOf(k.luan.tomTat, "**Đọc chung với lời quẻ:** ${k.tongHop}", "**Thời gian:** ${k.luan.thoiGian}")
         val (tomTat, tongHop, thoiGian) = ganThuatNgu(cau)
@@ -112,30 +112,10 @@ private fun KetLuanVaLyDo(k: KetQua) {
             "Chạm vào từ gạch chân để xem giải thích.",
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
+        TextButton({ moBai(BAI_DOC_KET_QUA) }, contentPadding = PaddingValues(0.dp)) { Text("Xem cách đọc trang này") }
     }
     Muc("Vì sao luận như vậy") {
-        val chu = ganThuatNgu(k.luan.lyDo.map { it.chu })
-        val nhieuNhom = k.luan.lyDo.distinctBy { it.nhom }.size > 1
-        k.luan.lyDo.forEachIndexed { i, y ->
-            if (nhieuNhom && (i == 0 || k.luan.lyDo[i - 1].nhom != y.nhom)) {
-                val ten = if (y.nhom == Nhom.VIEC) "Riêng việc ${k.luot.viec.ten.lowercase()}" else y.nhom.ten
-                Text(ten, Modifier.padding(top = 8.dp), style = MaterialTheme.typography.titleMedium)
-            }
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text(
-                    if (y.diem > 0) "+${y.diem}" else if (y.diem < 0) "−${-y.diem}" else "•", Modifier.width(28.dp),
-                    color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold, textAlign = TextAlign.End,
-                    style = MaterialTheme.typography.bodyLarge,
-                )
-                Text(chu[i], Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
-            }
-        }
-        val tong = k.luan.tongDiem
-        Text(
-            "Tổng ${if (tong > 0) "+" else if (tong < 0) "−" else ""}${kotlin.math.abs(tong)}. " +
-                "Từ +${MucKetLuan.TU_THUAN} trở lên là thuận, từ −${-MucKetLuan.DEN_KHO} trở xuống là khó. Cách chấm điểm này là của app, để dễ cộng các lực.",
-            color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyMedium,
-        )
+        LyDoView(k.luan, k.luot.viec)
     }
 }
 
