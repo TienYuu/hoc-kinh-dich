@@ -19,6 +19,7 @@ import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -72,6 +73,8 @@ fun ManChiTietQue(c: TraCuuController, so: Int, quayLai: () -> Unit, moQue: (Int
                 }
             }
         }
+        val tranh = remember(so) { c.tranh(so) }
+        tranh?.let { TranhView(it) }
         Muc("Lời quẻ") {
             Text("Loại ${t.loai.lowercase()}. Từ khóa: ${q.tuKhoa.joinToString(", ")}.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             LoiCo(q.loiQue)
@@ -79,6 +82,7 @@ fun ManChiTietQue(c: TraCuuController, so: Int, quayLai: () -> Unit, moQue: (Int
         Muc("Tượng quẻ") {
             Text(q.tuongGiai, style = MaterialTheme.typography.bodyLarge)
             ChuHan(q.tuongHan)
+            tranh?.let { Text("Tranh ở trên: ${it.moTa}", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
         }
         SauHao(q)
         Muc("Gợi ý theo từng việc") {
@@ -93,7 +97,7 @@ fun ManChiTietQue(c: TraCuuController, so: Int, quayLai: () -> Unit, moQue: (Int
                 TextButton({ moQue(n) }) { Text("$nhan: ${c.tomTat(n).tenDayDu}") }
         }
         Text(
-            "Lời dịch cổ: Ngô Tất Tố. Nguyên văn chữ Hán: wengua-data 0.2.0, giấy phép CC BY-SA 4.0. Phần giảng do Claude soạn.",
+            "Lời dịch cổ: Ngô Tất Tố. Nguyên văn chữ Hán: wengua-data 0.2.0, giấy phép CC BY-SA 4.0. Phần giảng và tranh do Claude soạn.",
             Modifier.padding(16.dp).padding(bottom = 24.dp),
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )

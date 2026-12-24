@@ -8,6 +8,7 @@ import java.text.Normalizer
 import vn.hockinhdich.model.KhoNoiDung
 import vn.hockinhdich.model.QueDayDu
 import vn.hockinhdich.model.QueTomTat
+import vn.hockinhdich.model.Tranh
 
 class TraCuuController(private val kho: KhoNoiDung) {
     var tuKhoa by mutableStateOf("")
@@ -24,6 +25,7 @@ class TraCuuController(private val kho: KhoNoiDung) {
         }
 
     fun que(so: Int): QueDayDu = kho.que(so)
+    fun tranh(so: Int): Tranh? = kho.tranh(so)
     fun tomTat(so: Int): QueTomTat = kho.tomTat(so)
 
     private fun boDau(s: String): String =

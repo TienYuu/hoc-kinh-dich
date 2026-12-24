@@ -9,6 +9,7 @@ import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performFirstLinkClick
@@ -80,6 +81,7 @@ class GiaoDienTest {
         r.onNodeWithText("Quẻ Cấn khuyên dừng đúng lúc", substring = true).assertExists()
         r.onNodeWithText("Đọc chung với lời quẻ", substring = true).performScrollTo(); chup("ket-qua-can-1")
         r.onNodeWithText("Riêng việc sự nghiệp").performScrollTo(); chup("ket-qua-can-2")
+        r.onNodeWithText("Tự hỏi mình", substring = true).performScrollTo(); chup("ket-qua-can-3")
     }
 
     @Test
@@ -122,6 +124,7 @@ class GiaoDienTest {
         r.onAllNodesWithText("64 quẻ").onFirst().performClick(); chup("tra-cuu")
         r.onNode(hasSetTextAction()).performTextInput("tiet")
         bam("60. Thủy Trạch Tiết"); chup("chi-tiet")
+        r.onNodeWithContentDescription("Đầm nước có bờ đá giữ", substring = true).assertIsDisplayed()
         bamCuon("Quẻ đảo: Phong Thủy Hoán")
         r.onNodeWithText("59. Phong Thủy Hoán").assertIsDisplayed()
         bam("Bài học"); chup("bai-hoc")

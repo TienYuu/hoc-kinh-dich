@@ -17,6 +17,7 @@ data class QueDayDu(
     val loiQue: DoanLoi, val tuongHan: String, val tuongGiai: String, val loiHao: List<DoanLoi>, val loiDung: DoanLoi?,
     /** Cách cư xử mà quẻ khuyên, đọc nối sau chữ "khuyên". */
     val cach: String, val trieuHan: String, val trieuTen: String, val trieuNghia: String, val goiY: Map<String, String>, val tuHoi: String,
+    val coTranh: Boolean,
 ) {
     val so: Int get() = tomTat.so
 }
@@ -41,7 +42,12 @@ class KhoNoiDung(private val doc: (String) -> String) {
     fun tomTat(so: Int): QueTomTat = mucLuc[so - 1]
     fun theoHao(hao: String): QueTomTat = theoHao.getValue(hao)
     fun bai(id: String): BaiHoc = baiHoc.first { it.id == id }
-    fun que(so: Int): QueDayDu = daDoc.getOrPut(so) { docQue(JSONObject(doc("que/${so.toString().padStart(2, '0')}.json"))) }
+    fun que(so: Int): QueDayDu = daDoc.getOrPut(so) { docQue(JSONObject(doc("que/${haiSo(so)}.json"))) }
+
+    /** Tranh vẽ tượng của quẻ; null khi quẻ chưa có tranh. */
+    fun tranh(so: Int): Tranh? = if (que(so).coTranh) docTranh(JSONObject(doc("tranh/${haiSo(so)}.json"))) else null
+
+    private fun haiSo(so: Int) = so.toString().padStart(2, '0')
 
     /** Lời ứng với quy tắc chọn; `que` là quẻ chứa đoạn đó. */
     fun loi(que: QueDayDu, viTri: Int?): DoanLoi = when (viTri) {
@@ -67,6 +73,7 @@ class KhoNoiDung(private val doc: (String) -> String) {
             o.getJSONArray("loiHao").doiTuong().map(::docLoi), o.optJSONObject("loiDung")?.let(::docLoi),
             o.getString("cach"), trieu.getString("han"), trieu.getString("ten"), trieu.getString("nghia"),
             o.getJSONArray("goiY").doiTuong().associate { it.getString("viec") to it.getString("noiDung") }, o.getString("tuHoi"),
+            o.getBoolean("coTranh"),
         )
     }
 

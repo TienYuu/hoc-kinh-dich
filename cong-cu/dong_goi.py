@@ -71,7 +71,7 @@ def gop_que():
                  loiHao=[dict(hao=i, nhan=x['nhan'], han=x['loi'], tieuTuongHan=x['tieuTuong'], hanViet=nh[i]['dichAm'],
                               ngoTatTo=nh[i]['dichNghia'], giai=g[f'h{i}'], chieu=cach[so][1][i - 1]) for i, x in enumerate(h['hao'], 1)],
                  trieu=dict(han=t[1], ten=t[2], nghia=t[3]), goiY=[dict(viec=a, noiDung=b) for a, b in zip(VIEC, viec)],
-                 tuHoi=g['hoi'])
+                 tuHoi=g['hoi'], coTranh=(RA / f'tranh/{so:02d}.json').exists())
         if 'dụng' in nh: q['loiDung'] = dict(hanViet=nh['dụng']['dichAm'], ngoTatTo=nh['dụng']['dichNghia'], chieu='THUAN')
         # tính lại độc lập
         b = T.lap_luc_hao(c['hao'])

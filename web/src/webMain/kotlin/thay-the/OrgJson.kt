@@ -6,6 +6,7 @@ import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.boolean
 import kotlinx.serialization.json.contentOrNull
 import kotlinx.serialization.json.int
 import kotlinx.serialization.json.jsonArray
@@ -30,10 +31,12 @@ class JSONObject private constructor(private val m: MutableMap<String, JsonEleme
     fun getString(k: String): String = m.getValue(k).jsonPrimitive.content
     fun getInt(k: String): Int = m.getValue(k).jsonPrimitive.int
     fun getLong(k: String): Long = m.getValue(k).jsonPrimitive.long
+    fun getBoolean(k: String): Boolean = m.getValue(k).jsonPrimitive.boolean
     fun getJSONObject(k: String) = JSONObject(m.getValue(k).jsonObject)
     fun getJSONArray(k: String) = JSONArray(m.getValue(k).jsonArray)
     fun optString(k: String): String = m[k]?.jsonPrimitive?.contentOrNull ?: ""
     fun optJSONObject(k: String): JSONObject? = (m[k] as? JsonObject)?.let { JSONObject(it) }
+    fun optJSONArray(k: String): JSONArray? = (m[k] as? JsonArray)?.let { JSONArray(it) }
     fun keys(): Iterator<String> = m.keys.iterator()
     internal fun thanh() = JsonObject(m)
     override fun toString() = thanh().toString()

@@ -41,4 +41,16 @@ class KhoTest {
         assertTrue(1 !in lai.canOn(nay) && 1 in lai.canOn(nay.plusDays(1)))
         assertEquals(setOf("mai-hoa-01"), lai.baiXong)
     }
+
+    @Test
+    fun `tranh doc duoc va dung khoa mau`() {
+        fun moi(ds: List<HinhVe>): List<HinhVe> = ds.flatMap { h -> h.trong?.let(::moi) ?: listOf(h) }
+        val co = kho.mucLuc.mapNotNull { q -> kho.tranh(q.so)?.let { q.so to it } }
+        assertTrue(co.map { it.first }.containsAll(listOf(50, 52, 53, 60)))
+        for ((so, t) in co) {
+            val ds = moi(t.hinh)
+            assertTrue("$so", t.moTa.length > 20 && ds.size > 5 && ds.all { it.to != null || it.ke != null })
+            assertTrue("$so", ds.flatMap { listOfNotNull(it.to, it.ke) }.all { it in "ncsvgtd" })
+        }
+    }
 }

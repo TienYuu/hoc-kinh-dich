@@ -24,6 +24,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -160,6 +161,7 @@ private fun CanDoc(k: KetQua) {
             ganThuatNgu(listOf(if (n == 0) "Không có hào động nên đọc lời quẻ." else "Có $n hào động. Theo quy tắc của Chu Hy thì đọc đoạn dưới đây${if (k.cacLoi.size > 1) ", đoạn đầu là chính" else ""}."))[0],
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
+        k.tranh?.let { TranhView(it, Modifier.clip(RoundedCornerShape(8.dp))) }
         k.cacLoi.forEach { l ->
             Column(
                 Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surfaceContainer, RoundedCornerShape(8.dp)).padding(16.dp),

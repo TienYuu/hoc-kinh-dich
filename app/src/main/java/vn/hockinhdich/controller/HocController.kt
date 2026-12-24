@@ -10,6 +10,7 @@ import vn.hockinhdich.model.BaiHoc
 import vn.hockinhdich.model.KhoNoiDung
 import vn.hockinhdich.model.KhoTienDo
 import vn.hockinhdich.model.QueTomTat
+import vn.hockinhdich.model.Tranh
 
 class HocController(
     private val kho: KhoNoiDung, private val tienDo: KhoTienDo, private val homNay: () -> LocalDate = LocalDate::now,
@@ -47,6 +48,7 @@ class HocController(
         private set
 
     val theDangHoi: QueTomTat? get() = hangDoi.firstOrNull()?.let(kho::tomTat)
+    fun tranh(so: Int): Tranh? = kho.tranh(so)
     val conLai: Int get() = hangDoi.size
     fun soTheCanOn(): Int = tienDo.canOn(homNay()).size
 

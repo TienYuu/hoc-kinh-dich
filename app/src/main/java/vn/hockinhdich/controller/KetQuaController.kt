@@ -23,6 +23,7 @@ import vn.hockinhdich.model.QueTomTat
 import vn.hockinhdich.model.ThoiDiem
 import vn.hockinhdich.model.TinhQue
 import vn.hockinhdich.model.TongHop
+import vn.hockinhdich.model.Tranh
 import vn.hockinhdich.model.Viec
 
 data class LoiDaChon(val tieuDe: String, val chinh: Boolean, val loi: DoanLoi)
@@ -31,7 +32,7 @@ data class LoiDaChon(val tieuDe: String, val chinh: Boolean, val loi: DoanLoi)
 data class KetQua(
     val luot: LuotGieo, val thoiDiem: ThoiDiem, val ban: QueDayDu, val bien: QueDayDu?, val ho: QueTomTat,
     val cacLoi: List<LoiDaChon>, val goiY: String, val bang: BangLucHao?, val maiHoa: QueMaiHoa?, val luan: KetLuan,
-    val tongHop: String,
+    val tongHop: String, val tranh: Tranh?,
 )
 
 class KetQuaController(private val kho: KhoNoiDung, private val nhatKy: KhoNhatKy) {
@@ -83,7 +84,7 @@ class KetQuaController(private val kho: KhoNoiDung, private val nhatKy: KhoNhatK
         val tongHop = TongHop.viet(if (bang == null) "Mai Hoa" else "Lục Hào", luan.muc, canDoc.first().ten, cacLoi.first().loi.chieu, queLoi.tomTat.ten, queLoi.cach)
         return KetQua(
             l, td, ban, bien, kho.theoHao(TinhQue.queHo(l.hao)),
-            cacLoi, queGoiY.goiY.getValue(l.viec.ten), bang, maiHoa, luan, tongHop,
+            cacLoi, queGoiY.goiY.getValue(l.viec.ten), bang, maiHoa, luan, tongHop, kho.tranh(queLoi.so),
         )
     }
 
