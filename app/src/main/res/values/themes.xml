@@ -1,0 +1,6 @@
+<resources>
+    <color name="son_mai">#8E1018</color>
+    <style name="Theme.HocKinhDich" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/son_mai</item>
+    </style>
+</resources>

@@ -1,0 +1,104 @@
+// Chạy app thật trên Robolectric: đi hết các màn hình, gieo quẻ, lưu nhật ký; chụp ảnh vào app/build/anh/.
+package vn.hockinhdich.view
+
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performTextInput
+import java.io.File
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+import org.robolectric.annotation.GraphicsMode
+
+@RunWith(RobolectricTestRunner::class)
+@GraphicsMode(GraphicsMode.Mode.NATIVE)
+@Config(sdk = [35], qualifiers = "w390dp-h844dp-xhdpi")
+class GiaoDienTest {
+    @get:Rule
+    val r = createAndroidComposeRule<MainActivity>()
+
+    private fun chup(ten: String) {
+        r.waitForIdle()
+        val f = File("build/anh/$ten.png").apply { parentFile!!.mkdirs() }
+        r.runOnUiThread {
+            val v = r.activity.window.decorView
+            val b = Bitmap.createBitmap(v.width, v.height, Bitmap.Config.ARGB_8888)
+            v.draw(Canvas(b))
+            f.outputStream().use { b.compress(Bitmap.CompressFormat.PNG, 100, it) }
+        }
+    }
+
+    private fun bam(chu: String) = r.onNodeWithText(chu).performClick()
+    private fun bamCuon(chu: String) = r.onNodeWithText(chu).performScrollTo().performClick()
+
+    @Test
+    fun `gieo dong xu roi xem luan va nhat ky`() {
+        chup("gieo-0")
+        r.onNode(hasSetTextAction()).performTextInput("Khoản tiền này có thu được không?")
+        bamCuon("Tiền bạc")
+        bamCuon("Tôi tung xu thật")
+        // Thủy Trạch Tiết, hào 2 động: dương, lão dương, âm, âm, dương, âm
+        for (n in listOf("1", "3", "2", "2", "1")) bamCuon(n)
+        chup("gieo-5")
+        bamCuon("2")
+        bamCuon("Xem lời luận")
+        r.onNodeWithText("60. Thủy Trạch Tiết").assertIsDisplayed()
+        r.onNodeWithText("3. Thủy Lôi Truân").assertIsDisplayed()
+        chup("ket-qua-1")
+        r.onNodeWithText("Lời cần đọc").performScrollTo(); chup("ket-qua-2")
+        r.onNodeWithText("Bảng Lục Hào").performScrollTo(); chup("ket-qua-3")
+        r.onNode(hasSetTextAction()).performScrollTo().performTextInput("Đoán là được")
+        bamCuon("Lưu ghi chú"); chup("ket-qua-4")
+        r.onAllNodesWithText("Quan Quỷ").onFirst().performScrollTo().performClick()
+        r.onNodeWithText("Dụng thần là Quan Quỷ", substring = true).assertExists()
+        bam("Nhật ký"); chup("nhat-ky")
+        r.onNodeWithText("có ghi chú", substring = true).assertIsDisplayed()
+        r.onAllNodesWithText("Xóa").onFirst().performClick() // mục mới nhất ở trên cùng
+        r.onNodeWithText("Đã xóa một lượt gieo").assertIsDisplayed()
+        bam("Hoàn tác"); r.onNodeWithText("Khoản tiền này có thu được không?").assertIsDisplayed()
+    }
+
+    @Test
+    fun `app tung giup va Mai Hoa`() {
+        for (i in 1..6) bamCuon("Tung lần $i trong 6")
+        bamCuon("Xem lời luận")
+        r.onNodeWithText("Bản quái").assertIsDisplayed()
+        bam("Gieo quẻ") // bấm lại tab thì về đầu
+        bamCuon("Mai Hoa theo số")
+        r.onNode(hasText("Số thứ nhất")).performScrollTo().performTextInput("14")
+        r.onNode(hasText("Số thứ hai")).performTextInput("21")
+        bamCuon("Lập quẻ")
+        r.onNodeWithText("48. Thủy Phong Tỉnh").assertIsDisplayed()
+        chup("mai-hoa")
+        r.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+        bamCuon("Mai Hoa theo giờ"); chup("mai-hoa-gio")
+        bamCuon("Lập quẻ ngay lúc này")
+        r.onNodeWithText("Quẻ biến").assertIsDisplayed()
+    }
+
+    @Test
+    fun `tra cuu va bai hoc`() {
+        r.onAllNodesWithText("64 quẻ").onFirst().performClick(); chup("tra-cuu")
+        r.onNode(hasSetTextAction()).performTextInput("tiet")
+        bam("60. Thủy Trạch Tiết"); chup("chi-tiet")
+        bamCuon("Quẻ đảo: Phong Thủy Hoán")
+        r.onNodeWithText("59. Phong Thủy Hoán").assertIsDisplayed()
+        bam("Bài học"); chup("bai-hoc")
+        bam("Ôn tập 64 quẻ"); bam("Xem đáp án"); chup("on-tap"); bam("Đã nhớ")
+        r.onNodeWithText("Còn 7 thẻ").assertIsDisplayed()
+        bam("← Quay lại"); bam("Âm và dương"); chup("doc-bai")
+        bamCuon("Hào âm"); chup("cau-hoi")
+        r.onNodeWithText("Hào âm  (đúng)").assertIsDisplayed()
+    }
+}

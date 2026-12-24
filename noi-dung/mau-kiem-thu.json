@@ -1,0 +1,153 @@
+[
+ {
+  "loai": "mai-hoa-thoi-gian",
+  "vao": [
+   "Thìn",
+   12,
+   17,
+   "Thân"
+  ],
+  "ra": {
+   "ban": "Trạch Hỏa Cách",
+   "ho": "Thiên Phong Cấu",
+   "bien": "Trạch Sơn Hàm",
+   "dong": 1,
+   "the": "Đoài",
+   "quanHe": "Dụng khắc Thể"
+  }
+ },
+ {
+  "loai": "mai-hoa-thoi-gian",
+  "vao": [
+   "Ngọ",
+   11,
+   16,
+   "Tỵ"
+  ],
+  "ra": {
+   "ban": "Trạch Địa Tụy",
+   "ho": "Phong Sơn Tiệm",
+   "bien": "Thủy Địa Tỷ",
+   "dong": 4,
+   "the": "Khôn",
+   "quanHe": "Thể sinh Dụng"
+  }
+ },
+ {
+  "loai": "mai-hoa-so",
+  "vao": [
+   14,
+   21
+  ],
+  "ra": {
+   "ban": "Thủy Phong Tỉnh",
+   "ho": "Hỏa Trạch Khuê",
+   "bien": "Địa Phong Thăng",
+   "dong": 5,
+   "the": "Tốn",
+   "quanHe": "Dụng sinh Thể"
+  }
+ },
+ {
+  "loai": "luc-hao",
+  "vao": [
+   "110010",
+   [
+    2
+   ],
+   "Kỷ",
+   "Mão",
+   "Dần"
+  ],
+  "ra": {
+   "ho": "Khảm",
+   "theHe": "Nhất thế",
+   "the": 1,
+   "ung": 4,
+   "bien": "100010",
+   "tuanKhong": [
+    "Thân",
+    "Dậu"
+   ],
+   "hao": [
+    {
+     "hao": 1,
+     "can": "Đinh",
+     "chi": "Tỵ",
+     "hanh": "Hỏa",
+     "lucThan": "Thê Tài",
+     "dong": false,
+     "lucThu": "Đằng Xà",
+     "khong": false,
+     "vuongSuy": "Tướng",
+     "nguyetPha": false
+    },
+    {
+     "hao": 2,
+     "can": "Đinh",
+     "chi": "Mão",
+     "hanh": "Mộc",
+     "lucThan": "Tử Tôn",
+     "dong": true,
+     "lucThu": "Bạch Hổ",
+     "khong": false,
+     "vuongSuy": "Vượng",
+     "nguyetPha": false,
+     "bien": {
+      "can": "Canh",
+      "chi": "Dần",
+      "lucThan": "Tử Tôn"
+     }
+    },
+    {
+     "hao": 3,
+     "can": "Đinh",
+     "chi": "Sửu",
+     "hanh": "Thổ",
+     "lucThan": "Quan Quỷ",
+     "dong": false,
+     "lucThu": "Huyền Vũ",
+     "khong": false,
+     "vuongSuy": "Tử",
+     "nguyetPha": false
+    },
+    {
+     "hao": 4,
+     "can": "Mậu",
+     "chi": "Thân",
+     "hanh": "Kim",
+     "lucThan": "Phụ Mẫu",
+     "dong": false,
+     "lucThu": "Thanh Long",
+     "khong": true,
+     "vuongSuy": "Tù",
+     "nguyetPha": true
+    },
+    {
+     "hao": 5,
+     "can": "Mậu",
+     "chi": "Tuất",
+     "hanh": "Thổ",
+     "lucThan": "Quan Quỷ",
+     "dong": false,
+     "lucThu": "Chu Tước",
+     "khong": false,
+     "vuongSuy": "Tử",
+     "nguyetPha": false
+    },
+    {
+     "hao": 6,
+     "can": "Mậu",
+     "chi": "Tý",
+     "hanh": "Thủy",
+     "lucThan": "Huynh Đệ",
+     "dong": false,
+     "lucThu": "Câu Trần",
+     "khong": false,
+     "vuongSuy": "Hưu",
+     "nguyetPha": false
+    }
+   ]
+  }
+ }
+]

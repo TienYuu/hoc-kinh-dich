@@ -1,0 +1,64 @@
+1|困龍得水|Khốn long đắc thủy|Rồng mắc cạn gặp nước: hết khó, sức cũ trở lại.
+2|餓虎得食|Ngạ hổ đắc thực|Cọp đói được ăn: thiếu thốn rồi được đủ.
+3|亂絲無頭|Loạn ty vô đầu|Tơ rối không đầu mối: càng gấp càng rối.
+4|小鬼偷錢|Tiểu quỷ thâu tiền|Quỷ nhỏ trộm tiền: hao hụt vặt, việc mờ mịt.
+5|明珠出海|Minh châu xuất hải|Ngọc sáng ra khỏi biển: chờ lâu rồi được thấy.
+6|二人爭路|Nhị nhân tranh lộ|Hai người giành đường: không ai nhường thì kẹt cả hai.
+7|馬到成功|Mã đáo thành công|Ngựa đến là thành công: có tướng giỏi thì việc xong.
+8|船得順風|Thuyền đắc thuận phong|Thuyền gặp gió xuôi: có người trợ giúp.
+9|密雲不雨|Mật vân bất vũ|Mây dày không mưa: sắp được mà chưa được.
+10|鳳鳴岐山|Phượng minh Kỳ Sơn|Phượng gáy núi Kỳ: điềm lành cho người giữ lễ.
+11|捷報三喜|Tiệp báo tam hỷ|Tin thắng báo ba điều vui: nhiều việc hanh thông.
+12|虎落深坑|Hổ lạc thâm khanh|Cọp rơi hố sâu: có sức mà chưa dùng được.
+13|仙人指路|Tiên nhân chỉ lộ|Tiên chỉ đường: được người dẫn dắt.
+14|砍樹摸雀|Khảm thụ mô tước|Chặt cây bắt chim: làm chắc chắn thì được.
+15|二人分金|Nhị nhân phân kim|Hai người chia vàng: công bằng thì cùng có lợi.
+16|青龍得位|Thanh long đắc vị|Rồng xanh được ngôi: gặp thời, có chỗ đứng.
+17|推車靠涯|Thôi xa kháo nhai|Đẩy xe tựa vào bờ: có chỗ dựa mà đi.
+18|推磨岔道|Thôi ma xóa đạo|Đẩy cối lạc đường: loay hoay, phải sửa lại từ đầu.
+19|發政施仁|Phát chính thi nhân|Ban lệnh làm điều nhân: người trên đến giúp.
+20|旱荷得水|Hạn hà đắc thủy|Sen hạn gặp nước: đang khô héo được tươi lại.
+21|饑人遇食|Cơ nhân ngộ thực|Người đói gặp cơm: cần gì được nấy.
+22|喜氣盈門|Hỷ khí doanh môn|Khí vui đầy cửa: nhà có chuyện mừng.
+23|鶯鵲同林|Oanh thước đồng lâm|Oanh và thước cùng rừng: ở chung mà khác lòng.
+24|夫妻反目|Phu thê phản mục|Vợ chồng bất hòa: cần quay lại làm lành.
+25|鳥囚牢籠|Điểu tù lao lung|Chim bị nhốt lồng: chưa tự do, đừng vùng vẫy.
+26|陣勢得開|Trận thế đắc khai|Thế trận mở ra: tích đủ sức thì phá được vây.
+27|渭水訪賢|Vị Thủy phỏng hiền|Tìm người hiền bên sông Vị: chờ được người trọng mình.
+28|夜夢金錢|Dạ mộng kim tiền|Đêm mơ thấy tiền: thấy mà chưa cầm được.
+29|水底撈月|Thủy để lao nguyệt|Mò trăng đáy nước: uổng công nếu chạy theo ảo ảnh.
+30|天官賜福|Thiên quan tứ phúc|Quan trời ban phúc: việc sáng tỏ, có phúc.
+31|萌芽出土|Manh nha xuất thổ|Mầm nhú khỏi đất: việc mới bắt đầu, có sức sống.
+32|魚來撞網|Ngư lai chàng võng|Cá tự chui vào lưới: kiên trì thì lợi tự đến.
+33|濃雲蔽日|Nùng vân tế nhật|Mây dày che mặt trời: tạm lui, chờ trời quang.
+34|工師得木|Công sư đắc mộc|Thợ giỏi được gỗ tốt: có tài và gặp việc.
+35|鋤地得金|Sừ địa đắc kim|Cuốc đất được vàng: làm chăm được thưởng.
+36|過河拆橋|Quá hà sách kiều|Qua sông phá cầu: đề phòng người quên ơn.
+37|鏡裡觀花|Kính lý quan hoa|Xem hoa trong gương: đẹp mà cần kiểm chứng.
+38|販豬賣羊|Phiến trư mại dương|Buôn lợn bán dê: việc lộn xộn, khó như ý.
+39|雨雪滿途|Vũ tuyết mãn đồ|Mưa tuyết đầy đường: đi lại khó khăn.
+40|五關脫難|Ngũ quan thoát nạn|Qua năm cửa ải thoát nạn: khó đã qua.
+41|推車掉耳|Thôi xa điệu nhĩ|Đẩy xe rơi chốt: phải dừng lại sửa.
+42|枯木開花|Khô mộc khai hoa|Cây khô nở hoa: tưởng hết mà lại thịnh.
+43|遊蜂脫網|Du phong thoát võng|Ong thoát lưới: gỡ được vướng mắc.
+44|他鄉遇友|Tha hương ngộ hữu|Xa quê gặp bạn: gặp gỡ bất ngờ.
+45|鯉魚變龍|Lý ngư biến long|Cá chép hóa rồng: gặp thời thì đổi đời.
+46|指日高升|Chỉ nhật cao thăng|Sắp đến ngày thăng tiến.
+47|挪梯抽杆|Na thê trừu can|Lên lầu bị rút thang: dễ bị bỏ giữa chừng.
+48|枯井生泉|Khô tỉnh sinh tuyền|Giếng khô lại có nước: nguồn cũ hồi sinh.
+49|旱苗得雨|Hạn miêu đắc vũ|Mạ hạn gặp mưa: đổi thay đúng lúc.
+50|漁人得利|Ngư nhân đắc lợi|Người câu cá được lợi: đứng vững thì hưởng.
+51|金鐘夜撞|Kim chung dạ chàng|Chuông vàng gõ đêm: tiếng vang làm tỉnh người.
+52|矮巴鉤棗|Ải ba câu táo|Người lùn hái táo: với chưa tới, nên dừng hoặc tìm cách khác.
+53|行走薄冰|Hành tẩu bạc băng|Đi trên băng mỏng: cẩn thận từng bước.
+54|緣木求魚|Duyên mộc cầu ngư|Leo cây tìm cá: sai cách thì khó được.
+55|古鏡重明|Cổ kính trùng minh|Gương cũ sáng lại: việc mờ nay rõ.
+56|宿鳥焚巢|Túc điểu phần sào|Chim cháy tổ: chỗ ở chưa yên.
+57|孤舟得水|Cô chu đắc thủy|Thuyền lẻ gặp nước: đang kẹt lại đi được.
+58|趁水和泥|Sấn thủy hòa nê|Nhân có nước nhào bùn: tiện đà mà làm, việc dễ.
+59|隔河望金|Cách hà vọng kim|Cách sông nhìn vàng: thấy mà chưa với tới.
+60|斬將封神|Trảm tướng phong thần|Chém tướng phong thần: vận chuyển tốt, bớt điều đáng lo.
+61|俊鳥出籠|Tuấn điểu xuất lung|Chim đẹp ra khỏi lồng: hết ràng buộc.
+62|急過小橋|Cấp quá tiểu kiều|Vội qua cầu nhỏ: nên chậm và cẩn thận.
+63|金榜題名|Kim bảng đề danh|Tên ghi bảng vàng: việc đã thành.
+64|太歲月建|Thái tuế nguyệt kiến|Gặp Thái tuế, Nguyệt kiến: việc còn trở ngại, nên giữ mình.

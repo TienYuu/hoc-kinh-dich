@@ -1,0 +1,71 @@
+// Nhật ký gieo quẻ: chỉ lưu dữ kiện gốc, lời luận được tính lại khi mở. Ghi JSON vào bộ nhớ riêng của app.
+package vn.hockinhdich.model
+
+import java.io.File
+import java.time.LocalDateTime
+import org.json.JSONArray
+import org.json.JSONObject
+
+enum class CachGieo(val ten: String) {
+    DONG_XU("Ba đồng xu"), MAI_HOA_GIO("Mai Hoa theo giờ"), MAI_HOA_SO("Mai Hoa theo số");
+
+    val laMaiHoa: Boolean get() = this != DONG_XU
+}
+
+data class LuotGieo(
+    val id: Long, val luc: LocalDateTime, val cach: CachGieo, val cauHoi: String, val viec: Viec,
+    val hao: String, val dong: List<Int>, val dungThan: DungThan, val ghiChu: String = "",
+)
+
+/** Ghi qua file tạm rồi đổi tên, để app bị tắt giữa chừng không làm hỏng dữ liệu cũ. */
+internal fun File.ghiAnToan(chu: String) {
+    parentFile?.mkdirs()
+    val tam = File(path + ".tam")
+    tam.writeText(chu)
+    if (!tam.renameTo(this)) { writeText(chu); tam.delete() }
+}
+
+class KhoNhatKy(private val file: File) {
+    /** Mới nhất đứng đầu. */
+    var tatCa: List<LuotGieo> = docFile()
+        private set
+
+    fun tim(id: Long): LuotGieo? = tatCa.find { it.id == id }
+
+    fun them(l: LuotGieo) = luu(listOf(l) + tatCa)
+
+    fun sua(l: LuotGieo) = luu(tatCa.map { if (it.id == l.id) l else it })
+
+    fun xoa(id: Long) = luu(tatCa.filter { it.id != id })
+
+    /** Đưa lại mục vừa xóa vào đúng thứ tự thời gian. */
+    fun khoiPhuc(l: LuotGieo) = luu((tatCa + l).sortedByDescending { it.id })
+
+    private fun luu(ds: List<LuotGieo>) {
+        file.ghiAnToan(JSONArray(ds.map(::thanhJson)).toString())
+        tatCa = ds
+    }
+
+    private fun docFile(): List<LuotGieo> {
+        if (!file.exists()) return emptyList()
+        return try {
+            JSONArray(file.readText()).doiTuong().map(::tuJson)
+        } catch (e: Exception) {
+            // Giữ lại file lỗi để còn cứu được, không ghi đè.
+            file.copyTo(File(file.path + ".loi"), overwrite = true)
+            emptyList()
+        }
+    }
+
+    private fun thanhJson(l: LuotGieo) = JSONObject()
+        .put("id", l.id).put("luc", l.luc.toString()).put("cach", l.cach.name).put("cauHoi", l.cauHoi)
+        .put("viec", l.viec.name).put("hao", l.hao).put("dong", JSONArray(l.dong))
+        .put("dungThan", l.dungThan.name).put("ghiChu", l.ghiChu)
+
+    private fun tuJson(o: JSONObject) = LuotGieo(
+        o.getLong("id"), LocalDateTime.parse(o.getString("luc")), CachGieo.valueOf(o.getString("cach")),
+        o.getString("cauHoi"), Viec.valueOf(o.getString("viec")), o.getString("hao"),
+        o.getJSONArray("dong").let { a -> List(a.length()) { a.getInt(it) } },
+        DungThan.valueOf(o.getString("dungThan")), o.optString("ghiChu"),
+    )
+}

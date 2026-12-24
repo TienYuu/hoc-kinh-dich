@@ -1,0 +1,374 @@
+# Lục Hào khác gì với đọc Kinh Dịch?
+**Lục Hào** (còn gọi là bói Dịch theo nạp giáp) cũng tung ba đồng xu, nhưng không đọc lời quẻ là chính. Nó gắn can chi và ngũ hành vào từng hào rồi xét mạnh yếu. Truyền thống gắn cách này với Kinh Phòng đời Hán.
+
+**Một bảng Lục Hào có:**
+
+- Bản quái, hào động, quẻ biến
+- **Thế** và **Ứng:** mình và đối phương
+- Can chi và ngũ hành của từng hào (**nạp giáp**)
+- **Lục thân:** quan hệ của hào với họ quẻ
+- **Lục thú:** sáu con vật theo ngày
+- **Tháng và ngày** gieo quẻ, để biết hào mạnh hay yếu
+
+**Thứ tự học:** họ quẻ, thế ứng, nạp giáp, lục thân, dụng thần, tháng ngày, động biến. App lập bảng tự động, nhưng bạn nên tự lập tay vài lần cho hiểu.
+? Lục Hào chủ yếu dựa vào gì?
+- Lời hào
++ Can chi, ngũ hành của các hào
+- Số tiên thiên
+= Lời quẻ chỉ để tham khảo thêm.
+? Thế trong bảng Lục Hào chỉ ai?
++ Người hỏi
+- Đối phương
+- Tháng
+= Thế là mình, Ứng là đối phương hoặc sự việc.
+? Vì sao phải ghi ngày tháng gieo quẻ?
+- Để nhớ
++ Để xét hào mạnh hay yếu
+- Không cần
+= Tháng và ngày quyết định sức của hào.
+# Họ quẻ và thế ứng
+64 quẻ chia thành **tám họ** (bát cung), mỗi họ tám quẻ, đứng đầu là một quẻ thuần. Cả họ dùng chung ngũ hành của quẻ đầu.
+
+**Từ quẻ thuần, đổi dần các hào:**
+
+- Quẻ thuần: Thế ở hào 6.
+- Đổi hào 1 (nhất thế): Thế ở hào 1.
+- Đổi thêm hào 2 (nhị thế): Thế ở hào 2.
+- Đổi thêm hào 3 (tam thế): Thế ở hào 3.
+- Đổi thêm hào 4 (tứ thế): Thế ở hào 4.
+- Đổi thêm hào 5 (ngũ thế): Thế ở hào 5.
+- Đổi lại hào 4 (du hồn): Thế ở hào 4.
+- Đổi lại cả quẻ dưới (quy hồn): Thế ở hào 3.
+
+**Ứng** luôn cách Thế ba vị trí: 1 với 4, 2 với 5, 3 với 6.
+
+**Ví dụ họ Khảm (Thủy):** Khảm, Tiết, Truân, Ký Tế, Cách, Phong, Minh Di, Sư. Tiết là nhất thế nên Thế ở hào 1, Ứng ở hào 4.
+? Quẻ Tiết thuộc họ nào?
+- Đoài
++ Khảm
+- Chấn
+= Từ Thuần Khảm đổi hào 1 thì được Tiết.
+? Thế ở hào 2 thì Ứng ở đâu?
+- Hào 4
++ Hào 5
+- Hào 6
+= Ứng cách Thế ba vị trí.
+? Quẻ thuần có Thế ở hào nào?
+- Hào 1
+- Hào 3
++ Hào 6
+= Tám quẻ đầu họ đều có Thế ở hào 6.
+# Nạp giáp: gắn can chi vào hào
+Mỗi quẻ đơn có sẵn bộ can chi, khác nhau khi ở dưới và khi ở trên.
+
+**Khi ở dưới (hào 1, 2, 3):**
+
+- Càn: Giáp Tý, Giáp Dần, Giáp Thìn
+- Khảm: Mậu Dần, Mậu Thìn, Mậu Ngọ
+- Cấn: Bính Thìn, Bính Ngọ, Bính Thân
+- Chấn: Canh Tý, Canh Dần, Canh Thìn
+- Tốn: Tân Sửu, Tân Hợi, Tân Dậu
+- Ly: Kỷ Mão, Kỷ Sửu, Kỷ Hợi
+- Khôn: Ất Mùi, Ất Tỵ, Ất Mão
+- Đoài: Đinh Tỵ, Đinh Mão, Đinh Sửu
+
+**Khi ở trên (hào 4, 5, 6):**
+
+- Càn: Nhâm Ngọ, Nhâm Thân, Nhâm Tuất
+- Khảm: Mậu Thân, Mậu Tuất, Mậu Tý
+- Cấn: Bính Tuất, Bính Tý, Bính Dần
+- Chấn: Canh Ngọ, Canh Thân, Canh Tuất
+- Tốn: Tân Mùi, Tân Tỵ, Tân Mão
+- Ly: Kỷ Dậu, Kỷ Mùi, Kỷ Tỵ
+- Khôn: Quý Sửu, Quý Hợi, Quý Dậu
+- Đoài: Đinh Hợi, Đinh Dậu, Đinh Mùi
+
+**Quy luật:** quẻ dương (Càn, Khảm, Cấn, Chấn) thì chi đi xuôi, cách một. Quẻ âm (Tốn, Ly, Khôn, Đoài) thì chi đi ngược, cách một. Trong luận đoán, chi quan trọng hơn can.
+? Khảm ở trên, hào 4 là gì?
+- Mậu Dần
++ Mậu Thân
+- Mậu Tý
+= Khảm trên là Thân, Tuất, Tý.
+? Quẻ âm thì chi đi theo chiều nào?
+- Xuôi
++ Ngược
+- Đứng yên
+= Ví dụ Đoài dưới: Tỵ, Mão, Sửu.
+? Quẻ đơn nào đổi can khi ở trên và ở dưới?
++ Càn và Khôn
+- Khảm và Ly
+- Tất cả
+= Càn là Giáp và Nhâm, Khôn là Ất và Quý.
+# Lục thân
+**Lục thân** là quan hệ giữa ngũ hành của **họ quẻ** (coi là "ta") và ngũ hành của hào.
+
+- **Phụ Mẫu:** sinh ra ta. Cha mẹ, nhà cửa, xe, giấy tờ, học hành.
+- **Huynh Đệ:** cùng hành với ta. Anh em, bạn bè, người cạnh tranh, hao tiền.
+- **Tử Tôn:** ta sinh ra. Con cháu, niềm vui, thuốc men, thú nuôi.
+- **Thê Tài:** ta khắc. Tiền bạc, hàng hóa, vợ.
+- **Quan Quỷ:** khắc ta. Công việc, chức vụ, chồng, cũng là bệnh và lo lắng.
+
+**Ví dụ quẻ Tiết, họ Khảm thuộc Thủy:**
+
+- Hào 1 Tỵ (Hỏa): Thủy khắc Hỏa, là Thê Tài
+- Hào 2 Mão (Mộc): Thủy sinh Mộc, là Tử Tôn
+- Hào 3 Sửu (Thổ): Thổ khắc Thủy, là Quan Quỷ
+- Hào 4 Thân (Kim): Kim sinh Thủy, là Phụ Mẫu
+- Hào 5 Tuất (Thổ): Quan Quỷ
+- Hào 6 Tý (Thủy): cùng hành, là Huynh Đệ
+
+**Phục thần:** nếu quẻ thiếu một loại lục thân, lấy hào tương ứng ở quẻ thuần đầu họ, coi như nó nấp dưới hào cùng vị trí.
+? Hành khắc ta gọi là gì?
++ Quan Quỷ
+- Thê Tài
+- Tử Tôn
+= Khắc ta là Quan Quỷ, ta khắc là Thê Tài.
+? Lục thân tính theo hành của gì?
+- Quẻ trên
+- Hào Thế
++ Họ quẻ
+= Luôn so với ngũ hành của họ.
+? Khi nào cần tìm phục thần?
+- Luôn luôn
++ Khi quẻ thiếu loại lục thân cần xem
+- Khi không có hào động
+= Đủ lục thân thì không cần.
+# Chọn dụng thần
+**Dụng thần** là hào đại diện cho điều bạn hỏi. Chọn sai dụng thần thì đoán sai cả quẻ.
+
+- **Hỏi về mình:** hào Thế.
+- **Tiền bạc, buôn bán, mua hàng:** Thê Tài.
+- **Việc làm, thăng chức:** Quan Quỷ.
+- **Thi cử, giấy tờ, nhà, xe, cha mẹ:** Phụ Mẫu.
+- **Con cái, thú nuôi:** Tử Tôn.
+- **Anh em, bạn bè:** Huynh Đệ.
+- **Nam hỏi vợ, người yêu:** Thê Tài. **Nữ hỏi chồng, người yêu:** Quan Quỷ. Đây là quy ước cổ. Trường hợp khác có thể lấy hào Ứng làm người kia.
+- **Người lạ, đối tác:** hào Ứng.
+
+**Ba vai quanh dụng thần:**
+
+- **Nguyên thần:** sinh dụng thần, là người giúp.
+- **Kỵ thần:** khắc dụng thần, là người cản.
+- **Cừu thần:** sinh kỵ thần và khắc nguyên thần.
+
+**Hai hào cùng loại thì chọn hào nào?** Thường ưu tiên hào động, rồi hào giữ Thế hoặc gần Thế, rồi hào vượng hơn.
+? Hỏi về tiền thì dụng thần là gì?
+- Quan Quỷ
++ Thê Tài
+- Phụ Mẫu
+= Thê Tài đại diện cho tiền của.
+? Kỵ thần làm gì?
+- Sinh dụng thần
++ Khắc dụng thần
+- Cùng hành với dụng thần
+= Kỵ thần là lực cản.
+? Hỏi thi cử thường xem hào nào?
++ Phụ Mẫu
+- Huynh Đệ
+- Thê Tài
+= Phụ Mẫu chỉ bài vở, giấy tờ.
+# Tháng và ngày: hào mạnh hay yếu
+**Nguyệt kiến** (chi của tháng) và **nhật thần** (chi của ngày) là hai lực mạnh nhất.
+
+**Xét với tháng:**
+
+- Cùng hành: **vượng**. Trùng đúng chi thì gọi là lâm nguyệt kiến, mạnh nhất.
+- Được tháng sinh: **tướng**.
+- Sinh cho tháng: **hưu**.
+- Khắc tháng: **tù**.
+- Bị tháng khắc: **tử**.
+- Bị tháng xung: **nguyệt phá**, như bị vỡ, rất yếu trong tháng đó.
+
+**Xét với ngày:**
+
+- Được ngày sinh hoặc cùng hành: có lực.
+- Bị ngày khắc: yếu.
+- Hào tĩnh mà vượng bị ngày xung: **ám động**, coi như động ngầm.
+- Hào tĩnh mà suy bị ngày xung: **nhật phá**, vô lực.
+
+**Lục xung:** Tý Ngọ, Sửu Mùi, Dần Thân, Mão Dậu, Thìn Tuất, Tỵ Hợi.
+
+**Ví dụ:** dụng thần là Tỵ (Hỏa), gieo tháng Dần (Mộc): Mộc sinh Hỏa, hào Tỵ là tướng.
+? Tháng Tý thì hào Ngọ bị gì?
+- Lâm nguyệt kiến
++ Nguyệt phá
+- Tướng
+= Tý xung Ngọ.
+? Hào được tháng sinh gọi là gì?
+- Vượng
++ Tướng
+- Hưu
+= Vượng là cùng hành với tháng.
+? Hào vượng, đang tĩnh, bị ngày xung thì sao?
++ Ám động
+- Nhật phá
+- Không ảnh hưởng
+= Hào có lực bị xung thì động lên.
+# Hào động và hào biến
+**Hào động** là hào đang tác động. Hào tĩnh gần như không tác động tới hào động.
+
+- Hào động sinh, khắc được hào khác.
+- **Hào biến** chỉ sinh, khắc lại chính hào động sinh ra nó, không tác động hào khác.
+
+**Các kiểu biến cần nhớ:**
+
+- **Hồi đầu sinh:** hào biến sinh lại hào động, tốt cho hào ấy.
+- **Hồi đầu khắc:** hào biến khắc lại hào động, xấu cho hào ấy.
+- **Tiến thần:** cùng hành và chi tiến lên, như Dần hóa Mão. Lực tăng dần.
+- **Thoái thần:** cùng hành và chi lùi lại, như Mão hóa Dần. Lực giảm dần.
+- **Phục ngâm:** hào động mà chi không đổi. Trì trệ, than thở.
+- **Phản ngâm:** biến thành chi xung với mình. Lật đi lật lại.
+
+**Lưu ý khi lập bảng:** lục thân của hào biến vẫn tính theo họ của **bản quái**, không theo họ của quẻ biến.
+
+**Thổ tiến và thoái:** Sửu, Thìn, Mùi, Tuất rồi trở lại Sửu là tiến. Đi ngược lại là thoái.
+? Hào biến tác động được tới hào nào?
+- Mọi hào
++ Chính hào động sinh ra nó
+- Hào Thế
+= Đây là quy tắc hay bị nhầm.
+? Mão hóa Dần là gì?
+- Tiến thần
++ Thoái thần
+- Phản ngâm
+= Chi lùi lại nên lực giảm dần.
+? Lục thân của hào biến tính theo họ nào?
++ Họ của bản quái
+- Họ của quẻ biến
+- Không tính
+= Luôn giữ hành của bản quái làm "ta".
+# Tuần không, hợp và nhập mộ
+**Tuần không** (không vong): mỗi 10 ngày là một tuần, mà có 12 chi, nên thừa hai chi "trống".
+
+- Tuần Giáp Tý: trống Tuất, Hợi
+- Tuần Giáp Tuất: trống Thân, Dậu
+- Tuần Giáp Thân: trống Ngọ, Mùi
+- Tuần Giáp Ngọ: trống Thìn, Tỵ
+- Tuần Giáp Thìn: trống Dần, Mão
+- Tuần Giáp Dần: trống Tý, Sửu
+
+Hào vượng mà gặp không thì chỉ là chưa tới lúc, hết tuần thì có lực. Hào suy mà gặp không thì mới thật là trống.
+
+**Lục hợp:** Tý Sửu, Dần Hợi, Mão Tuất, Thìn Dậu, Tỵ Thân, Ngọ Mùi. Hợp là gắn kết, cũng có thể là bị giữ chân.
+
+**Tam hợp:** Thân Tý Thìn (Thủy), Hợi Mão Mùi (Mộc), Dần Ngọ Tuất (Hỏa), Tỵ Dậu Sửu (Kim).
+
+**Nhập mộ:** Mộc ở Mùi, Hỏa ở Tuất, Kim ở Sửu, Thủy và Thổ ở Thìn. Hào vào mộ như bị cất kín, chờ ngày xung mở.
+? Ngày Kỷ Mão thuộc tuần Giáp Tuất, hai chi nào trống?
+- Tuất, Hợi
++ Thân, Dậu
+- Dần, Mão
+= Tuần Giáp Tuất trống Thân, Dậu.
+? Tỵ hợp với chi nào?
+- Hợi
++ Thân
+- Ngọ
+= Tỵ hợp Thân, còn Hợi xung Tỵ.
+? Hỏa nhập mộ ở chi nào?
++ Tuất
+- Mùi
+- Thìn
+= Mộc Mùi, Hỏa Tuất, Kim Sửu, Thủy Thìn.
+# Lục thú
+**Lục thú** (lục thần) tính theo can của ngày gieo quẻ. Bắt đầu từ hào 1 rồi đi lên theo thứ tự: Thanh Long, Chu Tước, Câu Trần, Đằng Xà, Bạch Hổ, Huyền Vũ.
+
+**Con vật ở hào 1 theo can ngày:**
+
+- Giáp, Ất: Thanh Long
+- Bính, Đinh: Chu Tước
+- Mậu: Câu Trần
+- Kỷ: Đằng Xà
+- Canh, Tân: Bạch Hổ
+- Nhâm, Quý: Huyền Vũ
+
+**Ý nghĩa:**
+
+- **Thanh Long:** vui, tốt lành, chính đáng
+- **Chu Tước:** lời nói, tin tức, cãi vã
+- **Câu Trần:** đất đai, chậm chạp, vướng mắc
+- **Đằng Xà:** lo lắng, kỳ lạ, quanh co
+- **Bạch Hổ:** mạnh bạo, tổn thương, gấp
+- **Huyền Vũ:** kín đáo, mập mờ, mất mát
+
+Lục thú chỉ tả tính chất, **không quyết định tốt xấu**. Dụng thần vượng mà có Bạch Hổ thì vẫn tốt.
+? Ngày Kỷ thì hào 1 là con gì?
+- Câu Trần
++ Đằng Xà
+- Bạch Hổ
+= Mậu là Câu Trần, Kỷ là Đằng Xà.
+? Lục thú có quyết định tốt xấu không?
+- Có
++ Không, chỉ tả tính chất
+- Chỉ Bạch Hổ
+= Tốt xấu xét ở dụng thần.
+? Chu Tước liên quan đến gì?
++ Lời nói, tin tức
+- Đất đai
+- Mất trộm
+= Chu Tước hay chỉ lời qua tiếng lại.
+# Quy trình đoán và một ví dụ trọn vẹn
+**Bảy bước:**
+
+1. Viết câu hỏi, ghi tháng và ngày.
+2. Lập bảng.
+3. Chọn dụng thần.
+4. Xét dụng thần với tháng và ngày.
+5. Xét hào động và hào biến giúp hay cản.
+6. Xem Thế và Ứng.
+7. Kết luận, rồi đoán thời gian.
+
+**Ví dụ để luyện tập** (đặt ra, không phải chuyện thật). Hỏi: "Khoản tiền này có thu được không?" Tháng Dần, ngày Kỷ Mão. Gieo được Thủy Trạch Tiết, hào 2 động, biến thành Thủy Lôi Truân.
+
+- **Dụng thần:** Thê Tài là hào 1, Tỵ Hỏa, và đang giữ Thế. Tiền gắn với mình.
+- **Tháng Dần:** Mộc sinh Hỏa, hào Tỵ là tướng.
+- **Ngày Mão:** Mộc sinh Hỏa, thêm lực.
+- **Hào động:** hào 2 Tử Tôn Mão Mộc là nguyên thần, đang động và sinh cho Tài. Rất tốt.
+- **Hào biến:** Mão hóa Dần là thoái thần, nên lực giúp giảm dần.
+- **Hào Ứng:** Thân Kim gặp tuần không, phía bên kia chưa sẵn sàng.
+
+**Kết luận mẫu:** có khả năng thu được, nên làm sớm khi lực còn mạnh, và cần chủ động nhắc bên kia.
+? Trong ví dụ, nguyên thần là hào nào?
++ Hào 2 Tử Tôn Mão
+- Hào 4 Phụ Mẫu Thân
+- Hào 6 Huynh Đệ Tý
+= Mộc sinh Hỏa, nên Tử Tôn sinh Thê Tài.
+? Vì sao nên làm sớm?
+- Vì Thế ở hào 1
++ Vì hào động hóa thoái thần
+- Vì ngày Mão
+= Lực giúp giảm dần theo thời gian.
+? Bước nào phải làm trước khi xét mạnh yếu?
++ Chọn dụng thần
+- Đoán thời gian
+- Xem lục thú
+= Chưa biết xem hào nào thì chưa xét được.
+# Đoán thời gian (ứng kỳ)
+**Ứng kỳ** là lúc sự việc xảy ra. Đây là phần khó nhất và các sách không hoàn toàn thống nhất. Vài quy tắc thường dùng:
+
+- Dụng thần **tĩnh:** chờ ngày trùng chi hoặc xung chi.
+- Dụng thần **động:** chờ ngày trùng chi hoặc hợp chi.
+- Dụng thần gặp **tuần không:** chờ hết tuần, hoặc ngày trùng, ngày xung.
+- Dụng thần **nhập mộ:** chờ ngày xung mở mộ.
+- Dụng thần **quá yếu:** chờ tháng hoặc ngày sinh cho nó.
+- Dụng thần bị **hợp giữ:** chờ ngày xung để gỡ.
+
+**Đơn vị thời gian** tùy câu hỏi: việc gấp tính theo giờ và ngày, việc dài tính theo tháng và năm.
+
+**Ví dụ:** ở bài trước, dụng thần Tỵ đang tĩnh và có lực, nên xem các ngày Tỵ hoặc Hợi.
+
+Hãy ghi lại dự đoán trước khi biết kết quả. Chỉ khi ghi trước thì mới biết mình đoán đúng thật hay chỉ nhớ những lần đúng.
+? Dụng thần tĩnh thì thường chờ ngày nào?
++ Trùng chi hoặc xung chi
+- Ngày rằm
+- Ngày tuần không
+= Ngày trùng hoặc xung làm hào ấy động lên.
+? Dụng thần gặp tuần không thì sao?
+- Bỏ quẻ
++ Chờ hết tuần
+- Luôn xấu
+= Hết không thì hào mới có lực.
+? Vì sao phải ghi dự đoán trước?
++ Để kiểm chứng công bằng
+- Để quẻ linh hơn
+- Để nhớ câu hỏi
+= Người ta hay nhớ lần đúng, quên lần sai.

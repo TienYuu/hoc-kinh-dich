@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đọc thử nội dung Kinh Dịch</title>
+<meta name="claude:search" content="Trang đọc thử nội dung cho app tự học Kinh Dịch: lưới 64 quẻ bấm để xem lời quẻ, sáu hào, bảng Lục Hào và gợi ý theo từng việc; cùng các bài học nền tảng, Mai Hoa Dịch Số và Lục Hào có câu hỏi ôn tập. Nền đỏ sơn mài, chữ trắng.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Noto+Serif+TC:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c0f10);--ink:light-dark(#241012,#f6e9e6);--red:light-dark(#a5141c,#8c1219);--link:light-dark(#a5141c,#ff9a8f);--soft:light-dark(#fbeceb,#331a1c);--line:light-dark(#e9cfcd,#54302f);--gold:#ffd25e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1160px;margin:auto;padding:0 16px}
+header{background:var(--red);color:#fff;padding:24px 0 32px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.08;margin:0 0 8px;font-weight:800}
+header p{margin:0 0 16px;max-width:62ch}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+button,input{font:inherit;color:inherit}
+nav button{min-height:44px;padding:0 18px;border:2px solid #fff;background:none;border-radius:6px;font-weight:600;cursor:pointer}
+nav button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#3a0508}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#tim{width:100%;max-width:420px;min-height:44px;padding:0 14px;border:0;border-radius:6px;background:#fff;color:#241012;font-size:16px;margin-bottom:16px}
+#luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:4px}
+#luoi button{border:0;background:#0002;color:#fff;border-radius:4px;padding:8px 2px;cursor:pointer;line-height:1.2;font-size:13px}
+#luoi button:hover,#luoi button[aria-current=true]{background:var(--gold);color:#3a0508}
+#luoi b{display:block;font:400 34px/1.1 "Noto Sans Symbols 2","Segoe UI Symbol",serif}
+.ds{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:4px 16px}
+.ds h3{grid-column:1/-1;margin:12px 0 4px}
+.ds button{text-align:start;border:0;background:#0002;color:#fff;min-height:44px;padding:8px 12px;border-radius:4px;cursor:pointer}
+.ds button[aria-current=true],.ds button:hover{background:var(--gold);color:#3a0508}
+main.w{padding-block:32px 64px}h2{font-size:32px;line-height:1.15;margin:0 0 8px}main h3{font-size:21px;margin:32px 0 8px}
+.han{font:600 1.25em/1.5 "Noto Serif TC",serif}
+.dau{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
+.hinh{display:grid;gap:7px;width:104px}.hinh i{height:11px;background:var(--link)}.hinh i.a{background:linear-gradient(90deg,var(--link) 42%,#0000 42% 58%,var(--link) 58%)}
+.nho{font-size:20px;font-weight:600;margin:0}
+.hao{display:grid;grid-template-columns:120px 1fr;gap:4px 20px;padding:14px 0;border-top:1px solid var(--line)}
+.hao p,.nd p{margin:0 0 6px;max-width:70ch}.phu{opacity:.85;font-size:15px}
+table{border-collapse:collapse;width:100%}td,th{text-align:start;padding:8px 10px 8px 0;border-top:1px solid var(--line);vertical-align:top}th{font-weight:600}
+.cot{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:0 40px}
+.nd{max-width:72ch}.nd li{margin:4px 0}.hoi{background:var(--soft);border-radius:8px;padding:14px 16px;margin:12px 0}
+.hoi button{display:block;width:100%;text-align:start;min-height:44px;margin-top:6px;padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);cursor:pointer}
+.hoi button.d{background:#1d6b3a;color:#fff}.hoi button.s{background:var(--red);color:#fff}
+[hidden]{display:none!important}
+@media(max-width:600px){.hao{grid-template-columns:1fr}.hinh{width:76px}td,th{font-size:14px;padding-inline-end:6px}}
+</style></head><body>
+<header><div class="w"><h1>Đọc thử nội dung Kinh Dịch</h1><p>Bấm vào một quẻ hoặc một bài để đọc. Phần giảng do Claude soạn, lời dịch cổ là của Ngô Tất Tố.</p>
+<nav><button id="t-que" aria-pressed="true">64 quẻ</button><button id="t-bai" aria-pressed="false">Bài học</button></nav>
+<input id="tim" type="search" placeholder="Tìm tên quẻ, số hoặc từ khóa" aria-label="Tìm quẻ">
+<div id="luoi"></div><div id="bai" class="ds" hidden></div></div></header>
+<main class="w" id="xem"><p>Đang tải nội dung...</p></main>
+<footer class="w" style="padding-block:0 48px"><p><a href="#" id="len" style="color:var(--link)">Về danh sách</a></p><p class="phu">Lời dịch: Ngô Tất Tố, đã sửa lỗi quét chữ. Nguyên văn chữ Hán lấy từ bộ dữ liệu wengua-data 0.2.0, giấy phép <a style="color:var(--link)" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p></footer>
+<script>{
+const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const NH={'nen-tang':'Nền tảng','mai-hoa':'Mai Hoa Dịch Số','luc-hao':'Lục Hào'};
+let Q=[],B=[];
+const md=s=>s.split(/\n\n/).map(k=>{const d=k.split('\n'),f=x=>e(x).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+ const ol=/^\d+\. /,ul=/^- /;
+ return ul.test(d[0])?'<ul>'+d.map(x=>'<li>'+f(x.replace(ul,''))+'</li>').join('')+'</ul>':ol.test(d[0])?'<ol>'+d.map(x=>'<li>'+f(x.replace(ol,''))+'</li>').join('')+'</ol>':'<p>'+f(k)+'</p>'}).join('');
+const ten=n=>`<a href="#que-${n}" style="color:var(--link)">${e(Q[n-1].tenDayDu)}</a>`;
+const que=q=>`<div class="dau"><div class="hinh">${[...q.hao].reverse().map(c=>`<i class="${c==='1'?'':'a'}"></i>`).join('')}</div><div><h2>Quẻ ${q.so}. ${e(q.tenDayDu)} <span class="han">${e(q.chuHan)}</span></h2><p class="nho">${e(q.cauNho)}</p></div></div>
+<div class="cot"><div><h3>Tổng quan</h3><table>${[['Loại',e(q.loai)],['Trên',e(q.thuongQuai+', '+q.nguHanhThuong)],['Dưới',e(q.haQuai+', '+q.nguHanhHa)],['Từ khóa',e(q.tuKhoa.join(', '))],['Quẻ hỗ',ten(q.queHo)],['Quẻ đảo',ten(q.queDao)],['Quẻ đối',ten(q.queDoi)]].map(r=>`<tr><th>${r[0]}</th><td>${r[1]}</td></tr>`).join('')}</table></div>
+<div><h3>Lời quẻ</h3><p class="han">${e(q.loiQue.han)}</p><p class="phu">${e(q.loiQue.hanViet)}</p><p class="phu">Ngô Tất Tố: ${e(q.loiQue.ngoTatTo)}</p><p>${e(q.loiQue.giai)}</p><h3>Tượng quẻ</h3><p class="han">${e(q.tuong.daiTuongHan)}</p><p>${e(q.tuong.giai)}</p></div></div>
+<h3>Sáu hào</h3>${q.loiHao.map(h=>`<div class="hao"><b>Hào ${h.hao}, ${q.hao[h.hao-1]==='1'?'dương':'âm'}</b><div><p class="han">${e(h.han)}</p><p>${e(h.giai)}</p><p class="phu">${e(h.hanViet)}</p><p class="phu">Ngô Tất Tố: ${e(h.ngoTatTo)}</p></div></div>`).join('')}
+<div class="cot"><div><h3>Bảng Lục Hào</h3><p>Họ ${e(q.hoQue)} (${e(q.nguHanhHo)}), ${e(q.theHe.toLowerCase())}. Thế hào ${q.the}, Ứng hào ${q.ung}.</p><table>${[...q.lucHao].reverse().map(h=>`<tr><th>${h.hao}</th><td>${e(h.can+' '+h.chi)}</td><td>${e(h.nguHanh)}</td><td>${e(h.lucThan)}</td><td>${h.hao===q.the?'Thế':h.hao===q.ung?'Ứng':''}</td></tr>`).join('')}</table>${q.phucThan.length?`<p>Phục thần: ${q.phucThan.map(p=>e(`${p.lucThan} ${p.can} ${p.chi} dưới hào ${p.hao}`)).join('; ')}.</p>`:'<p>Đủ lục thân, không có phục thần.</p>'}
+<h3>Triệu cổ</h3><p><span class="han">${e(q.trieu.han)}</span> ${e(q.trieu.ten)}</p><p>${e(q.trieu.nghia)}</p></div>
+<div><h3>Gợi ý theo từng việc</h3><table>${q.goiY.map(g=>`<tr><th>${e(g.viec)}</th><td>${e(g.noiDung)}</td></tr>`).join('')}</table></div></div><h3>Tự hỏi mình</h3><p class="nho">${e(q.tuHoi)}</p>`;
+const bai=b=>`<div class="nd"><h2>${e(b.tieuDe)}</h2>${md(b.noiDung)}<h3>Ôn tập</h3>${b.cauHoi.map((c,i)=>`<div class="hoi"><b>${e(c.hoi)}</b>${c.phuongAn.map((p,j)=>`<button data-c="${i}" data-p="${j}">${e(p)}</button>`).join('')}<p hidden>${e(c.giaiThich)}</p></div>`).join('')}</div>`;
+let mo=null;
+const tab=t=>{for(const x of['que','bai'])$('t-'+x).setAttribute('aria-pressed',x===t);$('luoi').hidden=$('tim').hidden=t!=='que';$('bai').hidden=t!=='bai'};
+const di=cuon=>{const h=location.hash.slice(1),m=h.match(/^que-(\d+)$/),b=B.find(x=>'bai-'+x.id===h);
+ if(b){mo=b;tab('bai');$('xem').innerHTML=bai(b)}else{mo=null;tab('que');$('xem').innerHTML=que(Q[(m&&Q[m[1]-1]?m[1]:60)-1])}
+ for(const x of document.querySelectorAll('[data-h]'))x.setAttribute('aria-current',x.dataset.h===(h||'que-60'));
+ if(cuon)$('xem').scrollIntoView()};
+const bo=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+const loc=()=>{const k=bo($('tim').value.trim());$('luoi').innerHTML=Q.filter(q=>!k||String(q.so)===k||bo([q.tenDayDu,q.chuHan,q.cauNho,...q.tuKhoa].join(' ')).includes(k)).map(q=>`<button data-h="que-${q.so}"><b>${q.kyHieu}</b>${q.so}. ${e(q.ten)}</button>`).join('')||'Không thấy quẻ nào, hãy thử từ khác.'};
+document.addEventListener('click',v=>{const b=v.target.closest('button');if(!b)return;
+ if(b.dataset.h){if(location.hash==='#'+b.dataset.h)di(true);else location.hash=b.dataset.h}
+ if(b.dataset.c){const c=mo.cauHoi[b.dataset.c];b.className=+b.dataset.p===c.dung?'d':'s';b.parentNode.querySelector('p').hidden=false}});
+$('len').onclick=v=>{v.preventDefault();scrollTo(0,0)};$('t-que').onclick=()=>tab('que');$('t-bai').onclick=()=>tab('bai');$('tim').oninput=loc;addEventListener('hashchange',()=>di(true));
+Promise.all(['que.json','bai.json'].map(f=>fetch(f).then(r=>r.json()))).then(([q,b])=>{Q=q;B=b;loc();
+ $('bai').innerHTML=Object.keys(NH).map(n=>`<h3>${NH[n]}</h3>`+B.filter(x=>x.nhom===n).map(x=>`<button data-h="bai-${x.id}">${x.thuTu}. ${e(x.tieuDe)}</button>`).join('')).join('');di(!!location.hash)}).catch(()=>{$('xem').textContent='Không tải được nội dung. Hãy tải lại trang.'});
+}</script></body></html>

@@ -1,0 +1,76 @@
+// Kiểu dữ liệu nội dung (quẻ, bài học) và kho đọc JSON; hàm mở file được truyền vào để không phụ thuộc Android.
+package vn.hockinhdich.model
+
+import org.json.JSONArray
+import org.json.JSONObject
+
+data class QueTomTat(
+    val so: Int, val ten: String, val tenDayDu: String, val chuHan: String,
+    val hao: String, val loai: String, val cauNho: String,
+)
+
+/** Một đoạn lời cổ. `han` rỗng khi không có nguyên văn. */
+data class DoanLoi(val han: String, val hanViet: String, val ngoTatTo: String, val giai: String)
+
+data class QueDayDu(
+    val tomTat: QueTomTat, val queHo: Int, val queDao: Int, val queDoi: Int, val tuKhoa: List<String>,
+    val loiQue: DoanLoi, val tuongHan: String, val tuongGiai: String, val loiHao: List<DoanLoi>, val loiDung: DoanLoi?,
+    val trieuHan: String, val trieuTen: String, val trieuNghia: String, val goiY: Map<String, String>, val tuHoi: String,
+) {
+    val so: Int get() = tomTat.so
+}
+
+data class CauHoi(val hoi: String, val phuongAn: List<String>, val dung: Int, val giaiThich: String)
+
+data class BaiHoc(
+    val id: String, val nhom: String, val thuTu: Int, val tieuDe: String, val noiDung: String, val cauHoi: List<CauHoi>,
+)
+
+class KhoNoiDung(private val doc: (String) -> String) {
+    val mucLuc: List<QueTomTat> by lazy { JSONArray(doc("que-muc-luc.json")).doiTuong().map(::docTomTat) }
+    val baiHoc: List<BaiHoc> by lazy { JSONArray(doc("bai-hoc.json")).doiTuong().map(::docBai) }
+    private val theoHao by lazy { mucLuc.associateBy { it.hao } }
+    private val daDoc = HashMap<Int, QueDayDu>()
+
+    fun tomTat(so: Int): QueTomTat = mucLuc[so - 1]
+    fun theoHao(hao: String): QueTomTat = theoHao.getValue(hao)
+    fun bai(id: String): BaiHoc = baiHoc.first { it.id == id }
+    fun que(so: Int): QueDayDu = daDoc.getOrPut(so) { docQue(JSONObject(doc("que/%02d.json".format(so)))) }
+
+    /** Lời ứng với quy tắc chọn; `que` là quẻ chứa đoạn đó. */
+    fun loi(que: QueDayDu, viTri: Int?): DoanLoi = when (viTri) {
+        null -> que.loiQue
+        LoiCanDoc.DUNG -> que.loiDung ?: que.loiQue
+        else -> que.loiHao[viTri - 1]
+    }
+
+    private fun docTomTat(o: JSONObject) = QueTomTat(
+        o.getInt("so"), o.getString("ten"), o.getString("tenDayDu"), o.getString("chuHan"),
+        o.getString("hao"), o.getString("loai"), o.getString("cauNho"),
+    )
+
+    private fun docLoi(o: JSONObject) =
+        DoanLoi(o.optString("han"), o.optString("hanViet"), o.optString("ngoTatTo"), o.optString("giai"))
+
+    private fun docQue(o: JSONObject): QueDayDu {
+        val tuong = o.getJSONObject("tuong")
+        val trieu = o.getJSONObject("trieu")
+        return QueDayDu(
+            docTomTat(o), o.getInt("queHo"), o.getInt("queDao"), o.getInt("queDoi"), o.getJSONArray("tuKhoa").chuoi(),
+            docLoi(o.getJSONObject("loiQue")), tuong.getString("daiTuongHan"), tuong.getString("giai"),
+            o.getJSONArray("loiHao").doiTuong().map(::docLoi), o.optJSONObject("loiDung")?.let(::docLoi),
+            trieu.getString("han"), trieu.getString("ten"), trieu.getString("nghia"),
+            o.getJSONArray("goiY").doiTuong().associate { it.getString("viec") to it.getString("noiDung") }, o.getString("tuHoi"),
+        )
+    }
+
+    private fun docBai(o: JSONObject) = BaiHoc(
+        o.getString("id"), o.getString("nhom"), o.getInt("thuTu"), o.getString("tieuDe"), o.getString("noiDung"),
+        o.getJSONArray("cauHoi").doiTuong().map {
+            CauHoi(it.getString("hoi"), it.getJSONArray("phuongAn").chuoi(), it.getInt("dung"), it.getString("giaiThich"))
+        },
+    )
+}
+
+internal fun JSONArray.doiTuong(): List<JSONObject> = List(length()) { getJSONObject(it) }
+internal fun JSONArray.chuoi(): List<String> = List(length()) { getString(it) }

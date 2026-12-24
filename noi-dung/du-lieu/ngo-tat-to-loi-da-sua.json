@@ -1,0 +1,1010 @@
+[
+ {
+  "que": 8,
+  "hao": 5,
+  "sai": "Hiền tỵ",
+  "sua": "Hiển tỵ"
+ },
+ {
+  "que": 9,
+  "hao": 5,
+  "sai": "Cửu Ngủ",
+  "sua": "Cửu Ngũ"
+ },
+ {
+  "que": 9,
+  "hao": 6,
+  "sai": "chính bên",
+  "sua": "chính bền"
+ },
+ {
+  "que": 10,
+  "hao": 5,
+  "sai": "Ngủ",
+  "sua": "Ngũ"
+ },
+ {
+  "que": 11,
+  "hao": 0,
+  "sai": "tiểu văng",
+  "sua": "tiểu vãng"
+ },
+ {
+  "que": 11,
+  "hao": 1,
+  "sai": "dĩ kỳ vâng, chỉnh cắt",
+  "sua": "dĩ kỳ vị, chinh cát"
+ },
+ {
+  "que": 11,
+  "hao": 2,
+  "sai": "bất hà dĩ",
+  "sua": "bất hà di"
+ },
+ {
+  "que": 11,
+  "hao": 3,
+  "sai": "bất bi vô",
+  "sua": "bất bí, vô"
+ },
+ {
+  "que": 11,
+  "hao": 3,
+  "sai": "lo thừa sự",
+  "sua": "lo thửa sự"
+ },
+ {
+  "que": 11,
+  "hao": 5,
+  "sai": "cảtốt",
+  "sua": "cả tốt"
+ },
+ {
+  "que": 12,
+  "hao": 0,
+  "sai": "Bỉ đây (?) chạng",
+  "sua": "Bĩ đấy (?) chẳng"
+ },
+ {
+  "que": 13,
+  "hao": 2,
+  "sai": "Đồng nhàn",
+  "sua": "Đồng nhân"
+ },
+ {
+  "que": 13,
+  "hao": 3,
+  "sai": "vu măng",
+  "sua": "vu mãng"
+ },
+ {
+  "que": 13,
+  "hao": 4,
+  "sai": "Cưỡi thừa tường",
+  "sua": "Cưỡi thửa tường"
+ },
+ {
+  "que": 14,
+  "hao": 2,
+  "sai": "có thừa đi",
+  "sua": "có thửa đi"
+ },
+ {
+  "que": 14,
+  "hao": 2,
+  "sai": "du văng",
+  "sua": "du vãng"
+ },
+ {
+  "que": 14,
+  "hao": 5,
+  "sai": "nghiêm vây",
+  "sua": "nghiêm vậy"
+ },
+ {
+  "que": 15,
+  "hao": 1,
+  "sai": "đụng thiệp",
+  "sua": "dụng thiệp"
+ },
+ {
+  "que": 15,
+  "hao": 2,
+  "sai": "Kiêu sự nhún",
+  "sua": "Kêu sự nhún"
+ },
+ {
+  "que": 16,
+  "hao": 6,
+  "sai": "Lời Tượng nói rằng",
+  "sua": "Hào Sáu Trên"
+ },
+ {
+  "que": 16,
+  "hao": 6,
+  "sai": "vô cứu",
+  "sua": "vô cữu"
+ },
+ {
+  "que": 17,
+  "hao": 2,
+  "sai": "Quâi quít",
+  "sua": "Quấn quít"
+ },
+ {
+  "que": 17,
+  "hao": 6,
+  "sai": "nải tòng",
+  "sua": "nãi tòng"
+ },
+ {
+  "que": 18,
+  "hao": 5,
+  "sai": "Lục Ngữ",
+  "sua": "Lục Ngũ"
+ },
+ {
+  "que": 19,
+  "hao": 1,
+  "sai": "trình cát",
+  "sua": "trinh cát"
+ },
+ {
+  "que": 19,
+  "hao": 2,
+  "sai": "không gi ",
+  "sua": "không gì "
+ },
+ {
+  "que": 20,
+  "hao": 0,
+  "sai": "rửa mà không cứng",
+  "sua": "rửa mà không cúng"
+ },
+ {
+  "que": 20,
+  "hao": 4,
+  "sai": "Quạn quốc",
+  "sua": "Quan quốc"
+ },
+ {
+  "que": 21,
+  "hao": 2,
+  "sai": "dứt mũi",
+  "sua": "đứt mũi"
+ },
+ {
+  "que": 21,
+  "hao": 4,
+  "sai": "gian trình",
+  "sua": "gian trinh"
+ },
+ {
+  "que": 21,
+  "hao": 5,
+  "sai": "Lục Ngũ,",
+  "sua": "Lục Ngũ:"
+ },
+ {
+  "que": 21,
+  "hao": 6,
+  "sai": "Thượng Cửu,",
+  "sua": "Thượng Cửu:"
+ },
+ {
+  "que": 22,
+  "hao": 0,
+  "sai": "tiểu hửu",
+  "sua": "tiểu hữu"
+ },
+ {
+  "que": 22,
+  "hao": 3,
+  "sai": "bền tốc",
+  "sua": "bền tốt"
+ },
+ {
+  "que": 22,
+  "hao": 4,
+  "sai": "bạch mâ hản nhưĩ Phì khấu, hôn câu",
+  "sua": "bạch mã hàn như! Phỉ khấu, hôn cấu"
+ },
+ {
+  "que": 22,
+  "hao": 5,
+  "sai": "viênt thúc",
+  "sua": "viên, thúc"
+ },
+ {
+  "que": 22,
+  "hao": 6,
+  "sai": "Thượng Cứu: Bạch bi",
+  "sua": "Thượng Cửu: Bạch bí"
+ },
+ {
+  "que": 24,
+  "hao": 6,
+  "sai": "đến chừng mười",
+  "sua": "đến chưng mười"
+ },
+ {
+  "que": 25,
+  "hao": 0,
+  "sai": "hửu sảnh",
+  "sua": "hữu sảnh"
+ },
+ {
+  "que": 25,
+  "hao": 5,
+  "sai": "Cửu Ngủ",
+  "sua": "Cửu Ngũ"
+ },
+ {
+  "que": 26,
+  "hao": 3,
+  "sai": "du vàng",
+  "sua": "du vãng"
+ },
+ {
+  "que": 26,
+  "hao": 6,
+  "sai": "chí cù",
+  "sua": "chi cù"
+ },
+ {
+  "que": 27,
+  "hao": 0,
+  "sai": "Dì trinh",
+  "sua": "Di trinh"
+ },
+ {
+  "que": 27,
+  "hao": 0,
+  "sai": "cái thật của miệng",
+  "sua": "cái thực của miệng"
+ },
+ {
+  "que": 27,
+  "hao": 2,
+  "sai": "Sáụ",
+  "sua": "Sáu"
+ },
+ {
+  "que": 27,
+  "hao": 3,
+  "sai": "Sáu Bã",
+  "sua": "Sáu Ba"
+ },
+ {
+  "que": 27,
+  "hao": 5,
+  "sai": "chăng khá",
+  "sua": "chẳng khá"
+ },
+ {
+  "que": 28,
+  "hao": 0,
+  "sai": "du văng",
+  "sua": "du vãng"
+ },
+ {
+  "que": 28,
+  "hao": 5,
+  "sai": "đác kỳ sỹ",
+  "sua": "đắc kỳ sĩ"
+ },
+ {
+  "que": 29,
+  "hao": 1,
+  "sai": "Khảm tăm",
+  "sua": "Khảm tãm"
+ },
+ {
+  "que": 29,
+  "hao": 2,
+  "sai": "hữu hiềm",
+  "sua": "hữu hiểm"
+ },
+ {
+  "que": 29,
+  "hao": 3,
+  "sai": "hiền thả",
+  "sua": "hiểm thả"
+ },
+ {
+  "que": 29,
+  "hao": 4,
+  "sai": "Lục Tử",
+  "sua": "Lục Tứ"
+ },
+ {
+  "que": 30,
+  "hao": 0,
+  "sai": "vệ sự chính",
+  "sua": "về sự chính"
+ },
+ {
+  "que": 30,
+  "hao": 3,
+  "sai": "cỗ phẫu nhị nhi ca",
+  "sua": "cổ phẫu nhi ca"
+ },
+ {
+  "que": 30,
+  "hao": 6,
+  "sai": "Thượng Cửu,",
+  "sua": "Thượng Cửu:"
+ },
+ {
+  "que": 30,
+  "hao": 6,
+  "sai": "kỳ sũ",
+  "sua": "kỳ xú"
+ },
+ {
+  "que": 33,
+  "hao": 1,
+  "sai": "hữa du",
+  "sua": "hữu du"
+ },
+ {
+  "que": 34,
+  "hao": 1,
+  "sai": "chính hung",
+  "sua": "chinh hung"
+ },
+ {
+  "que": 34,
+  "hao": 2,
+  "sai": "Trình cát",
+  "sua": "Trinh cát"
+ },
+ {
+  "que": 34,
+  "hao": 5,
+  "sai": "Táng dương vu dị, vỏ hổi",
+  "sua": "Táng dương vu dị, vô hối"
+ },
+ {
+  "que": 34,
+  "hao": 5,
+  "sai": "không ăn năm",
+  "sua": "không ăn năn"
+ },
+ {
+  "que": 34,
+  "hao": 6,
+  "sai": "Dê dương",
+  "sua": "Đê dương"
+ },
+ {
+  "que": 34,
+  "hao": 6,
+  "sai": "chẳng hai toại",
+  "sua": "chẳng hay toại"
+ },
+ {
+  "que": 35,
+  "hao": 1,
+  "sai": "trình cát",
+  "sua": "trinh cát"
+ },
+ {
+  "que": 35,
+  "hao": 2,
+  "sai": "chưng thuở bà nội",
+  "sua": "chưng thửa bà nội"
+ },
+ {
+  "que": 35,
+  "hao": 6,
+  "sai": "kỳ dốc",
+  "sua": "kỳ giốc"
+ },
+ {
+  "que": 36,
+  "hao": 3,
+  "sai": "được thừa đầu",
+  "sua": "được thửa đầu"
+ },
+ {
+  "que": 37,
+  "hao": 1,
+  "sai": "Sở Cửu",
+  "sua": "Sơ Cửu"
+ },
+ {
+  "que": 37,
+  "hao": 6,
+  "sai": "đường oai",
+  "sua": "dường oai"
+ },
+ {
+  "que": 38,
+  "hao": 1,
+  "sai": "táng mả",
+  "sua": "táng mã"
+ },
+ {
+  "que": 38,
+  "hao": 3,
+  "sai": "kỳ ngưu xiết, kỳ nhân, thiên",
+  "sua": "kỳ ngưu xiết, kỳ nhân thiên"
+ },
+ {
+  "que": 38,
+  "hao": 4,
+  "sai": "vôcữu",
+  "sua": "vô cữu"
+ },
+ {
+  "que": 38,
+  "hao": 5,
+  "sai": "tôngphệ",
+  "sua": "tông phệ"
+ },
+ {
+  "que": 38,
+  "hao": 6,
+  "sai": "Khuê cố kiến",
+  "sua": "Khuê cô, kiến"
+ },
+ {
+  "que": 38,
+  "hao": 6,
+  "sai": "tái quỉ",
+  "sua": "tái quỷ"
+ },
+ {
+  "que": 38,
+  "hao": 6,
+  "sai": "Văng, ngộ",
+  "sua": "Vãng, ngộ"
+ },
+ {
+  "que": 39,
+  "hao": 2,
+  "sai": "phí cung",
+  "sua": "phỉ cung"
+ },
+ {
+  "que": 39,
+  "hao": 3,
+  "sai": "Vâng kiểu",
+  "sua": "Vãng kiển"
+ },
+ {
+  "que": 40,
+  "hao": 2,
+  "sai": "Cửu Nhi",
+  "sua": "Cửu Nhị"
+ },
+ {
+  "que": 40,
+  "hao": 2,
+  "sai": "hoàng thi",
+  "sua": "hoàng thỉ"
+ },
+ {
+  "que": 40,
+  "hao": 3,
+  "sai": "tri khấu trí",
+  "sua": "trí khấu chí"
+ },
+ {
+  "que": 40,
+  "hao": 4,
+  "sai": "Cửu Tứ.",
+  "sua": "Cửu Tứ:"
+ },
+ {
+  "que": 40,
+  "hao": 5,
+  "sai": "giải, cắt",
+  "sua": "giải, cát"
+ },
+ {
+  "que": 41,
+  "hao": 1,
+  "sai": "xuyền váng, vô cữa",
+  "sua": "xuyền vãng, vô cữu"
+ },
+ {
+  "que": 41,
+  "hao": 4,
+  "sai": "Tổn tôn",
+  "sua": "Tổn kỳ tật"
+ },
+ {
+  "que": 41,
+  "hao": 4,
+  "sai": "nguyên cắt",
+  "sua": "nguyên cát"
+ },
+ {
+  "que": 42,
+  "hao": 3,
+  "sai": "Ích đây",
+  "sua": "Ích đấy"
+ },
+ {
+  "que": 42,
+  "hao": 3,
+  "sai": "bảo tước. Công",
+  "sua": "bảo tước Công"
+ },
+ {
+  "que": 42,
+  "hao": 5,
+  "sai": "Hữa phu",
+  "sua": "Hữu phu"
+ },
+ {
+  "que": 42,
+  "hao": 5,
+  "sai": "nguyên cắt",
+  "sua": "nguyên cát"
+ },
+ {
+  "que": 43,
+  "hao": 0,
+  "sai": "hữu dù vãng",
+  "sua": "hữu du vãng"
+ },
+ {
+  "que": 43,
+  "hao": 1,
+  "sai": "Sở Cửu",
+  "sua": "Sơ Cửu"
+ },
+ {
+  "que": 43,
+  "hao": 1,
+  "sai": "đi thẳng được",
+  "sua": "đi chẳng được"
+ },
+ {
+  "que": 43,
+  "hao": 3,
+  "sai": "đường ướt",
+  "sua": "dường ướt"
+ },
+ {
+  "que": 43,
+  "hao": 4,
+  "sai": "Điêu vô",
+  "sua": "Điến vô"
+ },
+ {
+  "que": 43,
+  "hao": 4,
+  "sai": "Hào Chin",
+  "sua": "Hào Chín"
+ },
+ {
+  "que": 43,
+  "hao": 5,
+  "sai": "Nghiến lục",
+  "sua": "Nghiễn lục"
+ },
+ {
+  "que": 44,
+  "hao": 1,
+  "sai": "trính cát",
+  "sua": "trinh cát"
+ },
+ {
+  "que": 44,
+  "hao": 4,
+  "sai": "Cửu Tử",
+  "sua": "Cửu Tứ"
+ },
+ {
+  "que": 45,
+  "hao": 1,
+  "sai": "Sơ Cửu",
+  "sua": "Sơ Lục"
+ },
+ {
+  "que": 45,
+  "hao": 1,
+  "sai": "Hào Chín Đầu",
+  "sua": "Hào Sáu Đầu"
+ },
+ {
+  "que": 45,
+  "hao": 2,
+  "sai": "tin bèn lời",
+  "sua": "tin bèn lợi"
+ },
+ {
+  "que": 45,
+  "hao": 5,
+  "sai": "Họp có ngói",
+  "sua": "Họp có ngôi"
+ },
+ {
+  "que": 45,
+  "hao": 6,
+  "sai": "Háo Sáu",
+  "sua": "Hào Sáu"
+ },
+ {
+  "que": 46,
+  "hao": 4,
+  "sai": "Vượng dụng",
+  "sua": "Vương dụng"
+ },
+ {
+  "que": 46,
+  "hao": 6,
+  "sai": "chẳng nghĩ",
+  "sua": "chẳng nghỉ"
+ },
+ {
+  "que": 47,
+  "hao": 2,
+  "sai": "tửu tửu thực",
+  "sua": "tửu thực"
+ },
+ {
+  "que": 47,
+  "hao": 2,
+  "sai": "chính hung",
+  "sua": "chinh hung"
+ },
+ {
+  "que": 47,
+  "hao": 6,
+  "sai": "chính cát",
+  "sua": "chinh cát"
+ },
+ {
+  "que": 48,
+  "hao": 1,
+  "sai": "vô cầm Tỉnh mê bất thực, cựu tỉnh vô cầm",
+  "sua": "vô cầm"
+ },
+ {
+  "que": 48,
+  "hao": 2,
+  "sai": "vò nát dò",
+  "sua": "vò nát rò"
+ },
+ {
+  "que": 48,
+  "hao": 3,
+  "sai": "Hào chín",
+  "sua": "Hào Chín"
+ },
+ {
+  "que": 48,
+  "hao": 4,
+  "sai": "Lục Tử: Tỉnh thịu",
+  "sua": "Lục Tứ: Tỉnh trứu"
+ },
+ {
+  "que": 48,
+  "hao": 5,
+  "sai": "hàn toàn",
+  "sua": "hàn tuyền"
+ },
+ {
+  "que": 49,
+  "hao": 3,
+  "sai": "Chính hung",
+  "sua": "Chinh hung"
+ },
+ {
+  "que": 49,
+  "hao": 6,
+  "sai": "chính hung",
+  "sua": "chinh hung"
+ },
+ {
+  "que": 50,
+  "hao": 3,
+  "sai": "khuy hối chung, cát",
+  "sua": "khuy hối, chung cát"
+ },
+ {
+  "que": 50,
+  "hao": 3,
+  "sai": "chọn tốt",
+  "sua": "trọn tốt"
+ },
+ {
+  "que": 51,
+  "hao": 0,
+  "sai": "Chấn lại",
+  "sua": "Chấn lai"
+ },
+ {
+  "que": 51,
+  "hao": 0,
+  "sai": "bất táng … chủy Xưởng",
+  "sua": "bất táng chủy xưởng"
+ },
+ {
+  "que": 51,
+  "hao": 2,
+  "sai": "Hào Chín Hai",
+  "sua": "Hào Sáu Hai"
+ },
+ {
+  "que": 51,
+  "hao": 2,
+  "sai": "lên chân chín gò",
+  "sua": "lên chưng chín gò"
+ },
+ {
+  "que": 51,
+  "hao": 4,
+  "sai": "Lục Tứ",
+  "sua": "Cửu Tứ"
+ },
+ {
+  "que": 51,
+  "hao": 6,
+  "sai": "vồ cữu",
+  "sua": "vô cữu"
+ },
+ {
+  "que": 52,
+  "hao": 0,
+  "sai": "thành kỳ đình",
+  "sua": "hành kỳ đình"
+ },
+ {
+  "que": 52,
+  "hao": 2,
+  "sai": "bất chủng",
+  "sua": "bất chửng"
+ },
+ {
+  "que": 52,
+  "hao": 6,
+  "sai": "Trên - Dầy",
+  "sua": "Trên: Dầy"
+ },
+ {
+  "que": 53,
+  "hao": 0,
+  "sai": "Tiêm, nữ",
+  "sua": "Tiệm, nữ"
+ },
+ {
+  "que": 53,
+  "hao": 3,
+  "sai": "lợi ngữ khấu",
+  "sua": "lợi ngự khấu"
+ },
+ {
+  "que": 53,
+  "hao": 4,
+  "sai": "hoắc đắc",
+  "sua": "hoặc đắc"
+ },
+ {
+  "que": 53,
+  "hao": 6,
+  "sai": "lộng nó",
+  "sua": "lông nó"
+ },
+ {
+  "que": 54,
+  "hao": 1,
+  "sai": "quẻ biết xẻo",
+  "sua": "què biết xéo"
+ },
+ {
+  "que": 55,
+  "hao": 1,
+  "sai": "Ngọ kỳ",
+  "sua": "Ngộ kỳ"
+ },
+ {
+  "que": 55,
+  "hao": 1,
+  "sai": "Gặp thử chủ",
+  "sua": "Gặp thửa chủ"
+ },
+ {
+  "que": 55,
+  "hao": 3,
+  "sai": "triết kỳ hữu quãng",
+  "sua": "chiết kỳ hữu quăng"
+ },
+ {
+  "que": 56,
+  "hao": 3,
+  "sai": "nhà trợ",
+  "sua": "nhà trọ"
+ },
+ {
+  "que": 56,
+  "hao": 5,
+  "sai": "mất, chọn lấy",
+  "sua": "mất, trọn lấy"
+ },
+ {
+  "que": 57,
+  "hao": 0,
+  "sai": "lời thấy",
+  "sua": "lợi thấy"
+ },
+ {
+  "que": 57,
+  "hao": 2,
+  "sai": "Tôn tại",
+  "sua": "Tốn tại"
+ },
+ {
+  "que": 57,
+  "hao": 2,
+  "sai": "Vo cữu",
+  "sua": "Vô cữu"
+ },
+ {
+  "que": 57,
+  "hao": 5,
+  "sai": "không gì lợi",
+  "sua": "không gì không lợi"
+ },
+ {
+  "que": 57,
+  "hao": 5,
+  "sai": "canh bà ngày",
+  "sua": "canh ba ngày"
+ },
+ {
+  "que": 57,
+  "hao": 5,
+  "sai": "vô cơ hữu chung, tiêu canh tam nhật, hâu canh",
+  "sua": "vô sơ hữu chung, tiên canh tam nhật, hậu canh"
+ },
+ {
+  "que": 58,
+  "hao": 2,
+  "sai": "tôt ăn",
+  "sua": "tốt, ăn"
+ },
+ {
+  "que": 58,
+  "hao": 4,
+  "sai": "vị ning",
+  "sua": "vị ninh"
+ },
+ {
+  "que": 58,
+  "hao": 5,
+  "sai": "vu hấc",
+  "sua": "vu bác"
+ },
+ {
+  "que": 58,
+  "hao": 5,
+  "sai": "Tin chung đẽo",
+  "sua": "Tin chưng đẽo"
+ },
+ {
+  "que": 58,
+  "hao": 6,
+  "sai": "Dẩn đoái",
+  "sua": "Dẫn đoái"
+ },
+ {
+  "que": 59,
+  "hao": 0,
+  "sai": "xuyầg",
+  "sua": "xuyên"
+ },
+ {
+  "que": 59,
+  "hao": 4,
+  "sai": "phi di sở",
+  "sua": "phỉ di sở"
+ },
+ {
+  "que": 60,
+  "hao": 3,
+  "sai": "tắt ta",
+  "sua": "tắc ta"
+ },
+ {
+  "que": 61,
+  "hao": 0,
+  "sai": "đôn ngư",
+  "sua": "đồn ngư"
+ },
+ {
+  "que": 61,
+  "hao": 2,
+  "sai": "kỳ tủ",
+  "sua": "kỳ tử"
+ },
+ {
+  "que": 61,
+  "hao": 3,
+  "sai": "khua trông",
+  "sua": "khua trống"
+ },
+ {
+  "que": 61,
+  "hao": 4,
+  "sai": "mà xuất vong",
+  "sua": "mã thất vong"
+ },
+ {
+  "que": 62,
+  "hao": 4,
+  "sai": "Hào Chín Tự",
+  "sua": "Hào Chín Tư"
+ },
+ {
+  "que": 62,
+  "hao": 6,
+  "sai": "phi điểm",
+  "sua": "phi điểu"
+ },
+ {
+  "que": 62,
+  "hao": 6,
+  "sai": "quá đây",
+  "sua": "quá đấy"
+ },
+ {
+  "que": 63,
+  "hao": 3,
+  "sai": "tam nhiên",
+  "sua": "tam niên"
+ },
+ {
+  "que": 63,
+  "hao": 3,
+  "sai": "chờ dùng",
+  "sua": "chớ dùng"
+ },
+ {
+  "que": 64,
+  "hao": 1,
+  "sai": "tiếp đáng",
+  "sua": "đáng tiếc"
+ },
+ {
+  "que": 64,
+  "hao": 4,
+  "sai": "phát Quỷ",
+  "sua": "phạt Quỷ"
+ },
+ {
+  "que": 1,
+  "hao": 4,
+  "sai": "lại uyên",
+  "sua": "tại uyên"
+ },
+ {
+  "que": 1,
+  "hao": 5,
+  "sai": "Long phi",
+  "sua": "Phi long"
+ },
+ {
+  "que": 1,
+  "hao": 3,
+  "sai": "tối dương",
+  "sua": "tối dường"
+ },
+ {
+  "que": 5,
+  "hao": 6,
+  "sai": "Hào Chín Trên",
+  "sua": "Hào Sáu Trên"
+ },
+ {
+  "que": 32,
+  "hao": 6,
+  "sai": "Hào Chín Trên",
+  "sua": "Hào Sáu Trên"
+ }
+]

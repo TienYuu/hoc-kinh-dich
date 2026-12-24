@@ -1,0 +1,2639 @@
+{
+ "nguon": "Kinh Dịch, Ngô Tất Tố dịch. 9 quẻ từ Wikisource tiếng Việt, 55 quẻ từ bản PDF do chủ dự án cung cấp.",
+ "que": [
+  {
+   "so": 1,
+   "tenTrongSach": "Kiền",
+   "loiQue": {
+    "dichAm": "Kiền nguyên hanh lợi trinh.",
+    "dichNghia": "Kiền: Đầu cả, hanh thông, lợi tốt, chính bền."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ cửu: Tiềm long vật dụng.",
+     "dichNghia": "Hào Chín Đầu: Rồng lặn chớ dùng."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Hiện long tại điền, lợi kiến đại nhân.",
+     "dichNghia": "Hào Chín Hai: Rồng hiện ở ruộng, lợi về sự thấy người lớn."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Quân tử chung nhật kiền kiền, tịch dịch nhược! Lệ, vô cữu.",
+     "dichNghia": "Hào Chín Ba: Đấng quân tử trọn ngày săng sắc tối dường rùng rợn. Nguy! Không lỗi."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Hoặc dược tại uyên, vô cữu.",
+     "dichNghia": "Hào Chín Tư: Hoặc nhảy ở vực, không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Phi long tại thiên, lợi kiến đại nhân.",
+     "dichNghia": "Hào Chín Năm: Rồng bay ở trời, lợi về sự thấy người lớn."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Kháng long hữu hối.",
+     "dichNghia": "Hào Chín Trên: Rồng quá cực có ăn năn."
+    },
+    {
+     "hao": "dụng",
+     "dichAm": "Dụng Cửu: Kiến quần long vô thủ, cát.",
+     "dichNghia": "Hào Dùng Chín: Thấy đàn rồng không đầu, tốt!"
+    }
+   ],
+   "nguon": "Wikisource, đối chiếu PDF"
+  },
+  {
+   "so": 2,
+   "tenTrongSach": "Khôn",
+   "loiQue": {
+    "dichAm": "Khôn nguyên hanh, lợi tẫn mã chi trinh. Quân tử hữu du vãng. Tiên mê, hậu đắc, chủ lợi. Tây Nam đắc bằng, Đông Bắc táng bằng, an trinh, cát.",
+    "dichNghia": "Quẻ Khôn: Đầu cả, hanh thông, lợi về nết trinh của ngựa cái. Quân tử có sự đi. Trước mê, sau được. Chủ về lợi. Phía Tây Nam được bạn, phía Đông Bắc mất bạn. Yên phận giữ nết trinh thì tốt."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ lục, lý sương, kiên băng chí.",
+     "dichNghia": "Hào Sáu Đầu: Xéo sương, váng rắn tới."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục nhị: Trực, phương, đại, bất tập, vô bất lợi.",
+     "dichNghia": "Hào Sáu Hai: Thẳng, vuông, lớn, không phải tập, không gì không lợi."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Hàm chương khả trinh; hoặc tòng vương sự, vô thành hữu chung.",
+     "dichNghia": "Hào Sáu Ba: Ngậm văn vẻ, có thể chính; hoặc theo đuổi việc nhà vua, không cậy công? Thì được tốt lành về sau."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Quát nang, vô cữu, vô dự.",
+     "dichNghia": "Hào Sáu Tư: Thắt túi, không lỗi, không khen."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục ngũ: Hoàng thường, nguyên cát.",
+     "dichNghia": "Hào Sáu Năm: Quần vàng, cả tốt."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Long chiến vu dã, kỳ huyết huyền hoàng.",
+     "dichNghia": "Rồng đánh nhau ở đồng, máu nó xanh vàng."
+    },
+    {
+     "hao": "dụng",
+     "dichAm": "Dụng Lục: Lợi vĩnh trinh.",
+     "dichNghia": "Hào Dùng Sáu: Lợi về vĩnh viễn chính đính."
+    }
+   ],
+   "nguon": "Wikisource, đối chiếu PDF"
+  },
+  {
+   "so": 3,
+   "tenTrongSach": "Truân",
+   "loiQue": {
+    "dichAm": "Truân nguyên hanh lợi trinh, vật dụng hữu du vãng, lợi kiến hầu.",
+    "dichNghia": "Truân đầu cả, hanh thông, lợi tốt, chính bền, chớ dùng có thửa đi, lợi về dựng tước hầu."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Bàn hoàn, lợi cư trinh, lợi kiến hầu.",
+     "dichNghia": "Hào Chín Đầu: Quanh co, lợi về ở chính bền, lợi về dựng tước hầu."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Truân như, chiên như, thừa mã ban như! Phỉ khấu, hôn cấu. Nữ tử trinh bất tự, thập niên nãi tự.",
+     "dichNghia": "Hào Sáu Hai: Dường quanh co vậy, dường cưỡi ngựa rẽ ra vậy. Chẳng phải giặc: dâu gia. Con gái trinh tiết không đặt tên chữ, mười năm mới đặt tên chữ."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Tức lộc vô ngu, duy nhập vu lâm trung, quân tử cơ bất như xả, vãng lận.",
+     "dichNghia": "Hào Sáu Ba: Theo hươu không có ngu nhân, chỉ vào trong rừng. Đấng quân tử biết cơ, không bằng bỏ đi thì hối tiếc."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Thừa mã ban như, cầu hôn cấu, vãng cát, vô bất lợi.",
+     "dichNghia": "Hào Sáu Tư: Cưỡi ngựa dường rẽ ra vậy, tìm dâu gia, đi thì tốt, không gì không lợi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Truân kỳ cao, tiểu trinh cát, đại trinh hung.",
+     "dichNghia": "Hào Chín Năm: Gian truân thửa ơn huệ, nhỏ mà trinh thì lành, lớn mà trinh thì dữ."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Thừa mã ban như, khấp huyết liên như.",
+     "dichNghia": "Hào Sáu Trên: Cưỡi ngựa dường rẽ ra vậy; khóc ra máu đầm đìa vậy."
+    }
+   ],
+   "nguon": "Wikisource, đối chiếu PDF"
+  },
+  {
+   "so": 4,
+   "tenTrongSach": "Mông",
+   "loiQue": {
+    "dichAm": "Mông hanh, phỉ ngã cầu đồng mông, đồng mông cầu ngã. Sơ phệ cốc, tái tam độc, độc tắc bất cốc, lợi trinh.",
+    "dichNghia": "Quẻ Mông hanh, chẳng phải ta tìm trẻ thơ, trẻ thơ tìm ta. Mới bói bảo: hai, ba lần nhàm, không bảo. Lợi về sự chính."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Phát mông, lợi dụng hình nhân, dụng thoát chất cốc, dĩ vãng, lận.",
+     "dichNghia": "Hào Sáu Đầu: Mở mang trẻ thơ, lợi dùng về sự hình phạt người ta để thoát gông cùm, đi thì hối tiếc."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Bao Mông, cát! Nạp phụ, cát. Tử khắc gia.",
+     "dichNghia": "Hào Chín Hai: Bao dung trẻ thơ, tốt! Nộp vợ, tốt! Con trị nhà!"
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Vật dụng thủ nữ, kiến kim phu, bất hữu cung, vô du lợi.",
+     "dichNghia": "Hào Sáu Ba: Chớ dùng lấy gái, thấy chồng vàng không có mình, không thửa lợi."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Khốn mông, lận.",
+     "dichNghia": "Hào Sáu Tư: Khốn về tăm tối, hối tiếc."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Đồng mông, cát!",
+     "dichNghia": "Hào Sáu Năm: Trẻ thơ, tốt!"
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Kích mông, bất lợi vi khấu, lợi ngự khấu.",
+     "dichNghia": "Hào Chín Trên: Đánh kẻ tối tăm, không lợi cho sự làm giặc, lợi cho sự chống giặc."
+    }
+   ],
+   "nguon": "Wikisource, đối chiếu PDF"
+  },
+  {
+   "so": 5,
+   "tenTrongSach": "Nhu",
+   "loiQue": {
+    "dichAm": "Nhu, hữu phu, quang, hanh, trinh, cát, lợi thiệp đại xuyên.",
+    "dichNghia": "Quẻ Nhu, có đức tin, sáng láng, hanh thông, chính bền, tốt! Lợi sang sông lớn."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Nhu vu giao, lợi dụng hằng, vô cữu.",
+     "dichNghia": "Hào Chín Đầu: Đợi ở đồng, lợi về dùng lẽ hằng. Không có lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Nhu vu sa, tiểu hữu ngôn, chung cát.",
+     "dichNghia": "Hào Chín Hai: Đợi ở bãi cát, hơi có điều tiếng, sau chót tốt."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Nhu vu nê, trí khấu chí.",
+     "dichNghia": "Hào Chín Ba: Đợi ở bùn, dắt giặc đến."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Nhu vu huyết, xuất tự huyệt.",
+     "dichNghia": "Hào Sáu Tư: Đợi chưng máu, ra tự hang."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Nhu vu tửu thực, trinh cát.",
+     "dichNghia": "Hào Chín Năm: Đợi chưng rượu cơm, chính tốt!"
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Nhập vu huyệt, hữu bất tốc chi khách tam nhân lai, kính chi, chung cát.",
+     "dichNghia": "Hào Sáu Trên: Vào chưng hang, có ba người khách không mời mà đến, kính trọng họ, sau chót tốt."
+    }
+   ],
+   "nguon": "Wikisource, đối chiếu PDF"
+  },
+  {
+   "so": 6,
+   "tenTrongSach": "Tụng",
+   "loiQue": {
+    "dichAm": "Tụng, hữu phu chất dịch, trung cát, chung hung, lợi kiến đại nhân, bất lợi thiệp đại xuyên.",
+    "dichNghia": "Kiện, có thật, bị lấp, phải sợ, vừa phải, tốt; theo đuổi đến chót, xấu; lợi về sự thấy người lớn, không lợi về sự sang sông lớn."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Bất vĩnh sở sự, tiểu hữu ngôn, chung cát.",
+     "dichNghia": "Hào Sáu Đầu: Chẳng lâu dài về việc của mình, hơi có điều tiếng, sau tốt."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Bất khắc tụng, qui nhi bộ, kỳ ấp nhân tam bách hộ, vô sảnh.",
+     "dichNghia": "Hào Chín Hai: Không được kiện, về mà trốn, người làng mình ba trăm hộ, không có tội lỗi."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Thực cựu đức, trinh lệ, chung cát; hoặc tòng vương sự, vô thành.",
+     "dichNghia": "Hào Sáu Ba: Ăn về đức cũ, chính bền, lo sợ, sau tốt; hoặc theo việc vua, không thành."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Bất khắc tụng, phục tức mệnh, thâu an trinh cát.",
+     "dichNghia": "Hào Chín Tư: Không thể kiện, lại theo mệnh đổi ra yên bề chính bền, tốt!"
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Tụng nguyên cát.",
+     "dichNghia": "Hào Chín Năm: Kiện cả tốt."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Hoặc tích chi bàn đái, chung triêu tam trĩ chi.",
+     "dichNghia": "Hào Chín Trên: Hoặc cho chiếc dải lưng da, trọn buổi sáng, ba lần lột lại."
+    }
+   ],
+   "nguon": "Wikisource, đối chiếu PDF"
+  },
+  {
+   "so": 7,
+   "tenTrongSach": "Sư",
+   "loiQue": {
+    "dichAm": "Sư trinh, trượng nhân cát, vô cữu.",
+    "dichNghia": "Quân chính, bậc trượng nhân tốt, không lỗi."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Sư xuất dĩ luật, phủ tang, hung.",
+     "dichNghia": "Hào Sáu Đầu: Quân ra bằng luật, không khéo thì hung."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Tại Sư trung cát, vô cữu, vương tam tích mệnh.",
+     "dichNghia": "Hào Chín Hai: Ở trong quân, vừa phải thì tốt, không lỗi, nhà vua ba lần cho mệnh."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Sư, hoặc dư thi, hung.",
+     "dichNghia": "Hào Sáu Ba: Quân hoặc khiêng thây, hung."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Sư tả thứ, vô cữu.",
+     "dichNghia": "Hào Sáu Tư: Quân lùi đóng, không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Điền hữu cầm, lợi chấp ngôn, vô cữu, trưởng tử suất sư, đệ tử dư thi, trinh hung.",
+     "dichNghia": "Hào Sáu Năm. Ruộng có chim, lợi cho sự có lời để nói. Con cả đem quân, con em khiêng thây, chinh cũng hung."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Đại quân hữu mệnh, khai quốc thừa gia, tiểu nhân vật dụng.",
+     "dichNghia": "Hào Sáu Trên: Đấng đại quân có mệnh, mở nước vâng nhà, kẻ tiểu nhân chớ dùng."
+    }
+   ],
+   "nguon": "Wikisource, đối chiếu PDF"
+  },
+  {
+   "so": 8,
+   "tenTrongSach": "Tỵ",
+   "loiQue": {
+    "dichAm": "Tỵ cát, nguyên phệ nguyên, vĩnh, trinh, vô cữu. Bất ninh phương lai, hậu phu hung.",
+    "dichNghia": "Liền nhau tốt, truy nguyên việc bói, đầu cả, lâu dài, chính bền, không lỗi! Chẳng yên mới lại, sau trễ trượng phu, hung!."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Hữu phu, tỵ chi, vô cữu. Hữu phu doanh phẫu, chung lai hữu tha cát.",
+     "dichNghia": "Hào Sáu Đầu: Có tin, liền lại đó, không lỗi. Có tin đầy chậu, trọn lại có sự tốt khác."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Tỵ chi tự nội, trinh cát.",
+     "dichNghia": "Hào Sáu Hai: Liền lại tự bên trong, chính và tốt."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Tỵ chi phỉ nhân.",
+     "dichNghia": "Hào Sáu Ba: Liền với người không đáng liền."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Ngoại tỵ chi, trinh cát.",
+     "dichNghia": "Hào Sáu Tư: Kẻ ngoài liền lại với, chính tốt!."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Hiển tỵ, vương dụng tam khu, thất tiền cầm, ấp nhân bất giới, cát.",
+     "dichNghia": "Hào Chín Năm: Rõ rệt liền lại, nhà vua dùng đuổi ba mặt, mất con chim ở phía trước người làng không bảo, tốt."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Tỵ chi vô thủ, hung.",
+     "dichNghia": "Hào Sáu Trên: Gần liền không đầu, hung."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 9,
+   "tenTrongSach": "Tiểu Súc",
+   "loiQue": {
+    "dichAm": "Tiểu súc hanh, mật vân bất vũ, tự ngã tây giao.",
+    "dichNghia": "Chứa nhỏ hanh thông, mây dầy không mưa, tự cõi tây ta."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Phục tự đạo, hà kỳ cữu? Cát.",
+     "dichNghia": "Hào Chín Đầu: Trở lại từ đường, còn lỗi gì? Tốt!."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Khiên phục, cát.",
+     "dichNghia": "Hào Chín Hai: Giật trở lại, tốt."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Dư thoát bức, phu thê phản mục.",
+     "dichNghia": "Hào Chín Ba: Xe trụt bánh, chồng vợ trở mắt."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Hữu phu, huyết khứ, dịch xuất, vô cữu.",
+     "dichNghia": "Hào Sáu Tư: Có tin, máu đi, sợ ra, không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Hữu phu loan như, phú dĩ kỳ lân.",
+     "dichNghia": "Hào Chín Năm: Có tin, dường co quẹo vậy, giàu vì láng giềng."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng cửu: Ký vũ, ký xử, thượng đức tái, phụ trinh lệ, Nguyện cơ vọng, quân tử chinh hung.",
+     "dichNghia": "Hào Chín Trên: Đã mưa, đã ở, chuộng đức chở, đàn bà chính bền, nguy! Mặt trăng hầu đến tuần vọng, đấng quân tử đi thì hung."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 10,
+   "tenTrongSach": "Lý",
+   "loiQue": {
+    "dichAm": "Lý hổ vĩ, bất chất nhân, hanh!.",
+    "dichNghia": "Xéo đuôi cọp, không cắn người, hanh!."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Tố lý, vãng vô cữu.",
+     "dichNghia": "Hào Chín Đầu: Xéo theo sự vốn có, đi, không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Lý đạo thản thản, u nhân trinh cát.",
+     "dichNghia": "Hào Chín Hai: Xéo đường bằng phẳng, người uẩn chính bền thì tốt."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Diểu năng thị, bí năng lý, lý hổ vĩ, chất nhân hung, vũ nhân vi vu đại quân.",
+     "dichNghia": "Hào Sáu Ba: Chột biết trông, què biết xéo, xéo đuôi cọp, cắn người, hung. Kẻ vũ nhân làm đấng đại quân."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Lý hổ vỹ, tố tố chung cát.",
+     "dichNghia": "Hào Chín Tư: Xéo đuôi cọp, nơm nớp, sau chót tốt."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Quải lý, trinh lệ.",
+     "dichNghia": "Hào Chín Năm: Quyết xéo, chính bền nguy!."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Thị lý khảo tường, kỳ tuyền nguyên cát.",
+     "dichNghia": "Hào Chín Trên: Coi sự xéo, xét điềm lành thửa quanh cả tốt."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 11,
+   "tenTrongSach": "Thái",
+   "loiQue": {
+    "dichAm": "Thái, tiểu vãng, đại lai, cát hanh.",
+    "dichNghia": "Quẻ Thái, nhỏ đi, lớn lại, lành tốt hanh thông."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Bạt mao nhự, dĩ kỳ vị, chinh cát.",
+     "dichNghia": "Hào Chín Đầu: Nhổ cụm cỏ tranh, lấy vầng nó, đi tốt."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Bao Hoang, dụng bằng hà, bất hà di, bằng vong, đắc thượng vu trung hàng.",
+     "dichNghia": "Hào Chín Hai: Bao dung sự hoang rậm, dùng để tay không lội sông, không sót việc xa; bè cánh mất, được sánh ở hàng giữa."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Vô bình bất bí, vô vãng bất phục, gian trinh, vô cữu, vật tuất kỳ phu, vu thực hữu phúc.",
+     "dichNghia": "Hào Chín Ba: Không chỗ bằng phẳng nào không lồi lõm, không sự đi nào không trở lại. Khó nhọc, chính bền, chớ lo thửa sự tín, chưng việc ăn hưởng có phúc."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Phiên phiên, bất phú dĩ kỳ lân, bất giới dĩ phu.",
+     "dichNghia": "Hào Sáu Tư: Phơi phới, chẳng giàu lấy thửa láng giềng, chẳng răn lấy tin."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Đế Ất quy muội, dĩ chỉ, nguyên cát.",
+     "dichNghia": "Hào Sáu Năm: Vua Đế Ất gả em gái, để có phúc cả tốt."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Thành phục vu hoàng, vật dụng sư, tự ấp cáo mệnh, trinh lận!.",
+     "dichNghia": "Hào Sáu Trên: Thành trở về rãnh, chớ dùng quân tự ấp bảo mệnh, chính bền thẹn tiếc."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 12,
+   "tenTrongSach": "Bĩ",
+   "loiQue": {
+    "dichAm": "Bĩ chi phỉ nhân. Bất lợi quân tử trinh, đại vãng tiểu lai.",
+    "dichNghia": "Bĩ đấy (?) chẳng phải người. Chẳng lợi cho sự chính bền của đấng quân tử, lớn đi nhỏ lại."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Bạt mao nhự dĩ kỳ vựng, trinh, cát hanh.",
+     "dichNghia": "Hào Sáu Đầu: Nhổ cụm cỏ tranh, lấy vầng nó, chính bền tốt lành hanh thông."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Bao thừa, tiểu nhân cát, đại nhân bĩ, hanh.",
+     "dichNghia": "Hào Sáu Hai: Bọc chứa sự vâng thuận, kẻ tiểu nhân tốt, đấng đại nhân bĩ, thì hanh thông."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Bao tu.",
+     "dichNghia": "Hào Sáu Ba: Bọc chứa sự hổ thẹn."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Hữu mệnh vô cữu, trù ly chỉ.",
+     "dichNghia": "Hào Chín Tư: Có mệnh không lỗi, bè loại dính phúc."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Hưu phủ, đại nhân cát, kỳ vong, kỳ vong! Hệ vu bào tang.",
+     "dichNghia": "Hào Chín Năm: Nghĩ bĩ, đấng đại nhân tốt. Này mất! Này mất! Buộc cây dâu rậm."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Khuynh bĩ, tiên bĩ hậu hỷ.",
+     "dichNghia": "Hào Chín Trên: Nghiêng bĩ, trước bĩ sau mừng."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 13,
+   "tenTrongSach": "Đồng Nhân",
+   "loiQue": {
+    "dichAm": "Đồng nhân vu dã, hanh, lợi thiệp đại xuyên; lợi quân tử trinh.",
+    "dichNghia": "Cùng người ở đồng, hanh thông, lợi về sự sang sông lớn, lợi cho sự chính bền của đấng quân tử."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Đồng nhân vu môn, vô cữu.",
+     "dichNghia": "Hào Chín Đầu: Cùng người ở cửa, không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Đồng nhân vu tông, lận.",
+     "dichNghia": "Hào Sáu Hai: Cùng người ở họ, đáng tiếc."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Phục nhung vu mãng, thăng kỳ cao lăng, tam tuế bất hưng.",
+     "dichNghia": "Hào Chín Ba: Phục quân ở rừng, lên thửa gò cao, ba năm không dấy lên."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Thừa kỳ dung, phất khắc công, cát.",
+     "dichNghia": "Hào Chín Tư: Cưỡi thửa tường, không đánh được,tốt."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Đồng nhân, tiên hào diếu nhi hậu tiếu, đại sự khắc tương ngộ.",
+     "dichNghia": "Hào Chín Năm: Cùng với người, trước kêu gào mà sau cười, quân lớn được, gặp nhau."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Đồng nhân vu giao, vô hối.",
+     "dichNghia": "Hào Chín Trên: Cùng người ở đồng, không ăn năn."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 14,
+   "tenTrongSach": "Đại Hữu",
+   "loiQue": {
+    "dichAm": "Đại hữu nguyên hanh.",
+    "dichNghia": "Quẻ Đại hữu cả lớn hanh thông."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Vô giao hại, phỉ cữu, nan tắc vô cữu.",
+     "dichNghia": "Hào Chín Đầu: Không dính tới sự hại, chẳng phải lỗi. Khó nhọc thì không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Đại xa dĩ tái, hữu du vãng, vô cữu.",
+     "dichNghia": "Hào Chín Hai: Xe lớn để chở, có thửa đi, không lỗi."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Công dụng hưởng vu thiên tử, tiểu nhân phất khắc.",
+     "dichNghia": "Hào Chín Ba. Tước Công dùng hưởng của đấng thiên tử, kẻ tiểu nhân không thể được."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Phỉ kỳ bàng, vô cữu.",
+     "dichNghia": "Hào Chín Tư: Chẳng phải sự thịnh của mình; không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Quyết phu giao như, uy như, cát.",
+     "dichNghia": "Hào Sáu Năm: Thửa tin dường giao nhau vậy, dường oai nghiêm vậy, tốt."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Tự thiên hựu chi, cát, vô bất lợi.",
+     "dichNghia": "Hào Chín Trên: Tự trời giúp nó, tốt, không gì không lợi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 15,
+   "tenTrongSach": "Khiêm",
+   "loiQue": {
+    "dichAm": "Khiêm hanh, quân tử hữu chung.",
+    "dichNghia": "Quẻ Khiêm hanh thông, đấng quân tử có sau chót."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Khiêm khiêm, quân tử, dụng thiệp đại xuyên,cát.",
+     "dichNghia": "Hào Sáu Đầu: Đấng quân tử nhún nhún, dùng sang sông lớn, tốt."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Minh khiêm, trinh cát.",
+     "dichNghia": "Hào Sáu Hai: Kêu sự nhún, chính bền, tốt."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Lao khiêm, quân tử hữu chung, cát.",
+     "dichNghia": "Hào Chín Ba; Đấng quân tử nhọc mà nhún, sau chót, tốt."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Vô bất lợi, vi khiêm.",
+     "dichNghia": "Hào Sáu Tư: Không gì không lợi, vung vẩy sự nhún."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Bất phú dĩ kỳ lân, lợi dụng xâm phạt, vô bất lợi.",
+     "dichNghia": "Hào Sáu Năm: Không giàu, sai khiến được láng giềng, lợi dụng lấn đánh, không gì không lợi."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Minh khiêm, lợi dụng hành sư chính ấp quốc.",
+     "dichNghia": "Hào Sáu Trên: Kêu sự nhún, lợi dụng trẩy quân đánh làng nước."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 16,
+   "tenTrongSach": "Dự",
+   "loiQue": {
+    "dichAm": "Dự, lợi kiến hầu, hành sư.",
+    "dichNghia": "Quẻ Dự, lợi cho sự dựng nước hầu, trẩy quân."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Minh dự, hung.",
+     "dichNghia": "Hào Sáu Đầu: kêu sự vui, hung!."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Giới vu thạch, bất chung nhật, trinh cát.",
+     "dichNghia": "Hào Sáu Hai: tiết tháo như đá, không trọn ngày, chính bền thì tốt."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Vu dự hối trì, hữu hối.",
+     "dichNghia": "Hào Sáu Ba: Nhìn sự vui, ăn năn chậm, có ăn năn."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Do dự, đại hữu đắc, vật nghi, bằng hạp châm.",
+     "dichNghia": "Hào Chín Tư: Bởi đó là vui, cả có được, chớ nghi ngờ, bè bạn tụ họp."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Trinh tật, hằng bất tử.",
+     "dichNghia": "Hào Sáu Năm: Chính bền có tật, thường không chết."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng lục: Minh dự thành, hữu thâu, vô cữu.",
+     "dichNghia": "Hào Sáu Trên: Mờ tối về sự vui, việc thành rồi, có thay đổi, không lỗi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 17,
+   "tenTrongSach": "Tùy",
+   "loiQue": {
+    "dichAm": "Tùy nguyên hanh lợi trinh, vô cữu.",
+    "dichNghia": "Quẻ Tùy cả, lợi, trinh, không lỗi."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Quan hữu thâu, trinh cát, xuất môn giao hữu công.",
+     "dichNghia": "Hào Chín Đầu: Quan có thay đổi, chính thì tốt, ra cửa kết bạn thì có công."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Hệ tiểu tử, thất trượng phu.",
+     "dichNghia": "Hào Sáu Hai: Quấn quít kẻ tiểu tử, mất đấng trượng phu."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Hệ trượng phu, thất tiểu tử, tùy hữu cầu, đắc lợi, cự trinh.",
+     "dichNghia": "Hào Sáu Ba: Quấn quít đấng trượng phu, mất kẻ tiểu tử, theo mà có tìm, lợi về ở trinh."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Tùy hữu hoạch, trinh hung, hữu phu, tại đạo, dĩ minh, hà cữu?.",
+     "dichNghia": "Hào Chín tư: Theo có được, chính mà hung; có tin, ở đạo, dùng sáng, lỗi gì?."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Phu vu gia, cát.",
+     "dichNghia": "Hào Chín Năm: Tin về kẻ lành, tốt."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Câu hệ chi, nãi tòng duy chi, vương dụng hưởng vu Tây sơn.",
+     "dichNghia": "Hào Sáu Trên: Cầm buộc đó, bèn theo ràng đó, vua dùng hưởng ở non Tây."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 18,
+   "tenTrongSach": "Cổ",
+   "loiQue": {
+    "dichAm": "Cổ nguyên hanh, lợi thiệp đại xuyên, tiên giáp tam nhật, hậu giáp tam nhật.",
+    "dichNghia": "Quẻ Cổ cả, hanh, lợi về sang sông lớn. Trước giáp ba ngày, sau giáp ba ngày."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Cán phụ chi cổ, hữu tử, khảo vô cữu, lệ, chung cát.",
+     "dichNghia": "Hào Sáu Đầu: Cán đáng cuộc cổ của cha, có con, cho không lỗi, nguy ! Sau chót tốt."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Cán mẫu chi cổ, bất khả trinh.",
+     "dichNghia": "Hào Chín Hai: Cán đáng sự cổ của mẹ, không thể trinh."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Cán phụ chi cổ, tiểu hữu hối, vô đại cữu.",
+     "dichNghia": "Hào Chín Ba: Cán đáng sự cổ của cha, hơi có ăn năn, không có lỗi lớn."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Dụ phụ chi cổ, vãng kiến lận.",
+     "dichNghia": "Hào Sáu Tư: Rộng rãi với sự cổ của cha, đi thấy tiếc."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Cán phụ chi cổ, dụng dự.",
+     "dichNghia": "Hào Sáu Năm: Cán đáng sự cổ của cha, dùng nhen."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Bất sự vương hầu, cao thượng kỳ sự.",
+     "dichNghia": "Hào Chín Trên: Chẳng thờ tước vương tước hầu, cao nâng thửa việc."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 19,
+   "tenTrongSach": "Lâm",
+   "loiQue": {
+    "dichAm": "Lâm nguyên hanh lợi trinh, chí vu bát nguyệt hữu hung.",
+    "dichNghia": "Quẻ Lâm, cả, hanh, lợi, trinh, đến chưng tám tháng, có hung."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Hàm lâm, trinh cát.",
+     "dichNghia": "Hào Chín Đầu: Đều tới, chính tốt."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Hàm lâm, cát, vô bất lợi.",
+     "dichNghia": "Hào Chín Hai: Đều tới, tốt, không gì không lợi."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Cam Lâm, vô do lợi, ký ưu chi, vô cữu.",
+     "dichNghia": "Hào Sáu Ba: Ngọt tới, không thửa lợi, đã lo đó, không lỗi."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Chí lâm, vô cữu.",
+     "dichNghia": "Hào Sáu Tư; Rất tới, không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Trí lâm, đại quân chi nghi, cát!.",
+     "dichNghia": "Hào Sáu Năm: Khôn tới, sự nên của vua cả, tốt!."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Đôn lâm, cát, vô cữu.",
+     "dichNghia": "Hào Sáu Trên: Dầy tới, tốt, không lỗi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 20,
+   "tenTrongSach": "Quán",
+   "loiQue": {
+    "dichAm": "Quan, quán nhi bất tiến, hữu phu ngung nhược.",
+    "dichNghia": "Quẻ quan, rửa mà không cúng, có tin, dường cung kính vậy."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Đồng quán, tiểu nhân vô cữu, quân tử lận.",
+     "dichNghia": "Hào Sáu Đầu: Trẻ xem, kẻ tiểu nhân không lỗi, đấng quân tử đáng tiếc."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Khuy quan, lợi nữ trinh.",
+     "dichNghia": "Hào Sáu Hai: Nhòm xem, lợi về sự trinh của con gái."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Quan ngã sinh tiến thoái.",
+     "dichNghia": "Hào Sáu Ba: Xem ta sinh tiến lui."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Quan quốc chi quang, lợi dụng tân vu vương.",
+     "dichNghia": "Hào Sáu Tư: Xem sự sáng láng của nước, lợi dụng làm khách chưng vua."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Quan ngã sinh, quân tử vô cữu.",
+     "dichNghia": "Hào Chín Năm: Xem ta sinh, quân tử, không lỗi."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Quan kỳ sinh, quân tử vô cữu.",
+     "dichNghia": "Hào Chín Trên: Xem thửa sinh, quân tử không lỗi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 21,
+   "tenTrongSach": "Phệ Hạp",
+   "loiQue": {
+    "dichAm": "Phệ hạp hanh, lợi dụng ngục.",
+    "dichNghia": "Quẻ Phệ hạp hanh, lợi dùng việc ngục."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Lý hiệu, diệt chỉ, vô cữu.",
+     "dichNghia": "Hào Chín Đầu; Xéo xiềng, đứt ngón chân, không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Phệ phu, diệt ty, vô cữu.",
+     "dichNghia": "Hào Sáu Hai: Cắn da, đứt mũi, không lỗi."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Phệ tích nhục, ngộ độc tiểu lận, vô cữu.",
+     "dichNghia": "Hào Sáu Ba: cắn mắm khô, gặp độc, hơi tiếc, không lỗi."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Phệ can tỷ, đắc kim thỉ, lợi gian trinh, cát!.",
+     "dichNghia": "Hào Chín Tư: Cắn chạo khô, được tên vàng, lợi về khó nhọc, chính bền tốt."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Phệ can nhục, đắc hoàng kim, trinh lệ, vô cữu.",
+     "dichNghia": "Hào Sáu Năm: Cắn thịt khô, được vàng vàng, chính bền, lo sợ, không lỗi."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Hạ hiệu, diệt nhĩ, hung!.",
+     "dichNghia": "Hào Chín trên: Đội xiềng, đứt tai, hung!."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 22,
+   "tenTrongSach": "Bí",
+   "loiQue": {
+    "dichAm": "Bí hanh, lợi tiểu hữu du vãng.",
+    "dichNghia": "Quẻ Bí hanh, hơi lợi có thửa đi."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Bí kỳ chỉ, xả xa nhi đồ.",
+     "dichNghia": "Hào Chín Đầu: Trang sức thửa ngón chân, bỏ xe mà đi không."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Bí kỳ tu.",
+     "dichNghia": "Hào Sáu Hai: Trang sức cái râu của mình."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Bí như, nhu như, vĩnh trinh, cát.",
+     "dichNghia": "Hào Chín Ba: Rõ ràng vậy,bóng mượt vậy; mãi mãi chính bền tốt."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Bí như, phan như, bạch mã hàn như! Phỉ khấu, hôn cấu.",
+     "dichNghia": "Hào Sáu Tư: Rỡ ràng vậy, phơ phơ vậy, ngựa trắng có cánh vậy. Chẳng phải giặc, dâu gia."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Bí vu khâu viên, thúc bạch tiên tiên, lận chung cát.",
+     "dichNghia": "Hào Sáu Năm: Trang sức ở gò vườn, bó lụa mỏng hẹp, đáng tiếc, sau chót tốt."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Bạch bí, vô cữu.",
+     "dichNghia": "Hào Chín Trên: Trang sức bằng màu trắng, không lỗi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 23,
+   "tenTrongSach": "Bác",
+   "loiQue": {
+    "dichAm": "Bác bất lợi hữu du vãng.",
+    "dichNghia": "Quẻ bác không lợi có thửa đi."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Bác sàng dĩ túc, miệt trinh, hung.",
+     "dichNghia": "Hào Sáu Đầu: Đẽo giường bằng chân, không trinh, hung."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Bác sàng dĩ biện, miệt trinh hung.",
+     "dichNghia": "Hào Sáu Hai: Đẽo giường bằng bễ, chẳng trinh, hung!."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Bác chi, vô cữu.",
+     "dichNghia": "Hào Sáu Ba: Đẽo đó, không lỗi."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Bác sàng dĩ phu, hung!.",
+     "dichNghia": "Hào Sáu Tư: Đẽo giường bằng da, hung!."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Quán ngư dĩ cung nhân sủng, vô bất lợi.",
+     "dichNghia": "Hào Sáu Năm: Xâu cá; lấy cung nhân được yên, không gì không lợi."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Thạc quả bất thực, quân tử đắc dư, tiểu nhân bác lư.",
+     "dichNghia": "Hào Chín Trên: Trái lớn không ăn, đấng quân tử được xe, kẻ tiểu nhân đẽo nhà."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 24,
+   "tenTrongSach": "Phục",
+   "loiQue": {
+    "dichAm": "Phục hanh xuất nhập vô tật, bằng lai vô cữu.",
+    "dichNghia": "Quẻ Phục hanh, ra vào không tật, bạn đến không lỗi."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Bất viễn phục, vô chỉ hối, nguyên cát.",
+     "dichNghia": "Hào Chín Đầu: Chẳng xa trở lại, không đến ăn năn, cả tốt."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Hưu phục cát!.",
+     "dichNghia": "Hào Sáu Hai: Đẹp sự trở lại, tốt!."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Tần phục lệ, vô cữu.",
+     "dichNghia": "Hào Sáu Ba: Luôn luôn trở lại, nguy! Không lỗi."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Trung hành độc phục.",
+     "dichNghia": "Hào Sáu Tư: Đi giữa một mình trở lại."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Đôn phục, vô hối.",
+     "dichNghia": "Hào Sáu Năm: Dốc lòng về sự trở lại,không phải ăn năn."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Mê phục, hung, hữu tai sảnh, dụng hành sư, chung hữu đại bại; dĩ kỳ quốc quân,hung, chí vu thập niên, bất khắc chính.",
+     "dichNghia": "Hào Sáu Trên: Lú lấp sự trở lại, hung! Có vạ tội, dùng để trẩy quân, sau chót có thua lớn; tới cả vua nước đó, đến chưng mười năm, không thể đi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 25,
+   "tenTrongSach": "Vô Vọng",
+   "loiQue": {
+    "dichAm": "Vô Vọng nguyên hanh, lợi trinh, kỳ phỉ chính, hữu sảnh, bất lợi hữu du vãng.",
+    "dichNghia": "Quẻ Vô Vọng cả hanh, lợi về sự chính bền; thửa chẳng chính có tội, không lợi có thửa đi."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Vô vọng vãng cát.",
+     "dichNghia": "Hào Chín Đầu: Không càn, đi tốt."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Bất canh hoạch, bất tri dư, tắc lợi hữu du vãng.",
+     "dichNghia": "Hào Sáu Hai: Chẳng cây, gặt; chẳng ngả, ngấu thì lợi có thửa đi."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Vô vọng chi tai, hoặc hệ chi ngưu, hành nhân chi đắc, ấp nhân chi tai.",
+     "dichNghia": "Hào Sáu Ba: Cái hại của sự không càn, hoặc buộc con trâu, kẻ đi đường mà được, người ấp bị hại."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Khả trinh, vô cữu.",
+     "dichNghia": "Hào Chín Tư: Khả trinh, không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Vô vọng chi tật, vật dược, hữu hỷ.",
+     "dichNghia": "Hào Chín Năm: Cái tật không càn, đừng thuốc, có mừng."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Vô Vọng hành, hữu sảnh, vô du lợi.",
+     "dichNghia": "Hào Chín Trên: Không càn mà đi, có tội, không thửa lợi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 26,
+   "tenTrongSach": "Đại Súc",
+   "loiQue": {
+    "dichAm": "Đại Súc lợi trinh bất gia thực, cát, lợi thiệp đại xuyên.",
+    "dichNghia": "Quẻ Đại Súc lợi về sự chính, chẳng ăn ở nhà, tốt lợi sang sông lớn."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Hữu lệ, lợi dĩ.",
+     "dichNghia": "Hào Chín Đầu: Có nguy, lợi thôi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Dư thoát bức.",
+     "dichNghia": "Hào Chín Hai: Xe trút bánh."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Lương mã trục, lợi gian trinh, nhật nhàn dư vệ, lợi hữu du vãng.",
+     "dichNghia": "Hào Chín Ba: Ngựa hay ruổi, ngày quen xe, lại có thửa đi."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Đồng ngưu chi cốc, nguyên cát.",
+     "dichNghia": "Hào Sáu Tư: Cái cùm trâu non, cả tốt."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục ngũ: Phần thi chi nha, cát.",
+     "dichNghia": "Hào Sáu Năm: Nanh con lợn thiến, tốt."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng cửu: Hà thiên chi cù hanh.",
+     "dichNghia": "Hào Chín Trên: Sao đường trời hanh."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 27,
+   "tenTrongSach": "Di",
+   "loiQue": {
+    "dichAm": "Di trinh cát, quan di tự cầu khẩu thực.",
+    "dichNghia": "Quẻ Di chính tốt, xem sự nuôi, tự tìm cái thực của miệng."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Xả nhĩ linh quy, quan ngã đóa di, hung.",
+     "dichNghia": "Hào Chín Đầu: Bỏ con rùa thiêng của mày, xem ta trễ mép, hung!."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Điên di, phất kinh vu khâu, chinh hung dã.",
+     "dichNghia": "Hào Sáu Hai: Đảo nuôi, trái thường ở gò, đi thì hung."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Phất di, trinh hung, thập niên vật dụng, vô du lợi.",
+     "dichNghia": "Hào Sáu Ba: Trái nuôi, chính hung, mười năm chớ dùng, không thửa lợi."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Điên di, cát, hổ thị đam đam, kỳ dục trục trục, vô cữu.",
+     "dichNghia": "Hào Sáu Tư: Đảo nuôi, tốt, hổ trông hau háu, lòng muốn của nó liền liền, không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Phất kinh, cư trinh cát, bất khả thiệp đại xuyên.",
+     "dichNghia": "Hào Sáu Năm: Trái thường, ở chính tốt, chẳng khá sang sông lớn."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Do di, lệ, cát, lợi thiệp đại xuyên.",
+     "dichNghia": "Hào Chín Trên: Bởi nuôi, nguy, tốt, lợi sang sông lớn."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 28,
+   "tenTrongSach": "Đại Quá",
+   "loiQue": {
+    "dichAm": "Đại quá, đống nạo, lợi hữu du vãng, hanh.",
+    "dichNghia": "Quẻ Đại quá, cột ỏe, lợi có thửa đi, hanh."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Tạ dụng bạch mao, vô cữu.",
+     "dichNghia": "Hào Sáu Đầu: Trải dùng cỏ tranh trắng, không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Khô dương sinh đề, lão phu đắc kỳ nữ thê vô bất lợi.",
+     "dichNghia": "Hào Chín Hai: Cây Dương khô mọc rễ, chồng già được vợ con gái, không gì không lợi."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Đống nạo hung!.",
+     "dichNghia": "Hào Chín Ba: Cột ỏe, hung!."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Đống long cát, hữu tha, lận.",
+     "dichNghia": "Hào Chín Tư: cột cao, tốt; có khí khác, đáng tiếc."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Khô dương sinh huê, lão phụ đắc kỳ sĩ phu, vô cữu vô dự.",
+     "dichNghia": "Hào Chín Năm: Cây dương khô mọc hoa, vợ già được chồng con trai, không lỗi không khen."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Quả thiệp, diệt đính, hung, vô cữu.",
+     "dichNghia": "Hào Sáu Trên: Quá lội ngập đỉnh đầu, hung, không lỗi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 29,
+   "tenTrongSach": "Tập Khảm",
+   "loiQue": {
+    "dichAm": "Tập Khảm hữu phu duy tâm, hanh, hành hữu thượng.",
+    "dichNghia": "Quẻ Khảm kép, có tin, bui lòng, hanh, đi có chuộng."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Tập Khảm, nhập vu Khảm tãm hung!.",
+     "dichNghia": "Hào Sáu Đầu: Chỗ hiểm kép, vào cái hố trong chỗ hiểm, hung!."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Khảm hữu hiểm, cầu tiểu đắc.",
+     "dichNghia": "Hào Chín Hai: Chỗ trũng có sự hiểm, tìm hơi được."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Lai chi khảm khảm, hiểm thả chẩm, nhập vu khảm tãm, vật dụng.",
+     "dichNghia": "Hào Sáu Ba: Lại đi hiểm hiểm, hiểm vào gối, vào cái hố của hiểm, chớ dùng."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Tôn tửu, quỹ nhị, dụng phẫu, nạp ước tự dũ chung vô cữu.",
+     "dichNghia": "Hào Sáu Tư: Chén rượu, rá xôi, thêm dùng hồ sành, nộp ước tự cửa sổ tròn, sau chót không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Khảm bất doanh, chỉ ký bình, vô cữu.",
+     "dichNghia": "Hào Chín Năm: Chỗ trũng chẳng đầy, đến đã phẳng, không lỗi."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Hệ dụng huy chiền, chỉ vu tòng cức, tam tuế bất đắc, hung!.",
+     "dichNghia": "Hào Sáu Trên: Trói dùng chạc thừng, đặt ở bụi gai, ba năm chẳng được, hung!."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 30,
+   "tenTrongSach": "Ly",
+   "loiQue": {
+    "dichAm": "Ly lợi trinh, hanh, xúc tẫn ngưu, cát.",
+    "dichNghia": "Quẻ Ly về sự chính, hanh, nuôi trâu cái, tốt."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Lý thác nhiên, kinh chi vô cữu.",
+     "dichNghia": "Hào Chín Đầu: Xéo bừa vậy, kính đó không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Hoàng Ly, nguyên cát.",
+     "dichNghia": "Hào Sáu Hai: Vàng sáng, cả tốt."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Nhật trắc chi ly, bất cổ phẫu nhi ca, tắc đại diệt chi ta, hung!.",
+     "dichNghia": "Hào Chín Ba: Sự sáng của mặt trời dé. Chẳng gõ chậu sành mà hát, thì là cả già mà than, hung!."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Đột như kỳ lai như, phần như, tử như, khí như!.",
+     "dichNghia": "Hào Chín Tư: Đột như thửa lai vậy, cháy vậy, chết vậy, bỏ vậy!."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Thế đà nhược! Thích ta nhược! Cát!.",
+     "dichNghia": "Hào Sáu Năm: Nước mắt giàn giụa vậy, ngậm ngùi than vậy, tốt!."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Vương dụng xuất chinh, hữu giá, chiết thủ, hoạch phi kỳ xú, vô cữu.",
+     "dichNghia": "Hào Chín Trên: Vua dùng ra đánh, có sự tốt, bẻ đầu, bắt chẳng phải loài, không lỗi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 31,
+   "tenTrongSach": "Hàm",
+   "loiQue": {
+    "dichAm": "Hàm hanh, lợi trinh, thú nữ, cát.",
+    "dichNghia": "Quẻ Hàm hanh, lợi chính, lấy con gái, tốt."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Hàm kỳ mẫu.",
+     "dichNghia": "Hào Sáu Đầu: Cảm thửa ngón chân cái."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Hàm kỳ phi, hung! Cư cát!",
+     "dichNghia": "Hào Sáu Hai: Cảm thửa bụng chân, hung! Ở yên, tốt!"
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Hàm kỳ cổ, chấp kỳ tuỳ, vãng lận.",
+     "dichNghia": "Hào Chín Ba: Cảm thửa đùi, giữ thửa sự theo, đi thì đáng tiếc."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Trinh cát, hối vong; đồng đồng vãng lai, bằng tòng nhĩ tư.",
+     "dichNghia": "Hào Chín Tư: Chính bền thì tốt, sự ăn năn sẽ mất; săng sắc đi lại, bạn theo sự nghĩ của mày."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Hàm kỳ môi, vô hối.",
+     "dichNghia": "Hào Chín Năm: Cảm thửa thăn thịt, không ăn năn."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Hàm kỳ phụ, giáp, thiệt.",
+     "dichNghia": "Hào Sáu Trên: Cảm thửa xương má, mép, lưỡi."
+    }
+   ],
+   "nguon": "Wikisource, đối chiếu PDF"
+  },
+  {
+   "so": 32,
+   "tenTrongSach": "Hằng",
+   "loiQue": {
+    "dichAm": "Hằng hanh, vô cữu, lợi trinh, lợi hữu du vãng.",
+    "dichNghia": "Quẻ Hằng hanh, lợi về sự chính, lợi có thửa đi."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Tuấn Hằng, trinh hung, vô du lợi.",
+     "dichNghia": "Hào Sáu Đầu: Đào sâu sự thường, trinh cũng hung, không thửa lợi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Hối vong.",
+     "dichNghia": "Hào Chín Hai: Sự ăn năn mất."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Bất hằng kỳ đức, hoặc thừa chi tu, trinh lận.",
+     "dichNghia": "Hào Chín Ba: Chẳng thường thửa đức, hoặc vâng đấy thẹn, trinh cũng đáng tiếc."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Điền vô cầm.",
+     "dichNghia": "Hào Chín Tư: Săn không loài cầm."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Hằng kỳ đức, trinh, phụ nhân cát, phu tử hung.",
+     "dichNghia": "Hào Sáu Năm: Thường thửa đức, chính, đàn bà tốt, đàn ông hung."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Chấn hằng, hung.",
+     "dichNghia": "Hào Sáu Trên: Xốc thường, hung."
+    }
+   ],
+   "nguon": "Wikisource, đối chiếu PDF"
+  },
+  {
+   "so": 33,
+   "tenTrongSach": "Độn",
+   "loiQue": {
+    "dichAm": "Độn hanh, tiểu lợi trinh.",
+    "dichNghia": "Quẻ độn hanh, nhỏ lợi trinh."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Độn vỹ, lệ! Vật dụng hữu du vãng.",
+     "dichNghia": "Hào Sáu Đầu: Trốn đuôi, nguy! Chớ dùng có thửa đi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Chấp chi dụng hoàng ngưu chi cách, mạc chi thắng thoát.",
+     "dichNghia": "Hào Sáu Hai: Giữ đó, dùng da trâu vàng không ai trút nổi?."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Hệ độn, hữu tật, lệ! Xúc thần thiếp, cát.",
+     "dichNghia": "Hào Chín Ba: Vướng trốn, có tật nguy! Nuôi đầy tớ nàng hầu, tốt."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu tứ: Hiếu độn, quân tử cát, tiểu nhân phủ.",
+     "dichNghia": "Hào Chín Tư: Yêu trốn, đấng quân tử tốt, kẻ tiểu nhân không."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu ngũ: Gia Độn, trinh cát.",
+     "dichNghia": "Hào Chín Năm: Tốt trốn, chính tốt."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Phì độn, vô bất lợi.",
+     "dichNghia": "Hào Chín Trên: Béo trốn, không gì không lợi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 34,
+   "tenTrongSach": "Đại Tráng",
+   "loiQue": {
+    "dichAm": "Đại tráng lợi trinh.",
+    "dichNghia": "Quẻ Đại tráng lợi về sự chính."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Tráng vu chỉ, chinh hung, hữu phu.",
+     "dichNghia": "Hào Chín Đầu: Mạnh ở ngón chân, đi thì hung, có tin."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Trinh cát.",
+     "dichNghia": "Hào Chín Hai: Chính tốt."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Tiểu nhân dụng tráng, quân tử dụng võng, trinh lệ, đê dương xúc phiên, doanh kỳ giốc.",
+     "dichNghia": "Hào Chín Ba: Kẻ tiểu nhân dùng mạnh, đấng quân tử dùng chẳng, chính nguy! Dê đực húc giậu, mắc thửa sừng."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Trinh cát, hối vong, phiên quyết bất doanh, tráng vu đại dư chi phúc.",
+     "dichNghia": "Hào Chín Tư: Chính thì tốt, ăn năn mất, phên bựt chẳng mắc, mạnh ở vành trục xe lớn."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Táng dương vu dị, vô hối.",
+     "dichNghia": "Hào Sáu Năm: Mất dê ở sự dễ không ăn năn."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng lục: Đê dương xúc phiên, bất năng thoái, bất năng toại, vô du lợi, gian tắc cát.",
+     "dichNghia": "Hào Sáu Trên: Dê đực húc giậu, chẳng hay lui, chẳng hay toại, không thửa lợi, khó thì tốt."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 35,
+   "tenTrongSach": "Tấn",
+   "loiQue": {
+    "dichAm": "Tấn, khang hầu dụng tích mã phồn thứ, trú nhật tam tiếp.",
+    "dichNghia": "Quẻ Tấn, tước hầu yên dừng cho ngựa giậm nhiều, ban ngày ba lần tiếp."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Tấn như, tồi như, trinh cát, võng phu, dạ vô cữu.",
+     "dichNghia": "Hào Sáu Đầu; Dường tiến lên vậy, dường đun lại vậy, chính thì tốt, chẳng tin, khoan thai không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Tấn như, sầu như, trinh cát, thụ tư giới phúc vu kỳ vương mẫu.",
+     "dichNghia": "Hào Sáu Hai: Dường tiến vậy, dường sầu vậy, chính thì tốt, nhận phúc lớn ấy chưng thửa bà nội."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Chúng doãn, hối vong.",
+     "dichNghia": "Hào Sáu Ba: Mọi người tin, ăn năn mất."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Tấn như, thạch thử trinh lệ.",
+     "dichNghia": "Hào Chín Tư: Dường tiến vậy, con chuột đồng, chính bền, nguy!."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Hối vong, thất đắc vật tuất, vãng cát, vô bất lợi.",
+     "dichNghia": "Hào Sáu Năm: Ăn năn mất, mất được chớ lo, đi thì tốt, không gì không lợi."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Tấn kỳ giốc, duy dụng phạt ấp, lệ! Cát vô cữu, trinh lận.",
+     "dichNghia": "Hào Chín Trên: Tiến thửa sừng, bui dùng đánh làng, lo thì tốt, không lỗi, trinh thì đáng tiếc."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 36,
+   "tenTrongSach": "Minh Di",
+   "loiQue": {
+    "dichAm": "Minh di lợi gian trinh.",
+    "dichNghia": "Quẻ Minh di lợi về khó nhọc trinh chính."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Minh di vu phi, thùy kỳ dực; quân tử vu hành, tam nhật bất thực; hữu du vãng; chủ nhân hữu ngôn.",
+     "dichNghia": "Hào Chín Đầu: Sáng đau chưng bay; đủ thửa cánh; đấng quân tử chưng đi, ba ngày chẳng ăn; có thửa đi; người chủ có nói."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Minh di, di vu tả cổ, dụng chửng, mã tráng cát.",
+     "dichNghia": "Hào Sáu Hai: Sáng đau, đau ở đùi bên tả, dùng cứu, ngựa mạnh tốt."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Minh di vu nam thù, đắc kỳ đại thủ, bất khả tật trinh.",
+     "dichNghia": "Hào Chín Ba: Sáng đau chưng cuộc săn bên nam được thửa đầu lớn, chẳng khá kíp chính."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Nhập vu tả phúc, hoạch minh di chi tâm, vu xuất môn định.",
+     "dichNghia": "Hào Sáu Tư: Vào chưng bụng bên tả được cái lòng sáng đau: chưng ra cửa sân."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Cơ Tử chi minh di, lợi trinh.",
+     "dichNghia": "Hào Sáu Năm, ông Cơ Tử chưng sáng đau, lợi về chính bền."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Bất minh hối; sơ đăng vu thiên, hậu nhập vu địa.",
+     "dichNghia": "Hào Sáu Trên: Chẳng sáng; tối đầu lên chưng trời, sau vào chưng đất."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 37,
+   "tenTrongSach": "Gia Nhân",
+   "loiQue": {
+    "dichAm": "Gia nhân lợi nữ trinh.",
+    "dichNghia": "Quẻ gia nhân lợi về gái chính."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Nhàn hữu gia, hối vong.",
+     "dichNghia": "Hào Chín Đầu: Ngăn ngừa có nhà, ăn năn mất."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Vô du toại, tại trung quỹ, trinh cát.",
+     "dichNghia": "Hào Sáu Hai: không thửa thỏa, ở trong, chủ việc ăn uống, chính tốt."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Gia nhân hạc hạc, hối, lệ, cát: phu tử hy hy. chung lận.",
+     "dichNghia": "Hào Chín Ba: Người nhà nem nép (?), hối dữ, tốt; vợ con hơn hớn, sau chót thẹn tiếc."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Phú gia, đại cát.",
+     "dichNghia": "Hào Sáu Tư: Giàu nhà, cả tốt."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Vương cách hữu gia, vật, tuất cát.",
+     "dichNghia": "Hào Chín Năm: Vua đến có nhà, chớ lo, tốt."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Hữu phu uy như, chung cát.",
+     "dichNghia": "Hào Chín Trên: Có tin, dường oai nghiêm vậy, trọn tốt."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 38,
+   "tenTrongSach": "Khuê",
+   "loiQue": {
+    "dichAm": "Khuê, tiểu sự cát.",
+    "dichNghia": "Quẻ Khuê, việc nhỏ tốt."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ cửu: Hối vong: táng mã, vật trục, tự phục, kiến ác nhân, vô cữu.",
+     "dichNghia": "Hào Chín Đầu: Ăn năn mất, mất ngựa, chớ đuổi theo tự nhiên trở lại, thấy người ác, không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Ngộ chủ vu hạng, vô cữu.",
+     "dichNghia": "Hào Chín Hai: Gặp chúa ở ngõ, không lỗi."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Kiến dư duệ, kỳ ngưu xiết, kỳ nhân thiên thả ty, vô sơ hữu chung.",
+     "dichNghia": "Hào Sáu Ba: Thấy xe kéo, thửa trâu kìm, thửa người gọt đầu và xẻo mũi. Không đầu, có chót."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Khuê cô, ngộ nguyên phu, giao phu, lệ, vô cữu.",
+     "dichNghia": "Hào Chín Tư: Lìa côi, gặp chàng lành, tin lẫn, nguy, không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Hối vong, quyết tông phệ phu, vãng, hà cữu?.",
+     "dichNghia": "Ăn năn mất, thửa họ cắn da, đi, lỗi gì?."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Khuê cô, kiến thỉ phụ đồ, tái quỷ nhất xa, tiên trương chi hồ, hậu thoát chi hồ, phỉ khấu, hôn cấu! Vãng, ngộ vũ tắc cát.",
+     "dichNghia": "Hào Chín Trên: Lìa cô thấy lợn đội bùn, chở ma một xe, trước giương chưng cung, sau tháo chưng cung, chẳng phải giặc, dâu gia, đi, gặp mưa thì tốt."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 39,
+   "tenTrongSach": "Kiển",
+   "loiQue": {
+    "dichAm": "Kiển lợi Tây Nam, bất lợi Đông Bắc, lợi kiến đại nhân trinh cát.",
+    "dichNghia": "Quẻ Kiển, lợi Tây Nam không lợi Đông Bắc, lợi về sự thấy người lớn, chính thì tốt."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ lục: Vãng kiển, lai dự.",
+     "dichNghia": "Hào Sáu Đầu: Đi kiển, lại khen."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Vương thần kiển kiển, phỉ cung chi cố.",
+     "dichNghia": "Hào Sáu Hai: Tôi vua kiển kiển, chẳng phải cớ của mình."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Vãng kiển lai phản.",
+     "dichNghia": "Hào Chín Ba: Đi kiển lại thì lại."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Vãng kiển lai liên.",
+     "dichNghia": "Hào Sáu Tư: Đi kiển, lại thì liền."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu ngũ: Đại kiển bằng lai.",
+     "dichNghia": "Hào Chín Năm: Cả Kiển bạn lại."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Vãng kiển lai thạc, cát, lợi kiến đại nhân.",
+     "dichNghia": "Hào Sáu trên: Đi kiển lại lớn, tốt, lợi về sự thấy người lớn."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 40,
+   "tenTrongSach": "Giải",
+   "loiQue": {
+    "dichAm": "Giải lợi Tây Nam, vô sở vãng, kỳ lai phục, cát, hữu du vãng, túc cát.",
+    "dichNghia": "Quẻ Giải lợi về phương Tây Nam, không thửa đi, thì lại lại, có thửa đi, sớm thì tốt."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Vô cữu.",
+     "dichNghia": "Hào Sáu Đầu: Không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Điền hoạch tam hồ, đắc hoàng thỉ, trinh cát.",
+     "dichNghia": "Hào Chín Hai: Săn được ba con cáo, được tên vàng, chính bền thì tốt."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Phụ thả thừa, trí khấu chí, trinh lận.",
+     "dichNghia": "Hào Sáu Ba: Đội và cưỡi, dắt giặc đến, chính bền cũng đáng tiếc."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Giải nhi mẫu, bằng chi tư phu.",
+     "dichNghia": "Hào Chín Tư: Giải ngón chân cái mày, bằng đến ấy tin."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Quân tử duy hữu giải, cát, hữu phu vu tiểu nhân.",
+     "dichNghia": "Hào Sáu Năm: Đấng quân tử chỉ có giải, tốt, có tin chưng kẻ tiểu nhân."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng lục: Công dụng xạ chuẩn vu cao dung chi thượng, hoạch chi, vô bất lợi.",
+     "dichNghia": "Hào Sáu Trên: Ông dùng bắn chim cắt ở trên, tường cao, được nó, không gì không lợi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 41,
+   "tenTrongSach": "Tổn",
+   "loiQue": {
+    "dichAm": "Tổn hữu phu, nguyên cát, vô cữu, khả trinh, lợi hữu du vãng.",
+    "dichNghia": "Quẻ Tổn, có tin, cả tốt, không lỗi, khá trinh, lợi có thửa đi."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Dĩ sự, xuyền vãng, vô cữu, chước tổn chi.",
+     "dichNghia": "Hào Chín Đầu: Xong việc, mau đi, không lỗi, châm chước mà bớt đấy."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Lợi trinh, chinh hung! Phất tổn, ích chi.",
+     "dichNghia": "Hào Chín Hai: Lợi về chính bền, đi thì hung! Chớ bớt, thêm đấy!."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Tam nhân hành tắc tổn nhất nhân, nhất nhân hành tắc đắc kỳ hữu.",
+     "dichNghia": "Hào Sáu Ba: Ba người đi thì tổn một người, một người đi thì được thửa bạn."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Tổn kỳ tật, sử xuyền hữu hỷ, nguyên cát, vô cữu.",
+     "dichNghia": "Hào Sáu Tư: Bớt thửa tật, khiến chóng có mừng, cả tốt, không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Hoặc ích chi thập bằng chi quy, phất khắc vi, nguyên cát.",
+     "dichNghia": "Hào Sáu Năm: Hoặc ích cho đấy, chưng con rùa mười “bằng” chẳng hay trái, cả tốt!."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Phất tổn, ích chi, vô cữu, trinh cát, lợi hữu du vãng, đắc thần vô gia.",
+     "dichNghia": "Hào Chín Trên: Chẳng bớt, thêm đấy, không lỗi, chính bền tốt, lợi có thửa đi, được bề tôi không nhà."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 42,
+   "tenTrongSach": "Ích",
+   "loiQue": {
+    "dichAm": "Ích lợi hữu du vãng, lợi thiệp đại xuyên.",
+    "dichNghia": "Quẻ Ích lợi có thửa đi, lợi về sang sông lớn."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Lợi dụng vi đại tác, nguyên cát, vô cữu.",
+     "dichNghia": "Hào Chín Đầu: Lợi dùng làm việc lớn, cả tốt, không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Hoặc ích chi thập bằng chi qui, phất khắc vi vĩnh trinh cát, vương dụng hưởng vu đế, cát!.",
+     "dichNghia": "Hào Sáu Hai: Hoặc ích đấy, chưng rùa mười bằng chẳng hay trái, vĩnh viễn chính bền, tốt, vua dùng hưởng chưng trời, tốt!."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Ích chi, dụng hung sự, vô cữu, hữu phu, trung hàng, cáo công dụng khuê.",
+     "dichNghia": "Hào Sáu Ba: Ích đấy, dùng việc hung, không lỗi, có tin, đường giữa, bảo tước Công dùng ngọc khuê."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Trung hành, cáp công tòng, lợi dụng vi y thiên quốc.",
+     "dichNghia": "Hào Sáu Tư: Đường giữa, tâu tước công theo, lợi dụng làm tựa, dời nước."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Hữu phu, huệ tâm, vật vấn, nguyên cát, hữu phu, huệ ngã đức.",
+     "dichNghia": "Hào Chín Năm: Có tin lòng ơn, chớ hỏi, cả tốt, có tin, ơn đức ta."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Mạc ích chi, hoặc kích chi, lập tâm vật hằng, hung!.",
+     "dichNghia": "Hào Chín Trên: Chẳng ích nó, hoặc đánh nó, lập tâm chớ thường hung!."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 43,
+   "tenTrongSach": "Quải",
+   "loiQue": {
+    "dichAm": "Quyết, dương vu vương đình, phu hiệu hữu lệ. Cáo tự ấp, bất lợi tức nhưng, lợi hữu du vãng.",
+    "dichNghia": "Quẻ Quải, giơ chưng sân vua, tin gọi, có nguy. Bảo từ làng, chẳng lợi tới quân, lợi có thửa đi."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Tráng vu tiền chỉ, vãng bất thắng, vi cữu.",
+     "dichNghia": "Hào Chín Đầu: Mạnh chưng ngón chân trước, đi chẳng được, là lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Dịch hào, mộ dạ hữu nhung, vật tuất.",
+     "dichNghia": "Hào Chín Hai: Sợ kêu, đêm hôm có quân, chớ ngại."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Tráng vu cưu, hữu hung, quân tử quải quải, độc hành ngộ vũ, nhược nhu, hữu uấn, vô cữu.",
+     "dichNghia": "Hào Chín Ba: Mạnh chưng gồ má, có sự hung, đấng quân tử quyết quyết, đi một mình, gặp mưa, dường ướt, có giận, không lỗi."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Điến vô phu, kỳ hành từ thư, khiên dương, hối vong, văn ngôn bất tín.",
+     "dichNghia": "Hào Chín Tư: Đít không da, thửa đi chật vật, dắt dê, ăn năn mất, nghe nói chẳng tin."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Nghiễn lục quải quải, trung hàng vô cữu.",
+     "dichNghia": "Hào Chín Năm: Rau sam quyết quyết, đường giữa không lỗi."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Vô hào, chung hữu hung.",
+     "dichNghia": "Hào Sáu Trên: Không kêu, sau chót có hung."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 44,
+   "tenTrongSach": "Cấu",
+   "loiQue": {
+    "dichAm": "Cấu, nữ tráng, vật dụng thú nữ.",
+    "dichNghia": "Quẻ Cấu, con gái mạnh, chớ dùng lấy con gái."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Hệ vu kim nỷ, trinh cát, hữu du vãng, kiến hung, luy thỉ phu chích chúc.",
+     "dichNghia": "Hào Sáu Đầu: Buộc chưng neo sắt, chính tốt, có thửa đi, thấy hung, con lợn còm tin nhảy nhót."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Bao hữu ngư, vô cữu, bất lợi tân.",
+     "dichNghia": "Hào Chín Hai: Bọc có cá, không lỗi chẳng lợi khách."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Điến vô phu, kỳ hành từ thư, lệ! Vô đại cữu.",
+     "dichNghia": "Hào Chín Ba: Đít không da, thửa đi chật vật, nguy! Không lỗi lớn."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Bao vô ngư, khởi hung.",
+     "dichNghia": "Hào Chín Tư: Bọc không cá, dấy hung."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Dĩ kỷ bảo qua, hàm chương, hữu vẫn tự thiên.",
+     "dichNghia": "Hào Chín Năm: lấy cây kỷ bọc quả dưa, ngậm văn vẻ, có sa tự trời."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Cầu kỳ giốc, lận, vô cữu.",
+     "dichNghia": "Hào Chín Trên: Gặp thửa sừng, đáng tiếc, không lỗi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 45,
+   "tenTrongSach": "Tụy",
+   "loiQue": {
+    "dichAm": "Tụy hanh, vương cách hữu miếu.",
+    "dichNghia": "Quẻ Tụy hanh, vua đến có miếu."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Hữu phu, bất chung, nãi loạn, nãi tụy, nhược hào, nhất ác vi tiếu, vật tuất, vãng vô cữu.",
+     "dichNghia": "Hào Sáu Đầu: Có tin, không chót, bèn loạn, bèn họp, bằng kêu, một nắm làm cười, chớ lo, đi không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Dẫn cát, vô cữu, phu nãi lợi, dụng Thược.",
+     "dichNghia": "Hào Sáu Hai: Dẫn tốt, không lỗi, tin bèn lợi, dùng tế Thược."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Tụy như, tư như, vô du lợi, vãng vô cữu, tiểu lận.",
+     "dichNghia": "Hào Sáu Ba: Dường họp vậy, dường than vậy không thửa lợi, đi không lỗi, hơi tiếc."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Đại cát, vô cữu.",
+     "dichNghia": "Hào Chín Tư: Cả tốt, không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Tụy hữu vị, vô cữu, phỉ phu, nguyên vĩnh trinh hối vong.",
+     "dichNghia": "Hào Chín Năm: Họp có ngôi, không lỗi, chẳng tin, cả, dài, chính, ăn năn mất."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Tê tư, thế di, vô cữu.",
+     "dichNghia": "Hào Sáu Trên: Than thở, nước mắt, nước mũi, không lỗi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 46,
+   "tenTrongSach": "Thăng",
+   "loiQue": {
+    "dichAm": "Thăng nguyên hanh, dụng kiến đại nhân, vật tuất, nam chinh cát.",
+    "dichNghia": "Quẻ Thăng, cả hanh, dùng thấy người lớn, chớ lo, đi về phương Nam tốt."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Doãn thăng, đại cát.",
+     "dichNghia": "Hào Sáu Đầu: Tin lên, cả tốt."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Phu nãi lợi, dụng Thược, vô cữu.",
+     "dichNghia": "Hào Chín Hai: Tin bèn lợi, dùng tế Thược, không lỗi."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Thăng hư ấp.",
+     "dichNghia": "Hào Chín Ba: Lên làng trống không."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Vương dụng hưởng vu Kỳ Sơn, cát, vô cữu.",
+     "dichNghia": "Hào Sáu Tư: Vua dùng hưởng ở núi Kỳ, tốt, không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Trinh cát, thăng giai.",
+     "dichNghia": "Hào Sáu Năm: Chính bền, tốt, lên thềm."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Minh thăng, lợi vu bất tức chi trinh.",
+     "dichNghia": "Hào Sáu Trên: Tối lên, lợi về sự chính bền chẳng nghỉ."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 47,
+   "tenTrongSach": "Khốn",
+   "loiQue": {
+    "dichAm": "Khốn, hanh trinh, đại nhân cát, vô cữu, hữu ngôn bất tín.",
+    "dichNghia": "Quẻ Khốn hanh, chính bền, người lớn tốt , không lỗi, có nói không tin."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ lục: Điến khốn vu châu mộc, nhập vu u cốc, tam tuế bất thục.",
+     "dichNghia": "Hào Sáu Đầu: Đít khốn chưng trồi cây, vào chưng hang tối, ba năm chẳng thấy."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Khốn vu tửu thực, chu phất phương lai, lợi dụng hưởng tự, chinh hung, vô cữu.",
+     "dichNghia": "Hào Chín Hai: Khốn chưng rượu cơm, cái phất đỏ đương lại, lợi dùng cúng tế, đi hung không lỗi."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Khốn vu thạch, cứ vu tật lệ, nhập vu kỳ cung, bất kiến thê, hung.",
+     "dichNghia": "Hào Sáu Ba: Khốn chưng đá, vin chưng cây cà gai, vào chưng thửa buồng, chẳng thấy thửa vợ, hung."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Lai từ từ, khốn vu kim xa, lận hữu chung.",
+     "dichNghia": "Hào Chín Tư: Lại thong thả, khốn chưng xe sắt, đáng tiếc! có chót."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Ty ngoạt, khốn vu xích phất, nãi từ hữu duyệt, lợi dụng tế dự.",
+     "dichNghia": "Xẻo mũi, chặt chân, khốn chưng cái phất đỏ, bèn thong thả có đẹp lòng, lợi dụng tế tự."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng lục: Khốn vu cát lũy, vu nghiết ngột, viết: động hối, hữu hối, chinh cát.",
+     "dichNghia": "Hào Sáu Trên: Khốn chưng cây sắn dây, nhưng cheo leo, rằng: động ăn năn, có ăn năn, đi tốt."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 48,
+   "tenTrongSach": "Tỉnh",
+   "loiQue": {
+    "dichAm": "Tỉnh, cải ấp bất cải tỉnh, vô đắc vô táng, vãng lai tỉnh tỉnh.",
+    "dichNghia": "Quẻ Tỉnh, đổi làng chẳng đổi giếng, không mất không được, đi lại giếng giếng."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ lục: Tỉnh nê bất thực, cựu tỉnh vô cầm.",
+     "dichNghia": "Hào Sáu Đầu: Giếng bùn chẳng ăn, giếng cũ không chim."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Tỉnh cốc, xạ phụ, úng tệ lậu.",
+     "dichNghia": "Hào Chín Hai: Giếng hang, bắn loài ếch nhái, vò nát rò."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Tỉnh điệp bất thực, vi ngã tâm trắc, khả dụng cấp, vương minh, tịnh thụ kỳ phúc.",
+     "dichNghia": "Hào Chín Ba: Giếng trong chẳng ăn, làm sự bùi ngùi cho lòng ta, khá dùng múc nước; vua sáng, cùng chịu thửa phúc."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Tỉnh trứu, vô cữu.",
+     "dichNghia": "Hào Sáu Tư: Giếng xây bờ, không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Tỉnh liệt, hàn tuyền thực.",
+     "dichNghia": "Hào Chín Năm: Giếng mát, suối lạnh, ăn."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Tỉnh thu, vật mục, hữu phu, nguyên cát.",
+     "dichNghia": "Hào Sáu Trên: Giếng thu, chớ chùm, có tin, cả tốt."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 49,
+   "tenTrongSach": "Cách",
+   "loiQue": {
+    "dichAm": "Cách, dĩ nhật nãi phu, nguyên hanh lợi trinh, hối vong.",
+    "dichNghia": "Quẻ Cách, hết ngày bèn tin, cả hanh lợi trinh, ăn năn mất."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Củng dụng hoàng ngưu chi cách.",
+     "dichNghia": "Hào Chín Đầu: Giàng bó dùng da trâu vàng."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Dĩ nhật nãi cách chi, chinh cát, vô cữu.",
+     "dichNghia": "Hào Sáu Hai: Hết ngày bèn đổi đấy, đi tốt, không lỗi."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu tam: Chinh hung trinh lệ, cách ngôn tam tựu, hữu phu.",
+     "dichNghia": "Hào Chín Ba: Đi hung, chính nguy, nói đổi ba nên có tin."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Hối vong, hữu phu, cải mệnh cát.",
+     "dichNghia": "Hào Chín Tư: Ăn năn mất, có tin đổi mệnh tốt."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Đại nhân hổ biến, vị chiêm hữu phu.",
+     "dichNghia": "Hào Chín Năm: Người lớn cọp biến, chưa xem có tin."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Quân tử báo biến, tiểu nhân cách diện, chinh hung, cư trinh.",
+     "dichNghia": "Hào Sáu Trên: Đấng quân tử beo biến, kẻ tiểu nhân đổi mặt, đi hung, ở chính."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 50,
+   "tenTrongSach": "Đỉnh",
+   "loiQue": {
+    "dichAm": "Đỉnh nguyên cát hanh.",
+    "dichNghia": "Quẻ Đỉnh, cả tốt hanh."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Đỉnh điên chỉ, lợi xuất bĩ, đắc thiếp dĩ kỳ tử, vô cữu.",
+     "dichNghia": "Hào Sáu Đầu: Vạc chổng chân, lợi ra vật hư xấu, được, nàng hầu, lấy thửa con, không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Đỉnh hữu thật, ngã cừu hữu tật, bất ngã năng tức, cát!.",
+     "dichNghia": "Hào Chín Hai: Vạc có cái chứa, kẻ thù ta có tật, chẳng ta hay tới, tốt!."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Đỉnh nhĩ cách, kỳ hành tắc, trĩ cao bất thực, phương vũ, khuy hối, chung cát.",
+     "dichNghia": "Hào Chín Ba: Tai vạc đổi, thửa đi lấp, mỡ con chim trĩ không ăn, đang mưa, ăn năn về thiếu, trọn tốt."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Đỉnh chiết túc, phúc công tốc, kỳ hình ốc, hung!.",
+     "dichNghia": "Hào Chín Tư: Vạc gẫy chân, đổ đồ ăn của Ông, thửa tội giết kín hung!."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Đỉnh hoàng nhĩ, kim huyên, lợi trinh.",
+     "dichNghia": "Hào Sáu Năm: Vạc tai vàng, quai màu vàng, lợi về chính bền."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng cửu: Đỉnh ngọc huyên, đại cát, vô bất lợi.",
+     "dichNghia": "Hào Chín Trên: Đỉnh quai ngọc, cả tốt, không gì không lợi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 51,
+   "tenTrongSach": "Chấn",
+   "loiQue": {
+    "dichAm": "Chấn hanh, Chấn lai khích khích, tiếu ngôn ách ách, chấn kinh bách lý, bất táng chủy xưởng.",
+    "dichNghia": "Quẻ Chấn hanh, sợ lại ngơm ngớp, cười nói khanh khách, nhức kinh trăm dậm, chẳng mất môi và rượu Xưởng."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ cửu: Chấn lai khích khích, hậu tiếu ngôn ách ách cát.",
+     "dichNghia": "Hào Chín Đầu: Nhức lại ngơm ngớp, sau cười nói khanh khách, tốt."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Chấn lai lệ ức, táng bối, tê vu cửu lăng, vật trục, thất nhật đắc.",
+     "dichNghia": "Hào Sáu Hai: Nhức lại, nguy đồ (?) mất của, lên chưng chín gò, chớ đuổi, bảy ngày được."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Chấn tô tô, chấn hành vô sảnh.",
+     "dichNghia": "Hào Sáu Ba: Nhức, thom thỏm, nhức đi, không tội."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Chấn toại nê.",
+     "dichNghia": "Hào Chín Tư: Nhức bèn đắm."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Chấn vãng lai lệ, ức vô táng hữu.",
+     "dichNghia": "Hào Sáu Năm: Nhức đi lại nguy, đồ (?) không mất cái có."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Chấn tắc tác, thị quắc quắc, chinh hung chấn bất vu kỳ cung, vu kỳ lân, vô cữu, hôn cấu hữu ngôn.",
+     "dichNghia": "Hào Sáu Trên: Nhức xơ xác, trông ngơ ngác, đi thì hung; nhức chẳng chưng thửa mình, chưng thửa láng giềng, không lỗi, dâu gia có nói."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 52,
+   "tenTrongSach": "Cấn",
+   "loiQue": {
+    "dichAm": "Cấn kỳ bối, bất hoạch kỳ thân, hành kỳ đình, bất kiến kỳ nhân, vô cữu.",
+    "dichNghia": "Đậu thửa lưng, chẳng được thửa mình, đi thửa sân, chẳng thấy thửa người, không lỗi."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Cấn kỳ chỉ, vô cữu, lợi vĩnh trinh.",
+     "dichNghia": "Hào Sáu Đầu: Đậu thửa ngón chân, không lỗi, lợi về dài lâu chính bền."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục nhị: Cấn kỳ phì, bất chửng kỳ tùy, kỳ tâm bất khoái.",
+     "dichNghia": "Hào Sáu Hai: Đậu thửa bụng chân, chẳng cứu thửa theo, thửa lòng chẳng sướng."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu tam: Cấn kỳ hạn, liệt kỳ di, lệ huân tâm.",
+     "dichNghia": "Hào Chín Ba: Đậu thửa hạn, xé thửa thăn, nguy hun lòng."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Cấn kỳ thân, vô cữu.",
+     "dichNghia": "Hào Sáu Tư: Đậu thửa mình, không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Cấn kỳ phụ ngôn hữu tự, hối vong.",
+     "dichNghia": "Hào Sáu Năm: Đậu thửa mép, nói có thứ tự, ăn năn mất."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Đôn Cấn, cát.",
+     "dichNghia": "Hào Chín Trên: Dầy đậu, tốt."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 53,
+   "tenTrongSach": "Tiệm",
+   "loiQue": {
+    "dichAm": "Tiệm, nữ qui, cát, lợi trinh.",
+    "dichNghia": "Quẻ Tiệm, con gái về, tốt, lợi về chính bền."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Hồng tiệm vu can, tiểu tử lệ, hữu ngôn, vô cữu.",
+     "dichNghia": "Hào Sáu Đầu: Con sếu tiến chưng bến, trẻ nhỏ nguy, có nói, không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Hồng tiệm vu bàn, ẩm thực hãn hãn.",
+     "dichNghia": "Hào Sáu Hai: Con sếu tiến chưng tảng đá, ăn uống hơn hớn."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu tam: Hồng tiệm vu lục, phu chinh bất phục, phụ dựng bất dục, hung, lợi ngự khấu.",
+     "dichNghia": "Hào Chín Ba: Con sếu tiến chưng đất liền, chồng đi chẳng lại, vợ chửa chẳng nuôi, hung, lợi về chống giặc."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Hồng tiệm vu mộc, hoặc đắc kỳ giốc, vô cữu.",
+     "dichNghia": "Hào Sáu Tư: Con sếu tiến chưng cây, hoặc được thửa cành ngang, không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Hồng tiệm vu lăng, phụ tam tuế bất dựng, chung mạc chi thắng, cát.",
+     "dichNghia": "Hào Chín Năm: Con sếu tiến chưng gò, vợ ba năm chẳng chửa, trọn chẳng gì thắng, tốt."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Hồng tiệm vu quỳ, kỳ vũ khả dụng vi nghi, cát.",
+     "dichNghia": "Hào Chín Trên: con sếu tiến chưng đường mây, lông nó khá dùng làm miều cờ, tốt."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 54,
+   "tenTrongSach": "Qui Muội",
+   "loiQue": {
+    "dichAm": "Qui muội chinh hung, vô du lợi.",
+    "dichNghia": "Quẻ Qui muội, đi hung không thửa lợi."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Quy muội dĩ đệ, bí năng lý, chinh cát.",
+     "dichNghia": "Hào Chín Đầu: Em gái về nhà chồng bằng vợ lẽ, què biết xéo, đi tốt."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Diểu năng thị, lợi u nhân chi trinh.",
+     "dichNghia": "Hào Chín Hai: Chột biết trông, lợi về sự chính bền của bậc u nhân."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Qui muội dĩ tu, phản qui dĩ đệ.",
+     "dichNghia": "Hào Sáu Ba: Em gái về bằng sự đợi, lại về bằng vợ lẽ."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Qui muội khiên kỳ, trì qui hữu thì.",
+     "dichNghia": "Hào Chín Tư: Em gái về nhà chồng lỗi hẹn, chậm về có thời."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Đế Ất qui muội, kỳ quân chi quệ, bất như kỳ đệ chi quệ lương, nguyệt cơ vọng, cát!.",
+     "dichNghia": "Hào Sáu Năm: Vua Đế Ất gả chồng em gái, vạt áo của vua nó không đẹp bằng vạt áo của vợ lẽ nó. Mặt trăng hầu tuần vọng, tốt!."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Nữ thừa khuông, vô thật: sĩ khuê dương vô huyết; vô du lợi.",
+     "dichNghia": "Hào Sáu Trên: Con gái vâng giỏ, không đồ đựng; con trai giết dê, không máu; không thửa lợi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 55,
+   "tenTrongSach": "Phong",
+   "loiQue": {
+    "dichAm": "Phong hanh, vương cách chi, vật ưu nghi nhật trung.",
+    "dichNghia": "Quẻ Phong hanh thông, vua đến đấy, chớ lo, nên mặt trời giữa."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Ngộ kỳ phối chủ, tuy tuần vô cữu, vãng hữu thượng.",
+     "dichNghia": "Hào Chín Đầu: Gặp thửa chủ sánh dẫn đều không lỗi, đi có chuộng."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Phong kỳ bộ, nhật trung kiến Đẩu, vãng đắc nghi tật, hữu phu phát nhược, cát.",
+     "dichNghia": "Hào Sáu Hai: Thịnh thửa trướng mặt trời giữa thấy sao Đẩu, đi được ngờ ghét, có tin dường mở ra vậy tốt."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Phong kỳ bái, nhật trung kiến mạt, chiết kỳ hữu quăng, vô cữu.",
+     "dichNghia": "Hào Chín Ba: Thịnh thửa màn, mặt trời giữa thấy sao Mạt, gãy thửa cánh tay phải, không lỗi."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Phong kỳ bộ, nhật trung kiến Đẩu, ngộ kỳ di chủ, cát.",
+     "dichNghia": "Hào Chín Tư: Thịnh thửa trướng, mặt trời giữa thấy sao Đẩu, gặp thửa chủ ngang tốt."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Lai chương hữu khánh dự, cát.",
+     "dichNghia": "Hào Sáu Năm: Lại đẹp có phúc khen, tốt."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Phong kỳ ốc, bộ kỳ gia, khuy kỳ hộ, khuých kỳ vô nhân, tam tuế bất thục, hung.",
+     "dichNghia": "Hào Sáu Trên: Thịnh thửa mái, che thửa nhà nhòm thửa cửa, hiu quạnh thửa không người, ba năm chẳng thấy, hung."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 56,
+   "tenTrongSach": "Lữ",
+   "loiQue": {
+    "dichAm": "Lữ tiểu hanh, lữ trinh cát.",
+    "dichNghia": "Quẻ Lữ nhỏ hanh thông sự đi đường chính bền tốt."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Lữ tỏa tỏa, tư kỳ sơ thủ tai.",
+     "dichNghia": "Hào Sáu Đầu: Hành lữ nhỏ mọn, ấy là cái lấy vạ."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Lữ tức thứ, hoài kỳ tư, đắc đồng bộc trinh.",
+     "dichNghia": "Hào Sáu Hai: Hành lữ tới chỗ trọ, ôm thửa của, được thằng nhỏ, đầy tớ chính bền."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Lữ phần kỳ thứ, táng kỳ đồng bộc, trinh lệ.",
+     "dichNghia": "Hào Chín Ba: Hành lữ cháy thửa nhà trọ, mất thửa thằng nhỏ, đầy tớ, chính bền nguy."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Lữ vu xử, đắc kỳ tư phủ, ngã tâm bất khoái.",
+     "dichNghia": "Hào Chín Tư: Hành lữ chưng ở, được thửa của búa, lòng ta chẳng sướng."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Xã trĩ, nhất thỉ vong, chung dĩ dự mệnh.",
+     "dichNghia": "Hào Sáu Năm: Bắn chim trĩ, một phát tên mất, trọn lấy khen mệnh."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Điểu phần kỳ sào, lữ nhân tiên tiếu, hậu hào diêu, táng ngưu vu dị, hung!.",
+     "dichNghia": "Hào Chín Trên: Chim cháy thửa tổ, kẻ hành lữ trước cười, sau kêu gào, mất trâu chưng dễ dàng, hung!."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 57,
+   "tenTrongSach": "Tốn",
+   "loiQue": {
+    "dichAm": "Tốn tiểu hanh, lợi hữu du vãng, lợi kiến đại nhân.",
+    "dichNghia": "Quẻ Tốn nhỏ hanh thông, lợi có thửa đi, lợi thấy người lớn."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Tiến thoái, lợi vũ nhân chi trinh.",
+     "dichNghia": "Hào Sáu Đầu: Tiến lui, lợi về sự chính bền của người võ."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Tốn tại sàng hạ, dựng sử vu phân nhược, cát! Vô cữu!.",
+     "dichNghia": "Hào Chín Hai: Nhún ở dưới giường , dùng thày bói, thày cúng bời bời vậy, tốt! Không lỗi!."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Tần tốn lận.",
+     "dichNghia": "Hào Chín Ba: Liền nhún, đáng tiếc."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Hối vong, điền hoạch tam phẩm.",
+     "dichNghia": "Hào Sáu Tư: Ăn năn mất, săn được ba phẩm."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu ngũ: Trinh cát, hối vong, vô bất lợi, vô sơ hữu chung, tiên canh tam nhật, hậu canh tam nhật, cát.",
+     "dichNghia": "Hào Chín Năm: Chính bền tốt, ăn năn mất, không gì không lợi, không đầu có chót, trước canh ba ngày, sau canh ba ngày tốt!."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Tốn tại sàng hạ, táng kỳ tư phủ, hung!.",
+     "dichNghia": "Hào Chín Trên: Nhún ở dưới giường, mất thửa của búa, hung!."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 58,
+   "tenTrongSach": "Đoái",
+   "loiQue": {
+    "dichAm": "Đoái hanh lợi trinh.",
+    "dichNghia": "Quẻ Đoái hanh, lợi về chính bền."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Hòa đoái, cát!.",
+     "dichNghia": "Hào Chín Đầu: Hòa đẹp lòng, tốt!."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Phu đoái cát, hối vong.",
+     "dichNghia": "Hào Chín Hai: Tin đẹp lòng, tốt, ăn năn mất."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Lai đoái, hung!.",
+     "dichNghia": "Hào Sáu Ba: Lại đẹp lòng hung!."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Thượng đoái, vị ninh, giới tật, hữu hỷ.",
+     "dichNghia": "Hào Chín Tư: Đắn đo đẹp lòng chưa yên, thẳng ghét, có mừng."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Phu vu bác, hữu lệ.",
+     "dichNghia": "Hào Chín Năm: Tin chưng đẽo, có nguy."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Dẫn đoái.",
+     "dichNghia": "Hào Sáu Trên: Dẫn đẹp lòng."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 59,
+   "tenTrongSach": "Hoán",
+   "loiQue": {
+    "dichAm": "Hoán hanh, vương cách hữu miếu, lợi thiệp đại xuyên, lợi trinh.",
+    "dichNghia": "Quẻ Hoán hanh, vua đến có miếu, lợi sang sông lớn, lợi về chính bền."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Chửng mã tráng, cát.",
+     "dichNghia": "Hào Sáu Đầu: Vớt ngựa mạnh, tốt."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: hoán bôn kỳ ngột, hối vong.",
+     "dichNghia": "Hào Chín Hai: Tan chạy thửa ghế! Ăn năn mất."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Hoán kỳ cung, vô hối.",
+     "dichNghia": "Hào Sáu Ba: Tan thửa mình, không ăn năn."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Hoán kỳ quân, nguyên cát; hoán hữu khâu, phỉ di sở tư.",
+     "dichNghia": "Hào Sáu Tư: Tan thửa đàn, cả tốt; tan có gò, chẳng phải thường thửa nghĩ."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Hoán hãn kỳ đại hiệu, hoán vương cư, vô cữu.",
+     "dichNghia": "Hào Chín Năm: Tan bồ hôi thửa hiệu lớn, tan chỗ ở của vua, không lỗi."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng cửu: hoán kỳ huyết khứ, địch, xuất, vô cữu.",
+     "dichNghia": "Hào Chín Trên: Tan thửa máu đi, rùng rợn ra, không lỗi."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 60,
+   "tenTrongSach": "Tiết",
+   "loiQue": {
+    "dichAm": "Tiết hanh, khổ tiết bất khả trinh.",
+    "dichNghia": "Quẻ Tiết hanh, sự dè dặt khổ không thể chính bền."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ cửu: bất xuất hộ đình, vô cữu.",
+     "dichNghia": "Hào Chín Đầu: Chẳng ra sân cửa, không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: bất xuất môn đình, hung.",
+     "dichNghia": "Hào Chín Hai: Chẳng ra sân cổng, hung."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Bất tiết nhược, tắc ta nhược, vô cữu.",
+     "dichNghia": "Hào Sáu Ba: Chẳng dè dặt vậy, thì than thở vậy, không lỗi."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: An tiết, hanh.",
+     "dichNghia": "Hào Sáu Tư: Yên dè dặt, hanh."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Cam tiết, cát vãng hữu thượng.",
+     "dichNghia": "Hào Chín Năm: Sự dè dặt ngọt, tốt, đi có chuộng."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Lục: Khổ tiết, trinh hung, hối vong.",
+     "dichNghia": "Hào Sáu Trên: Sự dè dặt khổ, chính bền hung, ăn năn mất."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 61,
+   "tenTrongSach": "Trung Phu",
+   "loiQue": {
+    "dichAm": "Trung phu, đồn ngư cát, lợi thiệp đại xuyên, lợi trinh.",
+    "dichNghia": "Quẻ Trung phu: Cá lợn tốt, lợi sang sông lớn, lợi về chính bền."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ cửu: Ngu cát, hữu tha, bất yên.",
+     "dichNghia": "Hào Chín Đầu: Lo tốt, có khác, chẳng yên."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Minh hạc tại âm, kỳ tử họa chi; ngã hữu hảo tước, ngô dữ nhi my chi.",
+     "dichNghia": "Hào Chín Hai: Con Hạc kêu ở chỗ tối, con nó họa đấy, ta có tước tốt, tớ cùng mày ràng đấy."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Đắc địch, hoặc cổ hoặc bãi, hoặc khấp hoặc ca.",
+     "dichNghia": "Hào Sáu Ba: Được kẻ địch, hoặc khua trống, hoặc thôi, hoặc khóc, hoặc múa."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Nguyệt cơ vọng, mã thất vong, vô cữu.",
+     "dichNghia": "Hào Sáu Tư: mặt trăng hầu tuần vọng, đôi ngựa mất , không lỗi."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu Ngũ: Hữu phu loan như, vô cữu.",
+     "dichNghia": "Hào Chín Năm: Có tin dường như co quắp vậy, không lỗi."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng Cửu: Hàn âm đăng vu thiên, Trinh hung.",
+     "dichNghia": "Hào Chín Trên: Tiếng cánh lên chưng trời, chính bền hung."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 62,
+   "tenTrongSach": "Tiểu Quá",
+   "loiQue": {
+    "dichAm": "Tiểu quá hanh, lợi trinh.",
+    "dichNghia": "Quẻ Tiểu Quá hanh, lợi về chính bền."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Phi điểu dĩ hung.",
+     "dichNghia": "Hào Sáu Đầu: Chim bay lấy hung."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Quá kỳ tổ, ngộ kỳ tỷ, bất cập kỳ quân, ngộ kỳ thần, vô cữu.",
+     "dichNghia": "Hào Sáu Hai: Quá thửa ông, gặp thửa bà; chẳng kịp thửa vua, gặp thửa bề tôi, không lỗi."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Phất quá phòng chi, tòng hoặc tường chi, hung!.",
+     "dichNghia": "Hào Chín Ba: Chẳng quá ngừa đó, theo hoặc hại đó, hung!."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Vô Cữu, phất quá ngộ chi, vãng lệ, tất giới vật dụng vĩnh trinh.",
+     "dichNghia": "Hào Chín Tư: Không lỗi chẳng quá gặp đấy, đi nguy, ắt răn, chớ dùng dài lâu chính bền."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: mật vân bất vũ, tự ngã tây giao, công dặc thủ bỉ, tại huyệt.",
+     "dichNghia": "Hào Sáu Năm: Mây dầy chẳng mưa, ở cõi tây ta, ông bắn lấy nó ở hang."
+    },
+    {
+     "hao": 6,
+     "dichAm": "thượng lục: Phất ngộ quá chi, phi điểu ly chi, hung thị vị tai sảnh.",
+     "dichNghia": "Hào Sáu Trên: Chẳng gặp, quá đấy, chim bay lìa đấy, hung, ấy rằng vạ tội."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 63,
+   "tenTrongSach": "Ký Tế",
+   "loiQue": {
+    "dichAm": "Ký Tế hanh, tiểu lợi trinh, sơ cát, chung loạn.",
+    "dichNghia": "Quẻ ký tế hanh, nhỏ lợi về chính bền, đầu tốt, chót loạn."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Cửu: Duệ kỳ luân, nhu kỳ vy, vô cữu.",
+     "dichNghia": "Hào Chín Đầu: Kéo thửa bánh xe, ướt thửa đuôi không lỗi."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Lục Nhị: Phụ táng kỳ phất, vật trục, thất nhật đắc.",
+     "dichNghia": "Hào Sáu Hai: Đàn bà mất thửa khăn trùm chớ đuổi bảy ngày được."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Cửu Tam: Cao Tông phạt Quỷ Phương, tam niên khắc chi, tiểu nhân vật dụng.",
+     "dichNghia": "Hào Chín Ba: Vua Cao Tông đánh nước Quỷ Phương, ba năm được đấy, kẻ tiểu nhân chớ dùng."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Lục Tứ: Nhu hữu y như, chung nhật giới.",
+     "dichNghia": "Hào Sáu Tư: ướt có áo giẻ, trọn ngày răn."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Cửu ngũ: Đông lân sát ngưu, bất như tây lân chi thược tế, thật thụ kỳ phúc.",
+     "dichNghia": "Hào Chín Năm: Láng giềng bên Đông giết trâu, chẳng bằng láng giềng bên Tây tế Thược, thật chịu thửa phúc."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng lục: Nhu kỳ thủ, lệ!.",
+     "dichNghia": "Hào Sáu Trên: Ướt thửa đầu, nguy!."
+    }
+   ],
+   "nguon": "PDF"
+  },
+  {
+   "so": 64,
+   "tenTrongSach": "Vị Tế",
+   "loiQue": {
+    "dichAm": "Vị tế hanh, tiểu hồ hất tế, nhu kỳ vĩ, vô du lợi.",
+    "dichNghia": "Quẻ vị tế hanh, con cáo nhỏ hầu sang, ướt thửa đuôi, không thửa lợi."
+   },
+   "hao": [
+    {
+     "hao": 1,
+     "dichAm": "Sơ Lục: Nhu kỳ vĩ lận!.",
+     "dichNghia": "Hào Sáu Đầu: Ướt thửa đuôi, đáng tiếc!."
+    },
+    {
+     "hao": 2,
+     "dichAm": "Cửu Nhị: Duệ kỳ luân, trinh cát.",
+     "dichNghia": "Hào Chín hai: Kéo thửa bánh xe, chính bền, tốt."
+    },
+    {
+     "hao": 3,
+     "dichAm": "Lục Tam: Vị tế chinh hung, lợi thiệp đại xuyên.",
+     "dichNghia": "Hào Sáu ba: Chưa sang đi hung, lợi về sang sông lớn."
+    },
+    {
+     "hao": 4,
+     "dichAm": "Cửu Tứ: Trinh cát, hối vong, chấn dụng phạt Quỷ Phương, Tam niên hữu thương vu đại quốc.",
+     "dichNghia": "Hào Chín Tư: Chính bền, ăn năn mất, nhức dùng đánh nước Quỷ Phương, ba năm, có thương chưng nước lớn."
+    },
+    {
+     "hao": 5,
+     "dichAm": "Lục Ngũ: Trinh cát, vong hối, quân tử chi quang, hữu phu, cát.",
+     "dichNghia": "Hào Sáu Năm: chính bền tốt, không ăn năn, sự sáng của đấng quân tử, có tin tốt."
+    },
+    {
+     "hao": 6,
+     "dichAm": "Thượng cửu: Hữu Phu vu ẩm tửu, vô cữu, nhu kỳ thủ, hữu phu, thất thị.",
+     "dichNghia": "Hào Chín Trên: có tin chưng uống rượu, không lỗi, ướt thửa đầu, có tin, mất phải."
+    }
+   ],
+   "nguon": "PDF"
+  }
+ ]
+}
