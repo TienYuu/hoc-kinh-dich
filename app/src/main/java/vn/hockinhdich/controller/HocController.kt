@@ -1,4 +1,4 @@
-// Bài học và ôn tập: danh sách bài, câu hỏi, ví dụ kèm lời giải, thẻ ghi nhớ 64 quẻ.
+// Bài học và ôn tập: việc của hôm nay, danh sách bài, câu hỏi, ví dụ kèm lời giải, thẻ ghi nhớ 64 quẻ.
 package vn.hockinhdich.controller
 
 import androidx.compose.runtime.getValue
@@ -9,6 +9,7 @@ import java.time.LocalDate
 import vn.hockinhdich.model.BaiHoc
 import vn.hockinhdich.model.KhoNoiDung
 import vn.hockinhdich.model.KhoTienDo
+import vn.hockinhdich.model.NgayHoc
 import vn.hockinhdich.model.QueTomTat
 
 class HocController(
@@ -23,6 +24,20 @@ class HocController(
     var baiXong by mutableStateOf(tienDo.baiXong)
         private set
 
+    // Hôm nay
+    val baiKeTiep: BaiHoc? get() = kho.baiHoc.firstOrNull { it.id !in baiXong }
+    val daLamHomNay: NgayHoc get() = tienDo.trongNgay(homNay())
+    val chuoiNgay: Int get() = tienDo.chuoiNgay(homNay())
+
+    /** Bảy ngày gần nhất, hôm nay đứng cuối; true là có học. */
+    val bayNgay: List<Pair<LocalDate, Boolean>>
+        get() = (6 downTo 0).map { homNay().plusDays(-it.toLong()) }.map { it to (it in tienDo.tienDo.ngay) }
+
+    fun taiLai() {
+        baiXong = tienDo.baiXong
+        thuoc = quayThuoc()
+    }
+
     /** Phương án đã chọn, khóa là "mã bài/số câu". */
     private val daChon = mutableStateMapOf<String, Int>()
 
@@ -36,7 +51,7 @@ class HocController(
     fun traLoi(id: String, cau: Int, phuongAn: Int) {
         daChon["$id/$cau"] = phuongAn
         if (bai(id).cauHoi.indices.all { luaChon(id, it) != null }) {
-            tienDo.danhDauXong(id)
+            tienDo.danhDauXong(id, homNay())
             baiXong = tienDo.baiXong
         }
     }
@@ -59,17 +74,23 @@ class HocController(
     private var hangDoi by mutableStateOf(emptyList<Int>())
     var daLat by mutableStateOf(false)
         private set
-    var soThuoc by mutableStateOf(tienDo.the.count { it.value.hop >= 3 })
+    /** Quẻ đã thuộc: thẻ đã lên hộp 3 trở đi. */
+    var thuoc by mutableStateOf(quayThuoc())
         private set
 
     val theDangHoi: QueTomTat? get() = hangDoi.firstOrNull()?.let(kho::tomTat)
     val conLai: Int get() = hangDoi.size
     fun soTheCanOn(): Int = tienDo.canOn(homNay()).size
 
-    fun batDauOn() {
-        hangDoi = tienDo.canOn(homNay())
+    /** Số thẻ chưa học lần nào có thể học thêm khi đã xong phần của hôm nay. */
+    val soTheHocThem: Int get() = tienDo.theMoi(KhoTienDo.MOI_MOI_NGAY).size
+
+    fun batDauOn(hocThem: Boolean = false) {
+        hangDoi = if (hocThem) tienDo.theMoi(KhoTienDo.MOI_MOI_NGAY) else tienDo.canOn(homNay())
         daLat = false
     }
+
+    private fun quayThuoc(): Set<Int> = tienDo.the.filterValues { it.hop >= 3 }.keys
 
     fun lat() {
         daLat = true
@@ -80,7 +101,7 @@ class HocController(
         val so = hangDoi.firstOrNull() ?: return
         tienDo.traLoi(so, nho, homNay())
         hangDoi = hangDoi.drop(1) + if (nho) emptyList() else listOf(so)
-        soThuoc = tienDo.the.count { it.value.hop >= 3 }
+        thuoc = quayThuoc()
         daLat = false
     }
 }

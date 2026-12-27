@@ -18,5 +18,6 @@ class BoDieuKhien(kho: KhoNoiDung, thuMuc: File) {
     val traCuu = TraCuuController(kho)
     val hoc = HocController(kho, khoTienDo, tinhKetQua)
     val quiz = QuizController(kho, khoTienDo)
-    val nhatKy = NhatKyController(kho, khoNhatKy)
+    val nhatKy = NhatKyController(kho, khoNhatKy, tinhKetQua)
+    val saoLuu = SaoLuuController(khoNhatKy, khoTienDo) { hoc.taiLai(); quiz.taiLai(); nhatKy.taiLai() }
 }

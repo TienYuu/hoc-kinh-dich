@@ -1,15 +1,22 @@
-// Tra cứu 64 quẻ: ô tìm, danh sách, và trang chi tiết một quẻ.
+// Tra cứu 64 quẻ: ô tìm, danh sách hoặc bộ thẻ bài, và trang chi tiết một quẻ.
 package vn.hockinhdich.view
 
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -24,9 +31,10 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import vn.hockinhdich.controller.TraCuuController
 import vn.hockinhdich.model.QueDayDu
+import vn.hockinhdich.model.QueTomTat
 
 @Composable
-fun ManTraCuu(c: TraCuuController, cuon: LazyListState, moQue: (Int) -> Unit) {
+fun ManTraCuu(c: TraCuuController, thuoc: Set<Int>, cuon: LazyListState, moQue: (Int) -> Unit) {
     Column(Modifier.fillMaxSize()) {
         DauTrang("64 quẻ") {
             OutlinedTextField(
@@ -42,7 +50,12 @@ fun ManTraCuu(c: TraCuuController, cuon: LazyListState, moQue: (Int) -> Unit) {
         }
         val ds = c.ketQua
         if (ds.isEmpty()) Text("Không thấy quẻ nào. Bạn thử gõ tên ngắn hơn, ví dụ \"tiet\".", Modifier.padding(16.dp))
-        LazyColumn(Modifier.weight(1f), cuon) {
+        Row(Modifier.padding(horizontal = 16.dp, vertical = 4.dp), Arrangement.spacedBy(8.dp)) {
+            FilterChip(!c.xemThe, { c.xemThe = false }, { Text("Danh sách") })
+            FilterChip(c.xemThe, { c.xemThe = true }, { Text("Thẻ bài") })
+        }
+        if (c.xemThe) BoThe(ds, thuoc, Modifier.weight(1f), moQue)
+        else LazyColumn(Modifier.weight(1f), cuon) {
             items(ds, key = { it.so }) { q ->
                 DongBam({ moQue(q.so) }) {
                     HinhQue(q.hao, 44.dp, MaterialTheme.colorScheme.primary)
@@ -52,6 +65,25 @@ fun ManTraCuu(c: TraCuuController, cuon: LazyListState, moQue: (Int) -> Unit) {
                     }
                     ChuHan(q.chuHan, 24)
                 }
+            }
+        }
+    }
+}
+
+/** Cả bộ thẻ, ba thẻ một hàng. Thẻ đã thuộc có khung vàng. */
+@Composable
+private fun BoThe(ds: List<QueTomTat>, thuoc: Set<Int>, modifier: Modifier, moQue: (Int) -> Unit) {
+    LazyColumn(modifier, rememberLazyListState(), PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        item {
+            Text(
+                "Khung vàng là quẻ bạn đã thuộc: ${thuoc.size} trong 64. Muốn thuộc thêm thì vào Bài học, Ôn tập 64 quẻ.",
+                Modifier.padding(bottom = 4.dp), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        items(ds.chunked(3), key = { it.first().so }) { hang ->
+            HangThe(khoang = 8.dp) {
+                hang.forEach { q -> TheBai(q, CoThe.NHO, Modifier.weight(1f).fillMaxHeight(), khungVang = q.so in thuoc) { moQue(q.so) } }
+                repeat(3 - hang.size) { Spacer(Modifier.weight(1f)) }
             }
         }
     }

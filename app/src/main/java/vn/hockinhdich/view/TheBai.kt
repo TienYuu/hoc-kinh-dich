@@ -51,12 +51,12 @@ private val DO = Color(0xFFA5141C)
 
 /** Khung thẻ luôn là nền giấy sáng, kể cả khi máy ở chế độ tối, để tranh giữ đúng màu. */
 @Composable
-fun KhungThe(co: CoThe, modifier: Modifier = Modifier, bam: (() -> Unit)? = null, noiDung: @Composable ColumnScope.() -> Unit) {
+fun KhungThe(co: CoThe, modifier: Modifier = Modifier, bam: (() -> Unit)? = null, khungVang: Boolean = false, noiDung: @Composable ColumnScope.() -> Unit) {
     val ngoai = RoundedCornerShape(co.bo)
     val trong = RoundedCornerShape(co.bo - co.vien)
     Box(
         modifier.widthIn(max = co.rongNhat).clip(ngoai).then(if (bam == null) Modifier else Modifier.clickable(onClick = bam))
-            .background(SonMai.nen).border(1.dp, VANG_CO, ngoai).padding(co.vien),
+            .background(if (khungVang) SonMai.vang else SonMai.nen).border(1.dp, VANG_CO, ngoai).padding(co.vien),
     ) {
         Column(
             Modifier.fillMaxWidth().fillMaxHeight().background(GIAY, trong).border(1.dp, VANG_CO, trong).padding(co.le),
@@ -66,10 +66,10 @@ fun KhungThe(co: CoThe, modifier: Modifier = Modifier, bam: (() -> Unit)? = null
 }
 
 @Composable
-fun TheBai(q: QueTomTat, co: CoThe, modifier: Modifier = Modifier, dong: List<Int> = emptyList(), bam: (() -> Unit)? = null) {
+fun TheBai(q: QueTomTat, co: CoThe, modifier: Modifier = Modifier, dong: List<Int> = emptyList(), khungVang: Boolean = false, bam: (() -> Unit)? = null) {
     val lay = LocalTranh.current
     val chu = MaterialTheme.typography.titleMedium
-    KhungThe(co, modifier, bam) {
+    KhungThe(co, modifier, bam, khungVang) {
         Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween, Alignment.CenterVertically) {
             Text("${q.so}", color = DO, style = chu, fontWeight = FontWeight.Bold, fontSize = co.chuSo.sp, lineHeight = (co.chuSo * 1.2).sp)
             Text(q.chuHan, color = DO, fontFamily = LocalPhongHan.current, fontWeight = FontWeight.SemiBold, fontSize = co.chuHan.sp, lineHeight = (co.chuHan * 1.2).sp)

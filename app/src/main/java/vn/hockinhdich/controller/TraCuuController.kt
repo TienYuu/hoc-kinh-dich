@@ -12,6 +12,9 @@ import vn.hockinhdich.model.Tranh
 
 class TraCuuController(private val kho: KhoNoiDung) {
     var tuKhoa by mutableStateOf("")
+
+    /** true là xem dạng thẻ bài, false là danh sách. */
+    var xemThe by mutableStateOf(false)
     private val chiMuc by lazy {
         kho.mucLuc.map { it to boDau("${it.tenDayDu} ${it.ten} ${it.chuHan} ${it.cauNho}") }
     }

@@ -5,6 +5,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import java.time.LocalDate
 import kotlin.random.Random
 import vn.hockinhdich.model.CauQuiz
 import vn.hockinhdich.model.ChuDeQuiz
@@ -13,7 +14,7 @@ import vn.hockinhdich.model.KhoNoiDung
 import vn.hockinhdich.model.KhoTienDo
 import vn.hockinhdich.model.SinhCauHoi
 
-class QuizController(private val kho: KhoNoiDung, private val tienDo: KhoTienDo, ngauNhien: Random = Random.Default) {
+class QuizController(private val kho: KhoNoiDung, private val tienDo: KhoTienDo, ngauNhien: Random = Random.Default, private val homNay: () -> LocalDate = LocalDate::now) {
     private val sinh = SinhCauHoi(kho, ngauNhien)
 
     var soCau by mutableIntStateOf(CAC_SO_CAU[1])
@@ -68,10 +69,14 @@ class QuizController(private val kho: KhoNoiDung, private val tienDo: KhoTienDo,
         if (daChon == null) return
         viTri++
         // Làm lại câu sai là để luyện, không tính vào điểm cao nhất.
-        if (!dangLam && !lamLai) {
-            tienDo.ghiDiemQuiz(chuDe!!, soDung * 100 / bo.size)
-            diem = tienDo.diemQuiz
+        if (!dangLam) {
+            tienDo.xongBoQuiz(chuDe!!, if (lamLai) null else soDung * 100 / bo.size, homNay())
+            taiLai()
         }
+    }
+
+    fun taiLai() {
+        diem = tienDo.diemQuiz
     }
 
     fun doiChuDe() {

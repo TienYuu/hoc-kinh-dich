@@ -62,11 +62,15 @@ fun GiaoDien(u: BoDieuKhien) {
                         is Man.DocBai -> ManDocBai(u.hoc, m.id, quayLai, moBai, moQue)
                         Man.OnTap -> ManOnTap(u.hoc, quayLai)
                         Man.Quiz -> ManQuiz(u.quiz, quayLai, moBai)
+                        Man.SaoLuu -> ManSaoLuu(u.saoLuu, quayLai)
                         Man.Goc -> when (d.tab) {
                             Tab.GIEO -> ManGieoQue(u.gieoQue)
-                            Tab.QUE -> ManTraCuu(u.traCuu, cuonQue, moQue)
-                            Tab.HOC -> ManBaiHoc(u.hoc, u.quiz, cuonBai, moBai, { u.hoc.batDauOn(); d.mo(Man.OnTap) }) { d.mo(Man.Quiz) }
-                            Tab.NHAT_KY -> ManNhatKy(u.nhatKy, { d.mo(Man.KetQua(it)) }) { d.chonTab(Tab.GIEO) }
+                            Tab.QUE -> ManTraCuu(u.traCuu, u.hoc.thuoc, cuonQue, moQue)
+                            Tab.HOC -> ManBaiHoc(
+                                u.hoc, u.quiz, u.nhatKy.soCanXemLai, cuonBai,
+                                MoTuHomNay(moBai, { u.hoc.batDauOn(); d.mo(Man.OnTap) }, { d.mo(Man.Quiz) }) { u.nhatKy.chiCanXemLai = true; d.chonTab(Tab.NHAT_KY) },
+                            )
+                            Tab.NHAT_KY -> ManNhatKy(u.nhatKy, { d.mo(Man.KetQua(it)) }, { d.mo(Man.SaoLuu) }) { d.chonTab(Tab.GIEO) }
                         }
                     }
                 }
