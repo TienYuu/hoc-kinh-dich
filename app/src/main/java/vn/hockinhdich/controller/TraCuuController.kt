@@ -6,6 +6,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import java.text.Normalizer
 import vn.hockinhdich.model.KhoNoiDung
+import vn.hockinhdich.model.LoiLam
 import vn.hockinhdich.model.QueDayDu
 import vn.hockinhdich.model.QueTomTat
 import vn.hockinhdich.model.Tranh
@@ -25,6 +26,7 @@ class TraCuuController(private val kho: KhoNoiDung) {
         }
 
     fun que(so: Int): QueDayDu = kho.que(so)
+    fun dichLam(so: Int): List<LoiLam> = kho.dichLam(so)
     fun tranh(so: Int): Tranh? = kho.tranh(so)
     fun tomTat(so: Int): QueTomTat = kho.tomTat(so)
 

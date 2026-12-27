@@ -1,4 +1,4 @@
-// Kiểm lưu và đọc lại nhật ký, tiến độ học.
+// Kiểm lưu và đọc lại nhật ký, tiến độ học, tranh, lời chú và lời Dịch lâm.
 package vn.hockinhdich.model
 
 import java.io.File
@@ -52,5 +52,16 @@ class KhoTest {
             assertTrue("$so", t.moTa.length > 20 && ds.size > 5 && ds.all { it.to != null || it.ke != null })
             assertTrue("$so", ds.flatMap { listOfNotNull(it.to, it.ke) }.all { it in "nds" })
         }
+    }
+
+    @Test
+    fun `loi chu Trinh Di, Chu Hy va Dich lam du cho moi que`() {
+        val cacLoi = kho.mucLuc.flatMap { q -> listOf(kho.que(q.so).loiQue) + kho.que(q.so).loiHao }
+        assertEquals(448, cacLoi.size)
+        assertEquals(4, cacLoi.count { it.trinhDi.isEmpty() })
+        assertEquals(4, cacLoi.count { it.chuHy.isEmpty() })
+        val lam = (1..64).flatMap { kho.dichLam(it) }
+        assertEquals(4096, lam.size)
+        assertTrue(lam.all { it.han.length >= 10 && it.dich.length > 15 })
     }
 }

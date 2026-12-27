@@ -17,6 +17,7 @@
 - [x] Quiz theo chủ đề, câu hỏi sinh mới mỗi lần
 - [x] Tranh thành thẻ bài, hiện ở đầu trang kết quả, trang 64 quẻ, bài học, ôn tập và quiz
 - [x] Bản web cài được vào máy và chạy không cần mạng
+- [x] Lời chú Trình Di, Chu Hy ở 64 quẻ, 384 hào; 4.096 lời Tiêu thị Dịch lâm (bản 0.7.1)
 - [ ] Người dùng chạy thử trên điện thoại và góp ý
 
 ## Lệnh thường dùng
@@ -73,6 +74,10 @@ Chiều gọi: View gửi thao tác cho Controller, Controller gọi Model, rồ
 | `noi-dung/du-lieu/nguyen-van-han.json` | Nguyên văn chữ Hán, thoán truyện, đại tượng, tiểu tượng |
 | `noi-dung/du-lieu/ngo-tat-to-64-que.json` | Bản dịch Ngô Tất Tố đã sửa lỗi quét |
 | `noi-dung/du-lieu/ngo-tat-to-loi-da-sua.json` | Danh sách chỗ đã sửa |
+| `noi-dung/du-lieu/trinh-di-chu-hy.json` | Lời chú tách từ sách Ngô Tất Tố, `hao` 0 là lời quẻ. Tám chỗ sách quét bị thiếu ghi ở `THIEU` trong `loi_chu.py` |
+| `noi-dung/du-lieu/dich-lam-han.json` | Chữ Hán Dịch lâm, 64 quẻ gốc nhân 64 quẻ biến, kèm số câu dịch |
+| `noi-dung/nguon/dich-lam.txt` | 3.141 câu dịch Dịch lâm, `số câu dịch`; các lời gần giống nhau dùng chung một câu |
+| `assets/noi-dung/dich-lam/NN.json` | 64 lời của một quẻ gốc, theo thứ tự quẻ biến |
 | `assets/noi-dung/que-muc-luc.json` | Danh sách gọn 64 quẻ, dùng cho màn hình tra cứu |
 | `assets/noi-dung/que/NN.json` | Đủ nội dung một quẻ |
 | `assets/noi-dung/bai-hoc.json` | 41 bài kèm câu hỏi, quẻ mẫu và lời giải của bài ví dụ |
@@ -102,11 +107,14 @@ Chuỗi `hao` luôn viết từ hào 1 (dưới cùng) lên hào 6; `1` là dư�
 ## Nguồn và ghi công
 
 - Ngô Tất Tố, Kinh Dịch: hết thời hạn bảo hộ tại Việt Nam. App phải ghi tên ông.
+- Lời chú Trình Di, Chu Hy: cũng từ bản Ngô Tất Tố, đọc từ PDF quét; đã sửa khoảng 300 lỗi chữ, chưa đọc soát hết.
+- Tiêu thị Dịch lâm: chữ Hán bản Văn Uyên Các Tứ khố toàn thư, Kanripo KR3g0029; vài chữ khó đọc lấy theo Subiectum. Claude dịch ra tiếng Việt.
 - Nguyên văn chữ Hán: trích từ wengua-data 0.2.0, CC BY-SA 4.0. App phải ghi nguồn này.
 - Quy tắc Lục Hào: đối chiếu với "Lục Hào Bảo Điển", Vương Hổ Ứng, An Hạ dịch.
 - Tên triệu cổ: đối chiếu từ blog.udn.com/akiralee/6861426; lời giải nghĩa tự viết.
 
-- Phông bản web: Roboto, Noto Serif TC, Noto Sans Symbols 2, giấy phép SIL OFL 1.1.
+- Phông chữ Hán bản web chỉ gồm chữ app dùng. Thêm chữ mới thì tạo lại `han_600.otf` bằng `pyftsubset` từ NotoSerifCJKtc-SemiBold.otf.
+- Phông bản web: Roboto, Noto Serif CJK TC, Noto Sans Symbols 2, giấy phép SIL OFL 1.1.
 
 ## Mục lục mã
 
@@ -196,17 +204,18 @@ Giải thích thuật ngữ: tìm từ trong câu, giữ từ đang mở và bà
 - 25: `· fun dong()`
 - 29: `· fun tenBai(t: ThuatNgu): String = kho.bai(t.idBai).tieuDe`
 
-### `app/src/main/java/vn/hockinhdich/controller/TinhKetQua.kt` (60 dòng)
+### `app/src/main/java/vn/hockinhdich/controller/TinhKetQua.kt` (61 dòng)
 Từ một lượt gieo, tính quẻ, lời cần đọc và lời luận; dùng cho màn hình kết quả và bài học có ví dụ.
-- 22: `data class LoiDaChon(val tieuDe: String, val chinh: Boolean, val loi: DoanLoi)`
-- 25: `data class KetQua( val luot: LuotGieo, val thoiDiem: ThoiDiem, val ban: QueDayDu, val bien: QueDayDu?, val ho: QueTomTat, val cacLoi: List<LoiDaChon>, val goiY: String, val bang: BangLucHao?, val maiHoa: QueMaiHoa?, val luan: KetLuan, val tongHop: String, )`
-- 32: `· fun tinh(l: LuotGieo): KetQua`
+- 23: `data class LoiDaChon(val tieuDe: String, val chinh: Boolean, val loi: DoanLoi)`
+- 26: `data class KetQua( val luot: LuotGieo, val thoiDiem: ThoiDiem, val ban: QueDayDu, val bien: QueDayDu?, val ho: QueTomTat, val cacLoi: List<LoiDaChon>, val goiY: String, val bang: BangLucHao?, val maiHoa: QueMaiHoa?, val luan: KetLuan, val tongHop: String, val loiLam: LoiLam, )`
+- 33: `· fun tinh(l: LuotGieo): KetQua`
 
-### `app/src/main/java/vn/hockinhdich/controller/TraCuuController.kt` (33 dòng)
+### `app/src/main/java/vn/hockinhdich/controller/TraCuuController.kt` (35 dòng)
 Màn hình tra cứu 64 quẻ: tìm không dấu theo tên, số, chữ Hán hoặc câu nhớ.
-- 27: `· fun que(so: Int): QueDayDu = kho.que(so)`
-- 28: `· fun tranh(so: Int): Tranh? = kho.tranh(so)`
-- 29: `· fun tomTat(so: Int): QueTomTat = kho.tomTat(so)`
+- 28: `· fun que(so: Int): QueDayDu = kho.que(so)`
+- 29: `· fun dichLam(so: Int): List<LoiLam> = kho.dichLam(so)`
+- 30: `· fun tranh(so: Int): Tranh? = kho.tranh(so)`
+- 31: `· fun tomTat(so: Int): QueTomTat = kho.tomTat(so)`
 
 ### `app/src/main/java/vn/hockinhdich/controller/UngDung.kt` (12 dòng)
 Giữ bộ điều khiển của bản Android để dữ liệu sống qua lần xoay màn hình.
@@ -355,22 +364,24 @@ Ngũ hành, can chi, tám quẻ đơn và các quan hệ sinh, khắc, xung, h�
 - 61: `enum class Quai( val ten: String, val hao: String, val hanh: Hanh, val tuong: String, val nguoi: String, val coThe: String, val huong: String, )`
 - 83: `enum class VuongSuy(val ten: String)`
 
-### `app/src/main/java/vn/hockinhdich/model/NoiDung.kt` (108 dòng)
+### `app/src/main/java/vn/hockinhdich/model/NoiDung.kt` (123 dòng)
 Kiểu dữ liệu nội dung (quẻ, bài học) và kho đọc JSON; hàm mở file được truyền vào để không phụ thuộc Android.
 - 8: `data class QueTomTat( val so: Int, val ten: String, val tenDayDu: String, val chuHan: String, val hao: String, val loai: String, val cauNho: String, )`
-- 14: `data class DoanLoi(val han: String, val hanViet: String, val ngoTatTo: String, val giai: String, val chieu: Muc)`
-- 16: `data class QueDayDu( val tomTat: QueTomTat, val queHo: Int, val queDao: Int, val queDoi: Int, val tuKhoa: List<String>, val loiQue: DoanLoi, val tuongHan: String, val tuongGiai: String, val loiHao: List<DoanLoi>, val loiDung: DoanLoi?, /** Cách cư xử mà quẻ khuyên, đọc nối sau chữ "khuyên". */ val cach: String, val trieuHan: String, val trieuTen: String, val trieuNghia: String, val trieuChuyen: String, val goiY: Map<String, String>, val tuHoi: String, val coTranh: Boolean, )`
-- 28: `data class CauHoi(val hoi: String, val phuongAn: List<String>, val dung: Int, val giaiThich: String, val rieng: Boolean = false)`
-- 31: `data class GieoMau(val luot: LuotGieo, val mongDoi: Muc)`
-- 33: `data class BaiHoc( val id: String, val nhom: String, val thuTu: Int, val tieuDe: String, val noiDung: String, val cauHoi: List<CauHoi>, /** Phần chỉ hiện sau khi người học bấm mở; null là bài không có lời giải riêng. */ val loiGiai: String?, val gieo: GieoMau?, )`
-- 50: `· fun tomTat(so: Int): QueTomTat`
-- 51: `· fun theoHao(hao: String): QueTomTat = theoHao.getValue(hao)`
-- 52: `· fun bai(id: String): BaiHoc`
-- 53: `· fun que(so: Int): QueDayDu = daDoc.getOrPut(so)`
-- 56: `· fun tranh(so: Int): Tranh? = if (que(so).coTranh) docTranh(JSONObject(doc("tranh/$)`
-- 61: `· fun loi(que: QueDayDu, viTri: Int?): DoanLoi = when (viTri)`
-- 107: `internal fun JSONArray.doiTuong(): List<JSONObject> = List(length())`
-- 108: `internal fun JSONArray.chuoi(): List<String> = List(length())`
+- 14: `data class DoanLoi( val han: String, val hanViet: String, val ngoTatTo: String, val giai: String, val chieu: Muc, val trinhDi: String = "", val chuHy: String = "", )`
+- 20: `data class LoiLam(val han: String, val dich: String)`
+- 22: `data class QueDayDu( val tomTat: QueTomTat, val queHo: Int, val queDao: Int, val queDoi: Int, val tuKhoa: List<String>, val loiQue: DoanLoi, val tuongHan: String, val tuongGiai: String, val loiHao: List<DoanLoi>, val loiDung: DoanLoi?, /** Cách cư xử mà quẻ khuyên, đọc nối sau chữ "khuyên". */ val cach: String, val trieuHan: String, val trieuTen: String, val trieuNghia: String, val trieuChuyen: String, val goiY: Map<String, String>, val tuHoi: String, val coTranh: Boolean, )`
+- 34: `data class CauHoi(val hoi: String, val phuongAn: List<String>, val dung: Int, val giaiThich: String, val rieng: Boolean = false)`
+- 37: `data class GieoMau(val luot: LuotGieo, val mongDoi: Muc)`
+- 39: `data class BaiHoc( val id: String, val nhom: String, val thuTu: Int, val tieuDe: String, val noiDung: String, val cauHoi: List<CauHoi>, /** Phần chỉ hiện sau khi người học bấm mở; null là bài không có lời giải riêng. */ val loiGiai: String?, val gieo: GieoMau?, )`
+- 57: `· fun tomTat(so: Int): QueTomTat`
+- 58: `· fun theoHao(hao: String): QueTomTat = theoHao.getValue(hao)`
+- 59: `· fun bai(id: String): BaiHoc`
+- 60: `· fun que(so: Int): QueDayDu = daDoc.getOrPut(so)`
+- 63: `· fun dichLam(ban: Int): List<LoiLam> = lamDaDoc.getOrPut(ban)`
+- 68: `· fun tranh(so: Int): Tranh? = if (que(so).coTranh) docTranh(JSONObject(doc("tranh/$)`
+- 73: `· fun loi(que: QueDayDu, viTri: Int?): DoanLoi = when (viTri)`
+- 122: `internal fun JSONArray.doiTuong(): List<JSONObject> = List(length())`
+- 123: `internal fun JSONArray.chuoi(): List<String> = List(length())`
 
 ### `app/src/main/java/vn/hockinhdich/model/SinhCauHoi.kt` (70 dòng)
 Sinh câu hỏi quiz từ dữ liệu quẻ và quy tắc tính, trộn với câu hỏi trong bài học.
@@ -442,6 +453,13 @@ Chữ có thuật ngữ gạch chân, chạm vào thì mở khung giải thích 
 Khung app: thanh bốn tab ở dưới, chọn màn hình theo điều hướng, nút Quay lại.
 - 25: `fun GiaoDien(u: BoDieuKhien)`
 
+### `app/src/main/java/vn/hockinhdich/view/LoiChuView.kt` (96 dòng)
+Lời chú của Chu Hy, Trình Di và lời Tiêu thị Dịch lâm; dài nên chỉ mở ra khi chạm vào.
+- 28: `internal const val NGUON_LAM =`
+- 41: `internal fun LoiChu(l: DoanLoi)`
+- 62: `internal fun LamKetQua(k: KetQua)`
+- 78: `internal fun LamCuaQue(c: TraCuuController, q: QueTomTat)`
+
 ### `app/src/main/java/vn/hockinhdich/view/LyDoView.kt` (45 dòng)
 Danh sách lý do của lời luận, chia theo nhóm, có điểm từng dòng và tổng điểm.
 - 22: `fun LyDoView(luan: KetLuan, viec: Viec)`
@@ -465,11 +483,11 @@ Trang đọc một bài: văn bản, bảng quẻ mẫu, tranh, câu hỏi và l
 Màn hình gieo quẻ: nhập câu hỏi, chọn việc và cách gieo, tung ba đồng xu hoặc lập Mai Hoa.
 - 55: `fun ManGieoQue(c: GieoQueController)`
 
-### `app/src/main/java/vn/hockinhdich/view/ManKetQua.kt` (194 dòng)
+### `app/src/main/java/vn/hockinhdich/view/ManKetQua.kt` (195 dòng)
 Màn hình kết quả: kết luận trước, rồi lý do, lời cần đọc, bảng Lục Hào hoặc Thể Dụng, ghi chú.
 - 42: `internal val dinhDangLuc: DateTimeFormatter = DateTimeFormatter.ofPattern("HH:mm, d/M/yyyy")`
 - 45: `fun ManKetQua(c: KetQuaController, id: Long, quayLai: () -> Unit, moQue: (Int) -> Unit, moBai: (String) -> Unit)`
-- 95: `internal fun RowScope.TheCoNhan(nhan: String, q: QueTomTat, co: CoThe, moQue: (Int) -> Unit, dong: List<Int> = emptyList())`
+- 96: `internal fun RowScope.TheCoNhan(nhan: String, q: QueTomTat, co: CoThe, moQue: (Int) -> Unit, dong: List<Int> = emptyList())`
 
 ### `app/src/main/java/vn/hockinhdich/view/ManNhatKy.kt` (64 dòng)
 Nhật ký các lần gieo: xem lại, xóa, hoàn tác xóa.
@@ -479,12 +497,12 @@ Nhật ký các lần gieo: xem lại, xóa, hoàn tác xóa.
 Quiz: màn chọn chủ đề, màn trả lời từng câu, màn điểm kèm các câu sai.
 - 32: `fun ManQuiz(c: QuizController, quayLai: () -> Unit, moBai: (String) -> Unit)`
 
-### `app/src/main/java/vn/hockinhdich/view/ManTraCuu.kt` (110 dòng)
+### `app/src/main/java/vn/hockinhdich/view/ManTraCuu.kt` (111 dòng)
 Tra cứu 64 quẻ: ô tìm, danh sách, và trang chi tiết một quẻ.
 - 29: `fun ManTraCuu(c: TraCuuController, cuon: LazyListState, moQue: (Int) -> Unit)`
 - 61: `fun ManChiTietQue(c: TraCuuController, so: Int, quayLai: () -> Unit, moQue: (Int) -> Unit)`
 
-### `app/src/main/java/vn/hockinhdich/view/ThanhPhan.kt` (127 dòng)
+### `app/src/main/java/vn/hockinhdich/view/ThanhPhan.kt` (128 dòng)
 Thành phần dùng chung: hình vẽ quẻ, đầu trang đỏ, dòng chọn, đoạn lời cổ, văn bản có chữ đậm.
 - 44: `fun DrawScope.veHao(duong: Boolean, dong: Boolean, y: Float, day: Float, mau: Color, mauDong: Color)`
 - 64: `fun HinhQue(hao: String, rong: Dp, mau: Color, modifier: Modifier = Modifier, dong: List<Int> = emptyList(), vachDong: Color = mau, dauDong: Color = SonMai.vang)`
@@ -493,7 +511,7 @@ Thành phần dùng chung: hình vẽ quẻ, đầu trang đỏ, dòng chọn, �
 - 96: `fun DongBam(bam: () -> Unit, noiDung: @Composable RowScope.() -> Unit)`
 - 107: `fun ChuHan(chu: String, co: Int = 20, mau: Color = Color.Unspecified) =`
 - 112: `fun LoiCo(l: DoanLoi)`
-- 123: `fun chuDam(s: String): AnnotatedString`
+- 124: `fun chuDam(s: String): AnnotatedString`
 
 ### `app/src/main/java/vn/hockinhdich/view/TheBai.kt` (87 dòng)
 Thẻ bài của một quẻ: khung sơn mài viền vàng, số quẻ, chữ Hán, tranh, hình quẻ và tên quẻ.
@@ -518,13 +536,14 @@ So phần tính Kotlin với bộ tính tham chiếu Python (noi-dung/mau-*.json
 - 53: `· fun `vi du trong bai hoc`()`
 - 70: `· fun `du lieu 64 que doc duoc va phuc than khop`()`
 
-### `app/src/test/java/vn/hockinhdich/model/KhoTest.kt` (56 dòng)
-Kiểm lưu và đọc lại nhật ký, tiến độ học.
+### `app/src/test/java/vn/hockinhdich/model/KhoTest.kt` (67 dòng)
+Kiểm lưu và đọc lại nhật ký, tiến độ học, tranh, lời chú và lời Dịch lâm.
 - 13: `class KhoTest`
 - 18: `· fun `nhat ky luu va doc lai`()`
 - 26: `· fun `file hong thi giu ban sao`()`
 - 33: `· fun `the ghi nho gian dan`()`
 - 46: `· fun `tranh doc duoc va dung khoa mau`()`
+- 58: `· fun `loi chu Trinh Di, Chu Hy va Dich lam du cho moi que`()`
 
 ### `app/src/test/java/vn/hockinhdich/model/LichAmTest.kt` (50 dòng)
 Kiểm lịch âm Việt Nam, can chi ngày, tiết khí bằng các mốc đã biết.
@@ -573,43 +592,49 @@ Kiểm việc tìm thuật ngữ trong câu và việc mọi thuật ngữ đề
 - 30: `· fun `bai lien quan co that va loi giai ngan`()`
 - 38: `· fun `cac tu kho trong loi luan deu co giai thich`()`
 
-### `app/src/test/java/vn/hockinhdich/view/GiaoDienTest.kt` (206 dòng)
+### `app/src/test/java/vn/hockinhdich/view/GiaoDienTest.kt` (213 dòng)
 Chạy app thật trên Robolectric: đi hết các màn hình, gieo quẻ, lưu nhật ký; chụp ảnh vào app/build/anh/.
 - 33: `class GiaoDienTest`
 - 52: `· fun `gieo dong xu roi xem luan va nhat ky`()`
-- 83: `· fun `khong co hao dong thi chi mot the`()`
-- 93: `· fun `Thuan Can hoi su nghiep co doan doc chung`()`
-- 108: `· fun `cham thuat ngu roi doc bai va quay lai dung cho`()`
-- 125: `· fun `app tung giup va Mai Hoa`()`
-- 143: `· fun `tra cuu va bai hoc`()`
-- 159: `· fun `bai vi du doan truoc roi mo loi giai`()`
-- 178: `· fun `quiz tu chon chu de den bang diem`()`
-- 198: `· fun `bai nho que co tranh va mo duoc que`()`
+- 85: `· fun `khong co hao dong thi chi mot the`()`
+- 95: `· fun `Thuan Can hoi su nghiep co doan doc chung`()`
+- 110: `· fun `cham thuat ngu roi doc bai va quay lai dung cho`()`
+- 127: `· fun `app tung giup va Mai Hoa`()`
+- 145: `· fun `tra cuu va bai hoc`()`
+- 166: `· fun `bai vi du doan truoc roi mo loi giai`()`
+- 185: `· fun `quiz tu chon chu de den bang diem`()`
+- 205: `· fun `bai nho que co tranh va mo duoc que`()`
 
-### `cong-cu/dong_goi.py` (254 dòng)
+### `cong-cu/dong_goi.py` (256 dòng)
 Gộp nội dung nguồn thành JSON cho app và kiểm tra. Chạy: python3 cong-cu/dong_goi.py
-- 14: `doc(ten)`
-- 15: `can(dk, tin)`
-- 19: `doc_luan_giai()`
-- 39: `doc_cach()`
-- 51: `gop_que()`
-- 90: `doc_gieo(d, noi)`
-- 101: `kiem_lenh(noi, chu, gieo)`
-- 109: `doc_bai_hoc()`
-- 142: `doc_thuat_ngu(bai)`
-- 158: `bang_tra()`
-- 184: `kiem_vi_du(que)`
-- 205: `mau_doi_chieu()`
-- 216: `kiem_van_ban(que, bai)`
-- 224: `ghi(ten, dl)`
-- 230: `ghi_xem_thu(que, bai)`
-- 237: `chay()`
+- 15: `doc(ten)`
+- 16: `can(dk, tin)`
+- 20: `doc_luan_giai()`
+- 40: `doc_cach()`
+- 52: `gop_que()`
+- 91: `doc_gieo(d, noi)`
+- 102: `kiem_lenh(noi, chu, gieo)`
+- 110: `doc_bai_hoc()`
+- 143: `doc_thuat_ngu(bai)`
+- 159: `bang_tra()`
+- 185: `kiem_vi_du(que)`
+- 206: `mau_doi_chieu()`
+- 217: `kiem_van_ban(que, bai)`
+- 225: `ghi(ten, dl)`
+- 231: `ghi_xem_thu(que, bai)`
+- 238: `chay()`
 
 ### `cong-cu/goi_web.py` (36 dòng)
 Hoàn thiện thư mục web vừa dựng: bỏ file .map, điền vào sw.js danh sách file cần lưu để chạy không có mạng.
 - 8: `ma(f: Path)`
 - 12: `rieng(goc: Path, js: str)`
 - 18: `dien(goc: Path)`
+
+### `cong-cu/loi_chu.py` (46 dòng)
+Đọc lời chú Trình Di, Chu Hy và lời Tiêu thị Dịch lâm cho dong_goi.py, kèm phép kiểm tra.
+- 15: `doc_chu_giai(can)`
+- 28: `ngat_cau(han)`
+- 34: `doc_dich_lam(can)`
 
 ### `cong-cu/muc_luc.py` (58 dòng)
 Quét file mã, ghi mục lục lớp và hàm vào MUC_LUC_DU_AN.md. Chạy sau mỗi lần thêm hoặc sửa mã; thêm --kiem để chỉ kiểm tra.

@@ -116,6 +116,7 @@ fun LoiCo(l: DoanLoi) {
         if (l.han.isNotEmpty()) ChuHan(l.han)
         if (l.hanViet.isNotEmpty()) Text(l.hanViet, color = phu, style = MaterialTheme.typography.bodyMedium)
         if (l.ngoTatTo.isNotEmpty()) Text("Ngô Tất Tố dịch: ${l.ngoTatTo}", color = phu, style = MaterialTheme.typography.bodyMedium)
+        LoiChu(l)
     }
 }
 

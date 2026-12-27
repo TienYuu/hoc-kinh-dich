@@ -10,8 +10,14 @@ data class QueTomTat(
     val hao: String, val loai: String, val cauNho: String,
 )
 
-/** Một đoạn lời cổ. `han` rỗng khi không có nguyên văn; `chieu` là lời nghiêng về thuận hay khó. */
-data class DoanLoi(val han: String, val hanViet: String, val ngoTatTo: String, val giai: String, val chieu: Muc)
+/** Một đoạn lời cổ. `han` rỗng khi không có nguyên văn; `chieu` là lời nghiêng về thuận hay khó. `trinhDi`, `chuHy` là lời chú, rỗng khi bản sách bị thiếu. */
+data class DoanLoi(
+    val han: String, val hanViet: String, val ngoTatTo: String, val giai: String, val chieu: Muc,
+    val trinhDi: String = "", val chuHy: String = "",
+)
+
+/** Một lời trong Tiêu thị Dịch lâm, ứng với một cặp quẻ gốc và quẻ biến. */
+data class LoiLam(val han: String, val dich: String)
 
 data class QueDayDu(
     val tomTat: QueTomTat, val queHo: Int, val queDao: Int, val queDoi: Int, val tuKhoa: List<String>,
@@ -46,11 +52,17 @@ class KhoNoiDung(private val doc: (String) -> String) {
     }
     private val theoHao by lazy { mucLuc.associateBy { it.hao } }
     private val daDoc = HashMap<Int, QueDayDu>()
+    private val lamDaDoc = HashMap<Int, List<LoiLam>>()
 
     fun tomTat(so: Int): QueTomTat = mucLuc[so - 1]
     fun theoHao(hao: String): QueTomTat = theoHao.getValue(hao)
     fun bai(id: String): BaiHoc = baiHoc.first { it.id == id }
     fun que(so: Int): QueDayDu = daDoc.getOrPut(so) { docQue(JSONObject(doc("que/${haiSo(so)}.json"))) }
+
+    /** 64 lời Dịch lâm của một quẻ gốc, theo thứ tự quẻ biến; quẻ biến trùng quẻ gốc là khi không có hào động. */
+    fun dichLam(ban: Int): List<LoiLam> = lamDaDoc.getOrPut(ban) {
+        JSONArray(doc("dich-lam/${haiSo(ban)}.json")).doiTuong().map { LoiLam(it.getString("han"), it.getString("dich")) }
+    }
 
     /** Tranh vẽ tượng của quẻ; null khi quẻ chưa có tranh. */
     fun tranh(so: Int): Tranh? = if (que(so).coTranh) docTranh(JSONObject(doc("tranh/${haiSo(so)}.json"))) else null
@@ -70,7 +82,10 @@ class KhoNoiDung(private val doc: (String) -> String) {
     )
 
     private fun docLoi(o: JSONObject) =
-        DoanLoi(o.optString("han"), o.optString("hanViet"), o.optString("ngoTatTo"), o.optString("giai"), Muc.valueOf(o.getString("chieu")))
+        DoanLoi(
+            o.optString("han"), o.optString("hanViet"), o.optString("ngoTatTo"), o.optString("giai"), Muc.valueOf(o.getString("chieu")),
+            o.optString("trinhDi"), o.optString("chuHy"),
+        )
 
     private fun docQue(o: JSONObject): QueDayDu {
         val tuong = o.getJSONObject("tuong")

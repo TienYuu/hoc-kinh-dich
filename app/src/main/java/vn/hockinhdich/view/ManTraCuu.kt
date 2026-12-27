@@ -83,12 +83,13 @@ fun ManChiTietQue(c: TraCuuController, so: Int, quayLai: () -> Unit, moQue: (Int
             Text(chuDam("**${q.trieuTen}.** ${q.trieuNghia}"), style = MaterialTheme.typography.bodyLarge)
             Text(q.trieuChuyen, style = MaterialTheme.typography.bodyLarge)
         }
+        LamCuaQue(c, t)
         Muc("Quẻ liên quan") {
             for ((nhan, n) in listOf("Quẻ hỗ" to q.queHo, "Quẻ đảo" to q.queDao, "Quẻ đối" to q.queDoi))
                 TextButton({ moQue(n) }) { Text("$nhan: ${c.tomTat(n).tenDayDu}") }
         }
         Text(
-            "Lời dịch cổ: Ngô Tất Tố. Nguyên văn chữ Hán: wengua-data 0.2.0, giấy phép CC BY-SA 4.0. Phần giảng và tranh do Claude soạn.",
+            "Lời dịch cổ và lời chú của Trình Di, Chu Hy: bản dịch Ngô Tất Tố, đọc từ bản quét nên còn vài lỗi chữ. Nguyên văn chữ Hán: wengua-data 0.2.0, giấy phép CC BY-SA 4.0. $NGUON_LAM Phần giảng và tranh do Claude soạn.",
             Modifier.padding(16.dp).padding(bottom = 24.dp),
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )

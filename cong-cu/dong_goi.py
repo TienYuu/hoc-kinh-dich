@@ -1,6 +1,7 @@
 """Gộp nội dung nguồn thành JSON cho app và kiểm tra. Chạy: python3 cong-cu/dong_goi.py"""
 import json, re, sys
 from pathlib import Path
+import loi_chu
 import tinh_toan as T
 
 GOC = Path(__file__).resolve().parent.parent
@@ -52,7 +53,7 @@ def gop_que():
     """Gộp cấu trúc, chữ Hán, Ngô Tất Tố, triệu và luận giải thành 64 quẻ."""
     ct, han, ntt = (doc(f)['que'] for f in ('64-que.json', 'nguyen-van-han.json', 'ngo-tat-to-64-que.json'))
     trieu = {int(p[0]): p for p in (d.split('|') for d in (NG / 'trieu.txt').read_text('utf-8').splitlines())}
-    lg, cach, kq = doc_luan_giai(), doc_cach(), []
+    lg, cach, chu, kq = doc_luan_giai(), doc_cach(), loi_chu.doc_chu_giai(can), []
     for c, h, n in zip(ct, han, ntt):
         so, g, t = c['so'], lg.get(c['so'], {}), trieu[c['so']]
         thieu = [k for k in ('loai', 'nho', 'tu', 'loi', 'tuong', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'trieu', 'hoi') if not g.get(k)]
@@ -66,10 +67,10 @@ def gop_que():
                                'nguHanhHa', 'queHo', 'queDao', 'queDoi', 'hoQue', 'nguHanhHo', 'theHe', 'the', 'ung', 'lucHao', 'phucThan')}
         q.update(loai=g['loai'], cauNho=g['nho'], tuKhoa=[x.strip() for x in g['tu'].split(',')],
                  loiQue=dict(han=h['loiQue'], hanViet=n['loiQue']['dichAm'], ngoTatTo=n['loiQue']['dichNghia'], giai=g['loi'],
-                             chieu={'Cát': 'THUAN', 'Bình': 'TRUNG', 'Khó': 'KHO'}[g['loai']]), cach=cach[so][0],
+                             chieu={'Cát': 'THUAN', 'Bình': 'TRUNG', 'Khó': 'KHO'}[g['loai']], **chu[so, 0]), cach=cach[so][0],
                  thoanHan=h['thoan'], tuong=dict(daiTuongHan=h['daiTuong'], giai=g['tuong']),
                  loiHao=[dict(hao=i, nhan=x['nhan'], han=x['loi'], tieuTuongHan=x['tieuTuong'], hanViet=nh[i]['dichAm'],
-                              ngoTatTo=nh[i]['dichNghia'], giai=g[f'h{i}'], chieu=cach[so][1][i - 1]) for i, x in enumerate(h['hao'], 1)],
+                              ngoTatTo=nh[i]['dichNghia'], giai=g[f'h{i}'], chieu=cach[so][1][i - 1], **chu[so, i]) for i, x in enumerate(h['hao'], 1)],
                  trieu=dict(han=t[1], ten=t[2], nghia=t[3], chuyen=g['trieu']), goiY=[dict(viec=a, noiDung=b) for a, b in zip(VIEC, g['goiY'])],
                  tuHoi=g['hoi'], coTranh=(RA / f'tranh/{so:02d}.json').exists())
         if 'dụng' in nh: q['loiDung'] = dict(hanViet=nh['dụng']['dichAm'], ngoTatTo=nh['dụng']['dichNghia'], chieu='THUAN')
@@ -237,17 +238,18 @@ def ghi_xem_thu(que, bai):
 def chay():
     que, bai = gop_que(), doc_bai_hoc()
     mau = kiem_vi_du(que) if len(que) == 64 else []
-    thuat_ngu = doc_thuat_ngu(bai)
+    thuat_ngu, lam = doc_thuat_ngu(bai), loi_chu.doc_dich_lam(can)
     kiem_van_ban(que, bai)
     if LOI:
         print('\n'.join(LOI)); sys.exit(f'{len(LOI)} lỗi, chưa ghi file nào')
     ghi('que-muc-luc.json', [{k: q[k] for k in ('so', 'ten', 'tenDayDu', 'chuHan', 'kyHieu', 'hao', 'loai', 'cauNho')} for q in que])
     for q in que: ghi(f"que/{q['so']:02d}.json", q)
+    for i, ds in enumerate(lam, 1): ghi(f'dich-lam/{i:02d}.json', ds)
     ghi('bai-hoc.json', bai); ghi('bang-tra.json', bang_tra()); ghi('thuat-ngu.json', thuat_ngu)
     (GOC / 'noi-dung/mau-kiem-thu.json').write_text(json.dumps(mau, ensure_ascii=False, indent=1), 'utf-8')
     (GOC / 'noi-dung/mau-luc-hao.json').write_text(json.dumps(mau_doi_chieu(), ensure_ascii=False, separators=(',', ':')), 'utf-8')
     ghi_xem_thu(que, bai)
-    print(f"Đạt: {len(que)} quẻ, {len(bai)} bài, {sum(len(b['cauHoi']) for b in bai)} câu hỏi, {len(thuat_ngu)} thuật ngữ, {len(mau)} mẫu kiểm thử")
+    print(f"Đạt: {len(que)} quẻ, {len(bai)} bài, {sum(len(b['cauHoi']) for b in bai)} câu hỏi, {len(thuat_ngu)} thuật ngữ, {sum(map(len, lam))} lời Dịch lâm, {len(mau)} mẫu kiểm thử")
 
 
 if __name__ == '__main__':

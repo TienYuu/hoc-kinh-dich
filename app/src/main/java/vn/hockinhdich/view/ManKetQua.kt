@@ -55,6 +55,7 @@ fun ManKetQua(c: KetQuaController, id: Long, quayLai: () -> Unit, moQue: (Int) -
         Muc("Vì sao luận như vậy") { LyDoView(k.luan, k.luot.viec) }
         if (k.bang != null) ChonDungThan(c, k)
         CanDoc(k)
+        LamKetQua(k)
         k.bang?.let { Muc("Bảng Lục Hào") { BangLucHaoView(it) } }
         k.maiHoa?.let { TheDungView(it) }
         GhiChu(c, k)
