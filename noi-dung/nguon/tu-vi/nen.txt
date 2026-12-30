@@ -1,0 +1,17 @@
+THUAN_LY | Tuổi và cung Mệnh cùng âm hoặc cùng dương, gọi là thuận lý. Sách coi là đường đi đỡ gập ghềnh.
+NGHICH_LY | Tuổi và cung Mệnh một bên âm một bên dương, gọi là nghịch lý. Sách coi là phải xoay xở nhiều hơn.
+CUC_SINH_MENH | Cục sinh Mệnh: hoàn cảnh nâng đỡ mình.
+CUNG_HANH | Cục và Mệnh cùng hành: mình hợp với hoàn cảnh.
+MENH_SINH_CUC | Mệnh sinh Cục: mình cho đi nhiều, dễ hao sức.
+MENH_KHAC_CUC | Mệnh khắc Cục: nhiều trở ngại, thắng nhờ nghị lực.
+CUC_KHAC_MENH | Cục khắc Mệnh: hoàn cảnh ép mình, thành công phải trả giá nhiều hơn.
+THAN_MENH | Thân ở cùng Mệnh: trong và ngoài như một, ít đổi theo thời gian.
+THAN_PHUC_DUC | Thân ở Phúc Đức: về sau coi trọng đời sống tinh thần và gia đình họ hàng.
+THAN_QUAN_LOC | Thân ở Quan Lộc: về sau đặt nặng công việc.
+THAN_THIEN_DI | Thân ở Thiên Di: về sau hay đi xa, chịu ảnh hưởng của bên ngoài.
+THAN_TAI_BACH | Thân ở Tài Bạch: về sau lo nhiều cho chuyện tiền.
+THAN_PHU_THE | Thân ở Phu Thê: về sau gắn chặt với người bạn đời.
+HOA_LOC | tiền, sự thuận lợi và duyên với người
+HOA_QUYEN | quyền, sự chủ động và cạnh tranh
+HOA_KHOA | danh tiếng, việc học và quý nhân
+HOA_KY | chỗ vướng mắc, cần chăm chút nhiều hơn

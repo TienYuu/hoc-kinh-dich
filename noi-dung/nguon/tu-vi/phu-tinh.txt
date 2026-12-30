@@ -1,0 +1,80 @@
+# tên | chữ Hán | loại: cat, sat, khac | nghĩa
+Tả Phù | 左輔 | cat | Người giúp việc, trợ lực từ bạn bè, đồng nghiệp. Làm mạnh thêm sao đi cùng, kể cả sao xấu.
+Hữu Bật | 右弼 | cat | Như Tả Phù, thiên về sự giúp đỡ kín đáo. Tử Vi cần hai sao này nhất.
+Văn Xương | 文昌 | cat | Học hành, thi cử, chữ nghĩa, giấy tờ.
+Văn Khúc | 文曲 | cat | Tài ăn nói, nghệ thuật, sự khéo léo.
+Thiên Khôi | 天魁 | cat | Quý nhân, đỗ đạt, được nâng đỡ đúng lúc.
+Thiên Việt | 天鉞 | cat | Quý nhân, thường đi thành cặp với Thiên Khôi.
+Lộc Tồn | 祿存 | cat | Của cải bền, cơm áo. Đứng một mình thì dè sẻn, cô đơn. Luôn có Kình Dương, Đà La kẹp hai bên.
+Kình Dương | 擎羊 | sat | Cứng, cạnh tranh, va chạm. Ở Thìn, Tuất, Sửu, Mùi thì đổi thành quyết đoán, có quyền.
+Đà La | 陀羅 | sat | Chậm, dây dưa, cố chấp, buồn ngầm. Ở Thìn, Tuất, Sửu, Mùi thì đỡ.
+Hỏa Tinh | 火星 | sat | Nóng, đột ngột, bùng lên. Đi với Tham Lang sáng lại thành cách phát nhanh.
+Linh Tinh | 鈴星 | sat | Nóng ngầm, bứt rứt, việc xảy ra bất ngờ. Cũng hợp với Tham Lang.
+Địa Không | 地空 | sat | Trống, mất mát, ý tưởng khác thường. Đáng ngại nhất ở Tài Bạch và Phúc Đức.
+Địa Kiếp | 地劫 | sat | Hao hụt bất ngờ, được rồi mất. Hay xét chung với Địa Không.
+Thiên Mã | 天馬 | cat | Di chuyển, đổi chỗ, nghị lực. Gặp Lộc thì tốt, gặp Tuần Triệt thì đi nhiều mà ít được.
+Đào Hoa | 桃花 | khac | Duyên, sức hút, chuyện tình cảm. Gặp nhiều sát tinh thì dễ rắc rối.
+Hồng Loan | 紅鸞 | cat | Cưới hỏi, tin vui, sinh nở.
+Thiên Hỷ | 天喜 | cat | Tin vui. Luôn đứng đối diện Hồng Loan.
+Long Trì | 龍池 | cat | Thanh lịch, đẹp đẽ, danh giá.
+Phượng Các | 鳳閣 | cat | Thanh lịch, đẹp đẽ, thường nhắc cùng Long Trì.
+Tam Thai | 三台 | cat | Bệ đỡ, giúp tăng địa vị.
+Bát Tọa | 八座 | cat | Bệ đỡ, đi cặp với Tam Thai.
+Ân Quang | 恩光 | cat | Ơn trên, người giúp chân thành.
+Thiên Quý | 天貴 | cat | Được quý mến, giúp đỡ. Đi cặp với Ân Quang.
+Thai Phụ | 台輔 | cat | Xếp vào nhóm sao văn, thêm phần danh tiếng.
+Phong Cáo | 封誥 | cat | Bằng sắc, tước hiệu, giấy khen.
+Quốc Ấn | 國印 | cat | Con dấu nước: chức vị, sự công nhận chính thức.
+Đường Phù | 唐符 | cat | Sao tốt nhỏ về quyền và danh, hay nhắc cùng Quốc Ấn.
+Thiên Quan | 天官 | cat | Phúc tinh, hình ảnh ơn trên cứu giúp lúc hoạn nạn.
+Thiên Phúc | 天福 | cat | Phúc tinh, ban sự yên lành. Đi cặp với Thiên Quan.
+Thiên Đức | 天德 | cat | Đức hiền hòa, nhân hậu, làm nhẹ điều xấu.
+Nguyệt Đức | 月德 | cat | Đức dịu dàng, hướng thiện, làm nhẹ điều xấu.
+Long Đức | 龍德 | cat | Khoan hòa, được giúp. Có khi quá hiền mà chịu thiệt.
+Phúc Đức | 福德 | cat | Phúc khí, sự bảo hộ. Đây là tên một sao, khác với cung Phúc Đức.
+Thiên Giải | 天解 | cat | Phúc tinh nhỏ, làm nhẹ việc khó.
+Địa Giải | 地解 | cat | Phúc tinh nhỏ, làm nhẹ việc khó.
+Giải Thần | 解神 | cat | Phúc tinh nhỏ, cùng nghĩa cởi bỏ. Luôn ở cùng cung với Phượng Các.
+Thiên Y | 天醫 | cat | Thuốc men, chữa bệnh.
+Thiên Trù | 天廚 | cat | Bếp trời: ăn uống, sự no đủ.
+Văn Tinh | 文星 | cat | Tên đầy đủ là Lưu Niên Văn Tinh. Thêm sức cho việc học và chữ nghĩa.
+Thiên Tài | 天才 | cat | Tài năng, sự khéo léo.
+Thiên Thọ | 天壽 | cat | Phúc tinh, hình ảnh tuổi thọ và sự điềm đạm.
+Hoa Cái | 華蓋 | khac | Cái lọng: tài hoa, thích một mình, chú trọng hình thức.
+Cô Thần | 孤辰 | khac | Lẻ loi, khép kín. Ở Tài Bạch, Điền Trạch lại giúp giữ của.
+Quả Tú | 寡宿 | khac | Lẻ loi, khép kín. Đi cặp với Cô Thần.
+Thiên Hình | 天刑 | khac | Kỷ luật, luật pháp, dao kéo. Có Xương Khúc thì hợp nghề nghiêm.
+Thiên Riêu | 天姚 | khac | Quyến rũ, đa nghi, thích phong lưu.
+Thiên Khốc | 天哭 | sat | Buồn, hay lo.
+Thiên Hư | 天虛 | sat | Trống trải, lo nghĩ. Đi cặp với Thiên Khốc.
+Thiên Không | 天空 | khac | Thông minh nhưng dễ thành không. Khác với Địa Không.
+Kiếp Sát | 劫殺 | sat | Sao dữ nhỏ, nhắc chừng chuyện mất mát, tai nạn.
+Phá Toái | 破碎 | sat | Sao hao nhỏ, đồ vỡ, việc lỡ dở.
+Lưu Hà | 流霞 | sat | Sao dữ nhỏ, sách hay nhắc chuyện sông nước.
+Thiên Thương | 天傷 | sat | Luôn ở cung Nô Bộc. Chỉ được xét khi vận đi qua.
+Thiên Sứ | 天使 | sat | Luôn ở cung Tật Ách. Chỉ được xét khi vận đi qua.
+Thiên La | 天羅 | khac | Lưới trời, luôn ở Thìn. Hình ảnh bị vướng, muốn ra phải gắng.
+Địa Võng | 地網 | khac | Lưới đất, luôn ở Tuất. Cùng nghĩa với Thiên La.
+Đẩu Quân | 斗君 | khac | Mốc để tính tháng trong năm. Có sách xếp vào sao tốt.
+Thái Tuế | 太歲 | khac | Sao của năm: trách nhiệm, chính danh, cũng dễ va chạm lời nói.
+Thiếu Dương | 少陽 | cat | Sao tốt nhỏ, lanh lợi, vui vẻ.
+Tang Môn | 喪門 | sat | Lo buồn, tang chế.
+Thiếu Âm | 少陰 | cat | Sao tốt nhỏ, hiền và hay tin người.
+Quan Phù | 官符 | khac | Lý lẽ, giấy tờ, kiện cáo. Khác với Quan Phủ.
+Tử Phù | 死符 | sat | Sao xấu nhỏ, buồn phiền.
+Tuế Phá | 歲破 | sat | Chống đối, bất mãn, việc bị ngược.
+Bạch Hổ | 白虎 | sat | Mạnh, quyết liệt, dễ va chạm và lo buồn.
+Điếu Khách | 弔客 | sat | Buồn, thăm viếng. Cùng nhóm với Tang Môn.
+Trực Phù | 直符 | sat | Sao xấu nhỏ, dễ chịu thiệt.
+Bác Sĩ | 博士 | cat | Thông minh, học hỏi. Luôn ở cùng cung với Lộc Tồn.
+Lực Sĩ | 力士 | cat | Sức mạnh, quyền thế.
+Thanh Long | 青龍 | cat | Tin vui.
+Tiểu Hao | 小耗 | sat | Hao tiền nhỏ, tiêu dùng, đổi thay.
+Tướng Quân | 將軍 | khac | Uy mãnh, thích chỉ huy.
+Tấu Thư | 奏書 | cat | Giấy tờ tốt, phúc lộc.
+Phi Liêm | 飛廉 | khac | Nhanh, lẻ loi.
+Hỷ Thần | 喜神 | cat | Hỷ khí, tin vui.
+Bệnh Phù | 病符 | sat | Nhắc chừng ốm đau.
+Đại Hao | 大耗 | sat | Hao tiền lớn, đổi thay, chi tiêu.
+Phục Binh | 伏兵 | sat | Miệng tiếng, chuyện ngầm.
+Quan Phủ | 官府 | sat | Kiện tụng, rắc rối giấy tờ.

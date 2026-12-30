@@ -42,7 +42,7 @@ data class BaiHoc(
     val loiGiai: String?, val gieo: GieoMau?,
 )
 
-class KhoNoiDung(private val doc: (String) -> String) {
+class KhoNoiDung(internal val doc: (String) -> String) {
     val mucLuc: List<QueTomTat> by lazy { JSONArray(doc("que-muc-luc.json")).doiTuong().map(::docTomTat) }
     val baiHoc: List<BaiHoc> by lazy { JSONArray(doc("bai-hoc.json")).doiTuong().map(::docBai) }
     val thuatNgu: List<ThuatNgu> by lazy {

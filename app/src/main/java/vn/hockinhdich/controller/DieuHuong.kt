@@ -1,4 +1,4 @@
-// Điều hướng: bốn tab, mỗi tab giữ chồng màn hình riêng để nút Quay lại hoạt động đúng.
+// Điều hướng: năm tab, mỗi tab giữ chồng màn hình riêng để nút Quay lại hoạt động đúng.
 package vn.hockinhdich.controller
 
 import androidx.compose.runtime.getValue
@@ -7,7 +7,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 
 enum class Tab(val ten: String, val chu: String) {
-    GIEO("Gieo quẻ", "占"), QUE("64 quẻ", "卦"), HOC("Bài học", "學"), NHAT_KY("Nhật ký", "記")
+    GIEO("Gieo quẻ", "占"), QUE("64 quẻ", "卦"), HOC("Bài học", "學"), TU_VI("Tử Vi", "星"), NHAT_KY("Nhật ký", "記")
 }
 
 sealed interface Man {
@@ -17,6 +17,9 @@ sealed interface Man {
     data class DocBai(val id: String) : Man
     data object OnTap : Man
     data object Quiz : Man
+    data object LapLaSo : Man
+    data class XemLaSo(val id: Long) : Man
+    data class BaiTuVi(val id: String) : Man
 }
 
 class DieuHuong {
@@ -35,6 +38,11 @@ class DieuHuong {
 
     fun mo(m: Man) {
         chong[tab] = cua + m
+    }
+
+    /** Thay màn hình đang mở, để nút Quay lại không về màn hình nhập đã xong. */
+    fun thay(m: Man) {
+        chong[tab] = cua.dropLast(1) + m
     }
 
     fun quayLai() {

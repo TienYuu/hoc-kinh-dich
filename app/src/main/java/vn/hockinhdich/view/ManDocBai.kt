@@ -49,19 +49,26 @@ fun ManDocBai(c: HocController, id: String, quayLai: () -> Unit, moBai: (String)
 /** Nội dung bài gồm đoạn văn, danh sách "- " và "1. ", và các dòng lệnh bắt đầu bằng "!" (xem dong_goi.py). */
 @Composable
 private fun NoiDungBai(c: HocController, id: String, noiDung: String, moQue: (Int) -> Unit) {
-    val muc = Regex("^(-|\\d+\\.) (.*)$")
     noiDung.split("\n").filter { it.isNotBlank() }.forEach { d ->
-        val m = muc.find(d)
         when {
             d == "!bang" -> c.viDu(id)?.let { BangViDu(it, moQue) }
             d == "!luan" -> c.viDu(id)?.let { LuanViDu(it) }
             d.startsWith("!tranh ") -> LuoiTranh(c, d.removePrefix("!tranh ").split(",").map { it.toInt() }, moQue)
-            m == null -> Text(chuDam(d), style = MaterialTheme.typography.bodyLarge)
-            else -> Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text(if (m.groupValues[1] == "-") "•" else m.groupValues[1], Modifier.width(22.dp), color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.bodyLarge)
-                Text(chuDam(m.groupValues[2]), Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
-            }
+            else -> DongBai(d)
         }
+    }
+}
+
+private val MUC_DANH_SACH = Regex("^(-|\\d+\\.) (.*)$")
+
+/** Một dòng của bài: đoạn văn, hoặc mục danh sách "- " và "1. ". */
+@Composable
+fun DongBai(d: String) {
+    val m = MUC_DANH_SACH.find(d)
+    if (m == null) Text(chuDam(d), style = MaterialTheme.typography.bodyLarge)
+    else Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(if (m.groupValues[1] == "-") "•" else m.groupValues[1], Modifier.width(22.dp), color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.bodyLarge)
+        Text(chuDam(m.groupValues[2]), Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
     }
 }
 

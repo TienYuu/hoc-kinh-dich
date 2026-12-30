@@ -19,6 +19,7 @@
 - [x] Bản web cài được vào máy và chạy không cần mạng
 - [x] Lời chú Trình Di, Chu Hy ở 64 quẻ, 384 hào; 4.096 lời Tiêu thị Dịch lâm (bản 0.7.1)
 - [x] Thêm 27 bài: từ vựng, ngoại ứng, lỗi thường gặp, nguồn gốc và tư tưởng, chuyện bói trong Tả truyện (bản 0.7.2)
+- [x] Tử Vi Đẩu Số: 22 bài học, lập lá số, luận tổng thể, từng cung và vận năm
 - [ ] Người dùng chạy thử trên điện thoại và góp ý
 
 ## Lệnh thường dùng
@@ -61,6 +62,8 @@ Chiều gọi: View gửi thao tác cho Controller, Controller gọi Model, rồ
 
 **Quiz:** `SinhCauHoi` chọn dạng câu theo chủ đề, `DangCauHoi` tạo từng câu từ dữ liệu quẻ và quy tắc tính, `QuizController` giữ bộ câu đang làm và chấm điểm. Thêm dạng mới thì viết một hàm ở `DangCauHoi` rồi khai trong `SinhCauHoi.cacDang`. Mã bài trong câu hỏi (ví dụ `luc-hao-06`) là số thứ tự bài, nên bài mới phải thêm ở cuối nhóm.
 
+**Tử Vi:** `ManLapLaSo` nhập ngày giờ sinh vào `TuViController`, lưu `NguoiSinh` vào `KhoLaSo` (`la-so.json`), rồi `AnSao.lap` tính `LaSo` mỗi lần mở. `LuanTuVi` chấm điểm và ghép lời từ `KhoTuVi`. Bài học Tử Vi đi qua `HocTuViController`, tiến độ ở `tien-do-tu-vi.json`, tách khỏi bài Kinh Dịch.
+
 ## Dữ liệu
 
 | File | Nội dung |
@@ -83,6 +86,10 @@ Chiều gọi: View gửi thao tác cho Controller, Controller gọi Model, rồ
 | `assets/noi-dung/que/NN.json` | Đủ nội dung một quẻ |
 | `assets/noi-dung/bai-hoc.json` | 68 bài kèm câu hỏi, quẻ mẫu và lời giải của bài ví dụ |
 | `assets/noi-dung/bang-tra.json` | Ngũ hành, can chi, bát quái, nạp giáp, vượng suy, lục thú, hợp xung, tuần không, dụng thần |
+| `noi-dung/nguon/tu-vi/*.txt` | Nghĩa sao, cung, cách cục, lời khuyên, nét nền. Các cột cách nhau bằng dấu gạch đứng, mẫu ghi ở đầu file |
+| `noi-dung/nguon/tu-vi/bai-hoc.md` | Bài học Tử Vi, cách viết như `bai-hoc/*.md`. Lệnh riêng: `!ban` khung 12 chi, `!laso` lá số mẫu |
+| `noi-dung/mau-tu-vi.json` | 240 lá số do `cong-cu/an_sao.py` tính theo lối tra bảng, để test Kotlin so từng sao |
+| `assets/noi-dung/tu-vi/` | `giai-nghia.json` và `bai-hoc.json`, do `python3 cong-cu/dong_goi_tu_vi.py` tạo |
 
 Trang `xem-thu/index.html` dùng để đọc thử nội dung trên trình duyệt, không thuộc app.
 
@@ -95,6 +102,16 @@ Chuỗi `hao` luôn viết từ hào 1 (dưới cùng) lên hào 6; `1` là dư�
 - Lục Hào: tháng tính theo tiết khí; lục thân của hào biến tính theo họ bản quái; Mậu khởi Câu Trần, Kỷ khởi Đằng Xà; Thổ nhập mộ ở Thìn.
 - Từ 23 giờ (đầu giờ Tý) tính sang ngày mới, sửa ở `LichAm.thoiDiem`.
 - Luận quẻ cộng điểm từng lực: từ +2 là Thuận, từ −3 trở xuống là Khó, còn lại là Lưng chừng. Thang điểm này do app đặt ra, không có trong sách cổ; hai mốc chọn để gieo ngẫu nhiên thì ba mức ra gần đều nhau (`LuanTheoViecTest`).
+
+## Quy ước Tử Vi
+
+- An sao theo lối phổ biến ở Việt Nam, gần với Tử Vi Đẩu Số Tân Biên (Vân Đằng Thái Thứ Lang). Hỏa, Linh đi thuận nghịch theo âm dương nam nữ; Khôi, Việt tuổi Canh ở Ngọ, Dần; Lưu Hà Đinh ở Thìn, Canh ở Thân; đại vận khởi tại Mệnh.
+- Tháng nhuận tính như tháng chính, người sinh sau ngày 15 chọn được cách kia. Tuổi Canh mặc định Thái Âm hóa Khoa, Thiên Đồng hóa Kỵ, chọn được bản đảo.
+- Từ 23 giờ tính sang ngày hôm sau. App không tự chỉnh múi giờ cũ, chỉ nhắc trong bài 2.
+- Ba mức Thuận, Vừa, Cần gắng là thang của app; hai mốc chọn để ba mức ra gần đều nhau (`LuanTuViTest`).
+- Đã khớp hai lá số mẫu trên mạng (tuvivietnam.vn, nam 24/8/2000 giờ Tuất; tuvigiacngo.com, nam 15/3 năm Giáp Thìn giờ Ngọ). Cả hai đều là Dương nam, nên chiều nghịch của Âm nam, Dương nữ mới chỉ khớp quy tắc trong sách, chưa có lá số thật để so.
+- `sao-cung.txt` là phần tự suy từ tính của sao và việc của cung. Phần còn lại viết lại bằng lời riêng từ Tử Vi Đẩu Số Toàn Thư (Wikisource), tuvi.cohoc.net, hocvienlyso.org, tracuutuvi.com.
+- Phần lịch sử ở bài 1: Trần Chiêu Ngâm, tạp chí Trung văn Đại học Thành Công, số 75, năm 2021.
 
 ## Đối chiếu với sách Lục Hào
 
@@ -121,12 +138,12 @@ Chuỗi `hao` luôn viết từ hào 1 (dưới cùng) lên hào 6; `1` là dư�
 ## Mục lục mã
 
 <!-- MUC-LUC:BAT-DAU -->
-### `app/src/main/java/vn/hockinhdich/controller/BoDieuKhien.kt` (22 dòng)
+### `app/src/main/java/vn/hockinhdich/controller/BoDieuKhien.kt` (28 dòng)
 Tạo mọi controller từ kho nội dung và thư mục lưu dữ liệu; dùng chung cho bản Android và bản web.
-- 9: `class BoDieuKhien(kho: KhoNoiDung, thuMuc: File)`
+- 11: `class BoDieuKhien(kho: KhoNoiDung, thuMuc: File)`
 
-### `app/src/main/java/vn/hockinhdich/controller/DieuHuong.kt` (43 dòng)
-Điều hướng: bốn tab, mỗi tab giữ chồng màn hình riêng để nút Quay lại hoạt động đúng.
+### `app/src/main/java/vn/hockinhdich/controller/DieuHuong.kt` (51 dòng)
+Điều hướng: năm tab, mỗi tab giữ chồng màn hình riêng để nút Quay lại hoạt động đúng.
 - 9: `enum class Tab(val ten: String, val chu: String)`
 - 13: `sealed interface Man`
 - 14: `· data object Goc : Man`
@@ -135,10 +152,14 @@ Tạo mọi controller từ kho nội dung và thư mục lưu dữ liệu; dùn
 - 17: `· data class DocBai(val id: String) : Man`
 - 18: `· data object OnTap : Man`
 - 19: `· data object Quiz : Man`
-- 22: `class DieuHuong`
-- 32: `· fun chonTab(t: Tab)`
-- 36: `· fun mo(m: Man)`
-- 40: `· fun quayLai()`
+- 20: `· data object LapLaSo : Man`
+- 21: `· data class XemLaSo(val id: Long) : Man`
+- 22: `· data class BaiTuVi(val id: String) : Man`
+- 25: `class DieuHuong`
+- 35: `· fun chonTab(t: Tab)`
+- 39: `· fun mo(m: Man)`
+- 44: `· fun thay(m: Man)`
+- 48: `· fun quayLai()`
 
 ### `app/src/main/java/vn/hockinhdich/controller/GieoQueController.kt` (106 dòng)
 Màn hình gieo quẻ: câu hỏi, việc, cách gieo, từng lần tung xu; xong thì lưu nhật ký và mở kết quả.
@@ -169,6 +190,13 @@ Bài học và ôn tập: danh sách bài, câu hỏi, ví dụ kèm lời giả
 - 70: `· fun batDauOn()`
 - 75: `· fun lat()`
 - 80: `· fun danhGia(nho: Boolean)`
+
+### `app/src/main/java/vn/hockinhdich/controller/HocTuViController.kt` (37 dòng)
+Bài học Tử Vi: tiến độ và câu trả lời, lưu riêng với bài học Kinh Dịch.
+- 25: `· fun bai(id: String): BaiHoc`
+- 26: `· fun baiSau(id: String): BaiHoc? = bai.getOrNull(bai.indexOfFirst)`
+- 27: `· fun luaChon(id: String, cau: Int): Int? = daChon["$id/$cau"]`
+- 30: `· fun traLoi(id: String, cau: Int, phuongAn: Int)`
 
 ### `app/src/main/java/vn/hockinhdich/controller/KetQuaController.kt` (45 dòng)
 Màn hình kết quả: mở lượt gieo đã lưu, đổi dụng thần, ghi chú.
@@ -218,6 +246,28 @@ Màn hình tra cứu 64 quẻ: tìm không dấu theo tên, số, chữ Hán ho�
 - 29: `· fun dichLam(so: Int): List<LoiLam> = kho.dichLam(so)`
 - 30: `· fun tranh(so: Int): Tranh? = kho.tranh(so)`
 - 31: `· fun tomTat(so: Int): QueTomTat = kho.tomTat(so)`
+
+### `app/src/main/java/vn/hockinhdich/controller/TuViController.kt` (151 dòng)
+Lập và luận lá số Tử Vi: nhập ngày giờ sinh, lưu, chọn cung, chọn năm xem vận.
+- 26: `enum class PhanLuan(val ten: String)`
+- 28: `class TuViController( private val kho: KhoTuVi, private val khoLaSo: KhoLaSo, private val moLaSo: (Long) -> Unit, private val homNay: () -> LocalDate = LocalDate::now, )`
+- 54: `· fun nhapNgay(s: String)`
+- 55: `· fun nhapThang(s: String)`
+- 56: `· fun nhapNam(s: String)`
+- 59: `· fun batDauNhap(p: NguoiSinh? = null)`
+- 90: `· fun lap()`
+- 99: `· fun xoa(p: NguoiSinh)`
+- 105: `· fun hoanTac()`
+- 111: `· fun boHoanTac()`
+- 122: `· fun laSo(id: Long): LaSo?`
+- 129: `· fun moXem(id: Long)`
+- 137: `· fun chonCung(c: ChucNang)`
+- 142: `· fun doiNam(l: LaSo, buoc: Int)`
+- 146: `· fun tongLuan(l: LaSo): List<DoanLuan> = luan.tongLuan(l)`
+- 147: `· fun luanCung(l: LaSo, c: ChucNang): LuanCung = luan.cung(l, l.theo(c))`
+- 148: `· fun luanVan(l: LaSo): LuanVan = luan.van(l, namXem.coerceIn(l.ngayAm.nam, l.ngayAm.nam + 119))`
+- 149: `· fun phuTinh(ten: String): NghiaPhuTinh? = kho.phuTinh[ten]`
+- 150: `· fun trangSinh(ten: String): String = kho.trangSinh.getValue(ten)`
 
 ### `app/src/main/java/vn/hockinhdich/controller/UngDung.kt` (12 dòng)
 Giữ bộ điều khiển của bản Android để dữ liệu sống qua lần xoay màn hình.
@@ -316,6 +366,12 @@ Tiến độ học: bài đã xong, thẻ ghi nhớ 64 quẻ theo cách ôn giã
 - 38: `· fun chiThangTiet(luc: LocalDateTime): Chi`
 - 43: `· fun doiSangAm(ngay: LocalDate): NgayAm`
 
+### `app/src/main/java/vn/hockinhdich/model/LichDoi.kt` (20 dòng)
+Kiểm ngày dương lịch và đổi ngày âm sang dương, dùng cho ô nhập ngày sinh.
+- 6: `object LichDoi`
+- 8: `· fun duong(nam: Int, thang: Int, ngay: Int): LocalDate?`
+- 15: `· fun duongTuAm(a: NgayAm): LocalDate?`
+
 ### `app/src/main/java/vn/hockinhdich/model/LuanLucHao.kt` (121 dòng)
 Luận bảng Lục Hào theo dụng thần: xét sức, hào động, cả quẻ, riêng từng việc rồi kết luận và đoán thời gian.
 - 5: `object LuanLucHao`
@@ -375,6 +431,7 @@ Kiểu dữ liệu nội dung (quẻ, bài học) và kho đọc JSON; hàm mở
 - 34: `data class CauHoi(val hoi: String, val phuongAn: List<String>, val dung: Int, val giaiThich: String, val rieng: Boolean = false)`
 - 37: `data class GieoMau(val luot: LuotGieo, val mongDoi: Muc)`
 - 39: `data class BaiHoc( val id: String, val nhom: String, val thuTu: Int, val tieuDe: String, val noiDung: String, val cauHoi: List<CauHoi>, /** Phần chỉ hiện sau khi người học bấm mở; null là bài không có lời giải riêng. */ val loiGiai: String?, val gieo: GieoMau?, )`
+- 45: `class KhoNoiDung(internal val doc: (String) -> String)`
 - 57: `· fun tomTat(so: Int): QueTomTat`
 - 58: `· fun theoHao(hao: String): QueTomTat = theoHao.getValue(hao)`
 - 59: `· fun bai(id: String): BaiHoc`
@@ -434,6 +491,84 @@ Tranh minh họa một quẻ: danh sách hình (đường SVG, khóa màu) và h
 - 11: `class Tranh(val moTa: String, val hinh: List<HinhVe>)`
 - 18: `internal fun docTranh(o: JSONObject)`
 
+### `app/src/main/java/vn/hockinhdich/model/tuvi/AnSao.kt` (174 dòng)
+An sao Tử Vi theo lối phổ biến ở Việt Nam (Tử Vi Đẩu Số Tân Biên); mọi vị trí tính bằng số cung, Tý là 0, Hợi là 11.
+- 10: `object AnSao`
+- 49: `· fun napAm(cc: CanChi): String`
+- 55: `· fun hanhNapAm(ten: String): Hanh = Hanh.entries.first`
+- 58: `· fun canCung(canNam: Can, chi: Int): Can = Can.entries[(canNam.ordinal % 5 * 2 + 2 + (chi + 10) % 12) % 10]`
+- 60: `· fun menh(g: Goc): Int = (g.thang + 1 - g.gio.ordinal).mod(12)`
+- 61: `· fun than(g: Goc): Int = (g.thang + 1 + g.gio.ordinal).mod(12)`
+- 63: `· fun cuc(g: Goc): Cuc`
+- 69: `· fun tuVi(cuc: Int, ngay: Int): Int`
+- 76: `· fun viTri(g: Goc): Map<String, Int>`
+- 133: `· fun tuHoa(can: Can, canhAmKy: Boolean = false): Map<String, Hoa>`
+- 138: `· fun triet(can: Can): Set<Int> = (8 - 2 * (can.ordinal % 5)).let`
+- 140: `· fun trangSinh(cuc: Cuc, chieu: Int, cung: Int): String`
+- 145: `· fun doSang(sao: String, cung: Int): DoSang? =`
+- 148: `· fun goc(p: NguoiSinh): Goc`
+- 155: `· fun lap(p: NguoiSinh): LaSo`
+
+### `app/src/main/java/vn/hockinhdich/model/tuvi/KhoLaSo.kt` (46 dòng)
+Lá số đã lưu: chỉ ghi dữ kiện sinh, lá số được tính lại khi mở. Nằm trong bộ nhớ riêng của app, không gửi đi đâu.
+- 16: `· fun tim(id: Long): NguoiSinh? = tatCa.find`
+- 19: `· fun luu(p: NguoiSinh)`
+- 21: `· fun xoa(id: Long)`
+
+### `app/src/main/java/vn/hockinhdich/model/tuvi/KhoTuVi.kt` (68 dòng)
+Nội dung chữ của phần Tử Vi: nghĩa sao, cung, cách cục, lời khuyên và bài học; đọc từ assets/noi-dung/tu-vi.
+- 13: `data class NghiaChinhTinh( val ten: String, val han: String, val hanh: String, val nhom: String, val gon: String, val tinh: String, val sang: String, val ham: String, val cung: Map<String, String>, )`
+- 18: `enum class LoaiPhu`
+- 20: `data class NghiaPhuTinh(val ten: String, val han: String, val loai: LoaiPhu, val nghia: String)`
+- 23: `data class NghiaCung(val ten: String, val han: String, val chuVe: String, val cachDoc: String, val khuyen: List<String>)`
+- 25: `data class CachCuc(val ma: String, val ten: String, val han: String, val dieuKien: String, val nghia: String)`
+- 56: `· fun cung(c: ChucNang): NghiaCung = cung.getValue(c.ten)`
+- 57: `· fun nen(khoa: String): String = nen.getString(khoa)`
+
+### `app/src/main/java/vn/hockinhdich/model/tuvi/KieuTuVi.kt` (81 dòng)
+Kiểu dữ liệu của lá số Tử Vi: người sinh, mười hai cung, sao đã an, cục, bản mệnh. Không phụ thuộc Android.
+- 12: `enum class ChucNang(val ten: String)`
+- 17: `enum class DoSang(val ten: String, val chu: String)`
+- 23: `enum class Hoa(val ten: String)`
+- 25: `enum class Cuc(val ten: String, val so: Int, val hanh: Hanh)`
+- 31: `data class SaoAn(val ten: String, val chinh: Boolean, val sang: DoSang?, val hoa: Hoa?)`
+- 33: `data class Cung( val chi: Chi, val can: Can, val chucNang: ChucNang, val laThan: Boolean, val sao: List<SaoAn>, val trangSinh: String, val tuan: Boolean, val triet: Boolean, /** Tuổi âm bắt đầu đại vận mười năm ở cung này. */ val daiVan: Int, )`
+- 41: `· fun co(ten: String): Boolean`
+- 45: `data class TuyChon( /** Sinh sau ngày 15 của tháng nhuận thì tính sang tháng sau. */ val nhuanChiaDoi: Boolean = false, /** Tuổi Canh: Thiên Đồng hóa Khoa, Thái Âm hóa Kỵ; mặc định là ngược lại. */ val canhAmKy: Boolean = false, )`
+- 53: `data class NguoiSinh( val id: Long, val ten: String, val nam: Boolean, val ngay: LocalDate, val gio: Int, val tuyChon: TuyChon = TuyChon(), )`
+- 58: `data class Goc(val namSinh: CanChi, val thang: Int, val ngay: Int, val gio: Chi, val nam: Boolean)`
+- 66: `class LaSo( val nguoi: NguoiSinh, val ngayAm: NgayAm, val goc: Goc, val cuc: Cuc, val banMenh: String, val hanhMenh: Hanh, /** Xếp theo địa chi, từ Tý tới Hợi. */ val cung: List<Cung>, )`
+- 74: `· fun theo(c: ChucNang): Cung`
+- 75: `· fun cuaSao(ten: String): Cung = cung.first`
+- 76: `· fun xungChieu(c: Cung): Cung`
+- 77: `· fun tamHop(c: Cung): List<Cung> = listOf(4, 8).map`
+- 80: `· fun tuChinh(c: Cung): List<Cung> = listOf(c) + tamHop(c) + xungChieu(c)`
+
+### `app/src/main/java/vn/hockinhdich/model/tuvi/LuanTuVi.kt` (162 dòng)
+Luận lá số: chấm từng cung theo sao tại cung và sao chiếu về, rồi ghép thành lời kèm lý do; tổng luận và luận vận năm.
+- 5: `enum class MucCung(val ten: String)`
+- 8: `data class LyDo(val diem: Int, val chu: String)`
+- 11: `data class LoiSao(val sao: SaoAn, val nghia: NghiaChinhTinh, val muon: Boolean, val taiCung: String, val doSang: String?)`
+- 13: `data class LuanCung( val cung: Cung, val nghia: NghiaCung, val muc: MucCung, val diem: Int, val tomTat: String, val loiSao: List<LoiSao>, val lyDo: List<LyDo>, val khuyen: String, )`
+- 18: `data class DoanLuan(val tieuDe: String, val cau: List<String>)`
+- 20: `data class LuanVan(val han: NamHan, val daiVan: LuanCung?, val nam: List<String>, val muc: MucCung, val khuyen: String)`
+- 23: `· fun cung(l: LaSo, c: Cung): LuanCung`
+- 78: `· fun tatCa(l: LaSo): List<LuanCung> = ChucNang.entries.map`
+- 80: `· fun tongLuan(l: LaSo): List<DoanLuan>`
+- 118: `· fun van(l: LaSo, nam: Int): LuanVan`
+
+### `app/src/main/java/vn/hockinhdich/model/tuvi/TimCachCuc.kt` (55 dòng)
+Dò các cách cục quanh cung Mệnh; điều kiện viết bằng lời ở noi-dung/nguon/tu-vi/cach-cuc.txt.
+- 6: `object TimCachCuc`
+- 8: `· fun tim(l: LaSo): List<String> = DO.filter`
+
+### `app/src/main/java/vn/hockinhdich/model/tuvi/VanHan.kt` (31 dòng)
+Vận hạn của lá số: đại vận mười năm, tiểu hạn, cung lưu niên và chín sao lưu của năm đang xem.
+- 9: `data class NamHan( val nam: Int, val canChi: CanChi, val tuoi: Int, val daiVan: Cung?, val tieuHan: Cung, val luuNien: Cung, val saoLuu: Map<Cung, List<String>>, )`
+- 13: `object VanHan`
+- 16: `· fun canChiNam(nam: Int)`
+- 19: `· fun xem(l: LaSo, nam: Int): NamHan`
+
 ### `app/src/main/java/vn/hockinhdich/view/BangLucHaoView.kt` (72 dòng)
 Bảng Lục Hào sáu hàng, hào 6 ở trên: lục thú, lục thân, can chi, vạch, Thế Ứng, hào biến.
 - 24: `fun BangLucHaoView(b: BangLucHao)`
@@ -451,9 +586,9 @@ Chữ có thuật ngữ gạch chân, chạm vào thì mở khung giải thích 
 - 60: `fun OThuatNgu(chu: String, kieu: TextStyle, mau: Color = Color.Unspecified, tra: String = chu)`
 - 71: `fun KhungThuatNgu(c: ThuatNguController, moBai: (String) -> Unit)`
 
-### `app/src/main/java/vn/hockinhdich/view/GiaoDien.kt` (76 dòng)
-Khung app: thanh bốn tab ở dưới, chọn màn hình theo điều hướng, nút Quay lại.
-- 25: `fun GiaoDien(u: BoDieuKhien)`
+### `app/src/main/java/vn/hockinhdich/view/GiaoDien.kt` (85 dòng)
+Khung app: thanh năm tab ở dưới, chọn màn hình theo điều hướng, nút Quay lại.
+- 29: `fun GiaoDien(u: BoDieuKhien)`
 
 ### `app/src/main/java/vn/hockinhdich/view/LoiChuView.kt` (96 dòng)
 Lời chú của Chu Hy, Trình Di và lời Tiêu thị Dịch lâm; dài nên chỉ mở ra khi chạm vào.
@@ -476,14 +611,18 @@ Tab Bài học: danh sách bài theo nhóm, lối vào ôn tập và quiz; màn 
 - 29: `fun ManBaiHoc(c: HocController, quiz: QuizController, cuon: LazyListState, moBai: (String) -> Unit, moOnTap: () -> Unit, moQuiz: () -> Unit)`
 - 72: `fun ManOnTap(c: HocController, quayLai: () -> Unit)`
 
-### `app/src/main/java/vn/hockinhdich/view/ManDocBai.kt` (125 dòng)
+### `app/src/main/java/vn/hockinhdich/view/ManDocBai.kt` (132 dòng)
 Trang đọc một bài: văn bản, bảng quẻ mẫu, tranh, câu hỏi và lời giải mở sau.
 - 30: `fun ManDocBai(c: HocController, id: String, quayLai: () -> Unit, moBai: (String) -> Unit, moQue: (Int) -> Unit)`
-- 109: `fun CauHoiView(h: CauHoi, chon: Int?, bam: (Int) -> Unit)`
+- 66: `fun DongBai(d: String)`
+- 116: `fun CauHoiView(h: CauHoi, chon: Int?, bam: (Int) -> Unit)`
 
 ### `app/src/main/java/vn/hockinhdich/view/ManGieoQue.kt` (205 dòng)
 Màn hình gieo quẻ: nhập câu hỏi, chọn việc và cách gieo, tung ba đồng xu hoặc lập Mai Hoa.
 - 55: `fun ManGieoQue(c: GieoQueController)`
+- 76: `fun <T> HangChon(nhan: String, ds: List<T>, dang: T, ten: (T) -> String, chon: (T) -> Unit)`
+- 95: `fun O(chu: String, doi: (String) -> Unit, goiY: String, modifier: Modifier, so: Boolean = false)`
+- 107: `fun NutVang(chu: String, bat: Boolean = true, bam: () -> Unit)`
 
 ### `app/src/main/java/vn/hockinhdich/view/ManKetQua.kt` (195 dòng)
 Màn hình kết quả: kết luận trước, rồi lý do, lời cần đọc, bảng Lục Hào hoặc Thể Dụng, ghi chú.
@@ -528,6 +667,26 @@ Thẻ bài của một quẻ: khung sơn mài viền vàng, số quẻ, chữ H�
 Vẽ tranh minh họa của một quẻ bằng nét vector mảnh trên nền giấy, sắc nét ở mọi cỡ.
 - 26: `internal val GIAY = Color(0xFFFBF8F1)`
 - 41: `fun TranhView(t: Tranh, modifier: Modifier = Modifier, moTa: String = t.moTa)`
+
+### `app/src/main/java/vn/hockinhdich/view/tuvi/LuoiLaSo.kt` (139 dòng)
+Khung lá số 12 ô quanh một ô giữa: vẽ lá số thật, hoặc khung trống chỉ có địa chi để dạy bài.
+- 64: `fun KhungTrong()`
+- 78: `fun LuoiLaSo(l: LaSo, chon: Cung?, bam: ((Cung) -> Unit)?)`
+
+### `app/src/main/java/vn/hockinhdich/view/tuvi/ManLapLaSo.kt` (82 dòng)
+Màn hình nhập ngày giờ sinh để lập lá số Tử Vi.
+- 34: `internal fun tenGio(i: Int): String = when (i)`
+- 41: `fun ManLapLaSo(c: TuViController, quayLai: () -> Unit)`
+
+### `app/src/main/java/vn/hockinhdich/view/tuvi/ManTuVi.kt` (104 dòng)
+Tab Tử Vi: lối vào lập lá số, các lá số đã lưu và danh sách bài học; trang đọc một bài Tử Vi.
+- 39: `fun ManTuVi(c: TuViController, hoc: HocTuViController, cuon: LazyListState, moNhap: () -> Unit, moLaSo: (Long) -> Unit, moBai: (String) -> Unit)`
+- 85: `internal fun moTa(p: NguoiSinh)`
+- 88: `fun ManBaiTuVi(c: HocTuViController, id: String, quayLai: () -> Unit, moBai: (String) -> Unit)`
+
+### `app/src/main/java/vn/hockinhdich/view/tuvi/ManXemLaSo.kt` (133 dòng)
+Trang một lá số: khung 12 cung, tổng luận, luận từng cung kèm lý do, luận vận năm.
+- 40: `fun ManXemLaSo(c: TuViController, id: Long, quayLai: () -> Unit, sua: () -> Unit)`
 
 ### `app/src/test/java/vn/hockinhdich/model/DoiChieuTest.kt` (84 dòng)
 So phần tính Kotlin với bộ tính tham chiếu Python (noi-dung/mau-*.json) và với dữ liệu 64 quẻ.
@@ -594,6 +753,24 @@ Kiểm việc tìm thuật ngữ trong câu và việc mọi thuật ngữ đề
 - 30: `· fun `bai lien quan co that va loi giai ngan`()`
 - 38: `· fun `cac tu kho trong loi luan deu co giai thich`()`
 
+### `app/src/test/java/vn/hockinhdich/model/tuvi/AnSaoTest.kt` (104 dòng)
+So bộ an sao với bản Python viết theo lối tra bảng, và với hai lá số mẫu đã đăng trên mạng.
+- 18: `class AnSaoTest`
+- 26: `· fun `khop bo tinh Python o moi mau`()`
+- 49: `· fun `la so mau tu ngay duong lich`()`
+- 65: `· fun `gio Ty sau 23 gio tinh sang ngay hom sau`()`
+- 76: `· fun `thang nhuan tinh theo tuy chon`()`
+- 86: `· fun `van han theo tuoi am`()`
+- 98: `· fun `luu roi doc lai`()`
+
+### `app/src/test/java/vn/hockinhdich/model/tuvi/LuanTuViTest.kt` (73 dòng)
+Kiểm phần luận lá số: lá số mẫu khớp lời trong bài học, mọi lá số đều có đủ lời, ba mức ra cân nhau.
+- 13: `class LuanTuViTest`
+- 22: `· fun `la so mau dung nhu bai hoc`()`
+- 35: `· fun `moi la so deu luan du va ba muc can nhau`()`
+- 57: `· fun `khung chinh tinh dung luat doi xung`()`
+- 69: `· fun `du 22 bai hoc, moi bai co cau hoi`()`
+
 ### `app/src/test/java/vn/hockinhdich/view/GiaoDienTest.kt` (223 dòng)
 Chạy app thật trên Robolectric: đi hết các màn hình, gieo quẻ, lưu nhật ký; chụp ảnh vào app/build/anh/.
 - 33: `class GiaoDienTest`
@@ -607,6 +784,20 @@ Chạy app thật trên Robolectric: đi hết các màn hình, gieo quẻ, lưu
 - 185: `· fun `bai nguon goc va chuyen xua mo duoc`()`
 - 195: `· fun `quiz tu chon chu de den bang diem`()`
 - 215: `· fun `bai nho que co tranh va mo duoc que`()`
+
+### `app/src/test/java/vn/hockinhdich/view/TuViGiaoDienTest.kt` (104 dòng)
+Chạy tab Tử Vi trên Robolectric: học bài, lập lá số, đọc tổng luận, từng cung, vận hạn; chụp ảnh vào app/build/anh/.
+- 30: `class TuViGiaoDienTest`
+- 51: `· fun `lap la so roi doc luan`()`
+- 80: `· fun `nhap ngay am, ngay sai va thang nhuan`()`
+- 93: `· fun `doc bai hoc co khung va la so mau`()`
+
+### `cong-cu/an_sao.py` (107 dòng)
+Bộ an sao Tử Vi viết theo lối đếm cung và tra bảng, độc lập với bản Kotlin; dùng để sinh mẫu đối chiếu mau-tu-vi.json.
+- 53: `dem(tu, buoc, thuan=True)`
+- 60: `tam_hop(bang, chi)`
+- 63: `lap(can, chi, thang, ngay, gio, nam)`
+- 101: `mau()`
 
 ### `cong-cu/dong_goi.py` (256 dòng)
 Gộp nội dung nguồn thành JSON cho app và kiểm tra. Chạy: python3 cong-cu/dong_goi.py
@@ -626,6 +817,14 @@ Gộp nội dung nguồn thành JSON cho app và kiểm tra. Chạy: python3 con
 - 225: `ghi(ten, dl)`
 - 231: `ghi_xem_thu(que, bai)`
 - 238: `chay()`
+
+### `cong-cu/dong_goi_tu_vi.py` (83 dòng)
+Gộp nội dung Tử Vi ở noi-dung/nguon/tu-vi thành JSON cho app và kiểm tra. Chạy: python3 cong-cu/dong_goi_tu_vi.py
+- 12: `can(dk, tin)`
+- 16: `doc_bang(ten, so_cot)`
+- 28: `doc_chinh_tinh()`
+- 39: `doc_bai()`
+- 57: `chay()`
 
 ### `cong-cu/goi_web.py` (36 dòng)
 Hoàn thiện thư mục web vừa dựng: bỏ file .map, điền vào sw.js danh sách file cần lưu để chạy không có mạng.

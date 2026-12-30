@@ -1,4 +1,4 @@
-// Khung app: thanh bốn tab ở dưới, chọn màn hình theo điều hướng, nút Quay lại.
+// Khung app: thanh năm tab ở dưới, chọn màn hình theo điều hướng, nút Quay lại.
 package vn.hockinhdich.view
 
 import androidx.activity.compose.BackHandler
@@ -20,12 +20,17 @@ import androidx.compose.ui.Modifier
 import vn.hockinhdich.controller.BoDieuKhien
 import vn.hockinhdich.controller.Man
 import vn.hockinhdich.controller.Tab
+import vn.hockinhdich.view.tuvi.ManBaiTuVi
+import vn.hockinhdich.view.tuvi.ManLapLaSo
+import vn.hockinhdich.view.tuvi.ManTuVi
+import vn.hockinhdich.view.tuvi.ManXemLaSo
 
 @Composable
 fun GiaoDien(u: BoDieuKhien) {
     val d = u.dieuHuong
     val cuonQue = rememberLazyListState()
     val cuonBai = rememberLazyListState()
+    val cuonTuVi = rememberLazyListState()
     val giuCho = rememberSaveableStateHolder()
     // Màn hình đã rời khỏi thì quên vị trí cuộn; màn hình còn nằm dưới thì giữ lại.
     val quayLai = {
@@ -40,7 +45,7 @@ fun GiaoDien(u: BoDieuKhien) {
             NavigationBar {
                 Tab.entries.forEach { t ->
                     NavigationBarItem(
-                        d.tab == t, { d.chonTab(t) }, { ChuHan(t.chu, 20) }, label = { Text(t.ten) },
+                        d.tab == t, { d.chonTab(t) }, { ChuHan(t.chu, 20) }, label = { Text(t.ten, maxLines = 1, softWrap = false) },
                         colors = NavigationBarItemDefaults.colors(
                             selectedTextColor = MaterialTheme.colorScheme.primary, unselectedIconColor = MaterialTheme.colorScheme.onSurface,
                         ),
@@ -62,10 +67,14 @@ fun GiaoDien(u: BoDieuKhien) {
                         is Man.DocBai -> ManDocBai(u.hoc, m.id, quayLai, moBai, moQue)
                         Man.OnTap -> ManOnTap(u.hoc, quayLai)
                         Man.Quiz -> ManQuiz(u.quiz, quayLai, moBai)
+                        Man.LapLaSo -> ManLapLaSo(u.tuVi, quayLai)
+                        is Man.XemLaSo -> ManXemLaSo(u.tuVi, m.id, quayLai) { d.mo(Man.LapLaSo) }
+                        is Man.BaiTuVi -> ManBaiTuVi(u.hocTuVi, m.id, quayLai) { d.mo(Man.BaiTuVi(it)) }
                         Man.Goc -> when (d.tab) {
                             Tab.GIEO -> ManGieoQue(u.gieoQue)
                             Tab.QUE -> ManTraCuu(u.traCuu, cuonQue, moQue)
                             Tab.HOC -> ManBaiHoc(u.hoc, u.quiz, cuonBai, moBai, { u.hoc.batDauOn(); d.mo(Man.OnTap) }) { d.mo(Man.Quiz) }
+                            Tab.TU_VI -> ManTuVi(u.tuVi, u.hocTuVi, cuonTuVi, { u.tuVi.batDauNhap(); d.mo(Man.LapLaSo) }, { d.mo(Man.XemLaSo(it)) }) { d.mo(Man.BaiTuVi(it)) }
                             Tab.NHAT_KY -> ManNhatKy(u.nhatKy, { d.mo(Man.KetQua(it)) }) { d.chonTab(Tab.GIEO) }
                         }
                     }

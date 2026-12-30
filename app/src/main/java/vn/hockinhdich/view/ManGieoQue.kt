@@ -73,7 +73,7 @@ fun ManGieoQue(c: GieoQueController) {
 private val le = Modifier.padding(horizontal = 16.dp)
 
 @Composable
-private fun <T> HangChon(nhan: String, ds: List<T>, dang: T, ten: (T) -> String, chon: (T) -> Unit) {
+fun <T> HangChon(nhan: String, ds: List<T>, dang: T, ten: (T) -> String, chon: (T) -> Unit) {
     Column {
         Text(nhan, le, color = SonMai.chu, style = MaterialTheme.typography.labelLarge)
         Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp), Arrangement.spacedBy(8.dp)) {
@@ -92,7 +92,7 @@ private fun <T> HangChon(nhan: String, ds: List<T>, dang: T, ten: (T) -> String,
 }
 
 @Composable
-private fun O(chu: String, doi: (String) -> Unit, goiY: String, modifier: Modifier, so: Boolean = false) = OutlinedTextField(
+fun O(chu: String, doi: (String) -> Unit, goiY: String, modifier: Modifier, so: Boolean = false) = OutlinedTextField(
     chu, doi, modifier, placeholder = { Text(goiY) }, singleLine = so, maxLines = 4,
     keyboardOptions = if (so) KeyboardOptions(keyboardType = KeyboardType.Number) else KeyboardOptions.Default,
     colors = OutlinedTextFieldDefaults.colors(
@@ -104,7 +104,7 @@ private fun O(chu: String, doi: (String) -> Unit, goiY: String, modifier: Modifi
 )
 
 @Composable
-private fun NutVang(chu: String, bat: Boolean = true, bam: () -> Unit) = Button(
+fun NutVang(chu: String, bat: Boolean = true, bam: () -> Unit) = Button(
     bam, le.fillMaxWidth().heightIn(min = 56.dp), enabled = bat, shape = RoundedCornerShape(8.dp),
     colors = ButtonDefaults.buttonColors(
         containerColor = SonMai.vang, contentColor = SonMai.chuTrenVang,

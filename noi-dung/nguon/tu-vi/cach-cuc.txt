@@ -1,0 +1,28 @@
+# mã | tên | chữ Hán | điều kiện | nghĩa
+VO_CHINH_DIEU | Mệnh vô chính diệu | 命無正曜 | Cung Mệnh không có sao nào trong 14 chính tinh. | Linh hoạt, dễ theo hoàn cảnh. Đọc bằng cách mượn chính tinh ở Thiên Di, rồi xem Tài Bạch, Quan Lộc. Đây không phải lá số xấu.
+TU_PHU_DONG_CUNG | Tử Phủ đồng cung | 紫府同宮 | Tử Vi và Thiên Phủ cùng ở Mệnh, tại Dần hoặc Thân. | Phúc dày, ổn định.
+QUAN_THAN | Quân thần khánh hội | 君臣慶會 | Tử Vi ở Mệnh, có Tả Phù và Hữu Bật cùng hội. | Người đứng đầu có người phò tá.
+TU_PHU_TRIEU_VIEN | Tử Phủ triều viên | 紫府朝垣 | Mệnh ở Dần hoặc Thân, Tử Vi và Thiên Phủ từ cung khác chầu về. | Bổng lộc bền, có người nâng đỡ.
+PHU_TUONG | Phủ Tướng triều viên | 府相朝垣 | Thiên Phủ và Thiên Tướng ở Tài Bạch, Quan Lộc cùng chầu Mệnh. | Đủ đầy, có vị trí.
+CO_NGUYET | Cơ Nguyệt Đồng Lương | 機月同梁 | Thiên Cơ, Thái Âm, Thiên Đồng, Thiên Lương cùng hội về Mệnh. | Hợp hành chính, tham mưu, kỹ thuật, giáo dục.
+TU_PHU_VU_TUONG | Tử Phủ Vũ Tướng | 紫府武相 | Tử Vi, Thiên Phủ, Vũ Khúc, Thiên Tướng cùng hội về Mệnh. | Hợp tổ chức, quản lý, giữ gìn. Cần thêm Tả Phù, Hữu Bật.
+SAT_PHA_THAM | Sát Phá Tham | 殺破狼 | Mệnh có Thất Sát, Phá Quân hoặc Tham Lang; hai sao kia luôn ở tam hợp. | Khai phá, đời nhiều biến động. Cần sao sáng.
+NHAT_CHIEU | Nhật chiếu lôi môn | 日照雷門 | Thái Dương ở Mệnh tại Mão. Sinh ban ngày thì đúng cách hơn. | Mặt trời mới mọc: sáng sủa, có tiếng.
+NGUYET_LANG | Nguyệt lãng thiên môn | 月朗天門 | Thái Âm ở Mệnh tại Hợi. Sinh ban đêm thì đúng cách hơn. | Trăng sáng cửa trời: tài hoa, dư dả.
+KIM_XAN | Kim xán quang huy | 金燦光輝 | Thái Dương ở Mệnh tại Ngọ. | Mặt trời đứng bóng: rực rỡ, cũng dễ chói.
+TINH_MINH | Nhật Nguyệt tịnh minh | 日月並明 | Mệnh ở Sửu, Thái Dương ở Tỵ, Thái Âm ở Dậu. | Học giỏi, sớm có tiếng.
+MINH_CHAU | Minh châu xuất hải | 明珠出海 | Mệnh ở Mùi, Thái Dương ở Mão, Thái Âm ở Hợi. | Hạt châu ra khỏi biển: nổi danh, cần thêm cát tinh.
+CU_NHAT | Cự Nhật đồng cung | 巨日同宮 | Cự Môn và Thái Dương cùng ở Mệnh, tại Dần hoặc Thân. Ở Dần tốt hơn. | Nổi tiếng nhờ lời nói.
+CU_CO | Cự Cơ cư Mão | 巨機居卯 | Thiên Cơ và Cự Môn cùng ở Mệnh tại Mão. | Mưu trí, tự mình làm nên.
+THACH_TRUNG | Thạch trung ẩn ngọc | 石中隱玉 | Cự Môn ở Mệnh tại Tý hoặc Ngọ, có Hóa Lộc, Hóa Quyền hoặc Hóa Khoa hội về. | Ngọc trong đá: trước khó sau sáng.
+TRIEU_DAU | Thất Sát triều đẩu | 七殺朝斗 | Thất Sát ở Mệnh tại Dần, Thân, Tý hoặc Ngọ. | Gan dạ, chỉ huy được. Cần thêm cát tinh.
+ANH_TINH | Anh tinh nhập miếu | 英星入廟 | Phá Quân ở Mệnh tại Tý hoặc Ngọ. | Dám nghĩ dám đổi, hợp việc cải tổ.
+HUNG_TU | Hùng tú triều viên | 雄宿朝元 | Liêm Trinh ở Mệnh tại Thân hoặc Mùi. | Có tiếng tăm, nghiêm và quyết.
+HOA_THAM | Hỏa Tham, Linh Tham | 火貪鈴貪 | Tham Lang ở Mệnh, có Hỏa Tinh hoặc Linh Tinh ở cùng cung hay tam hợp. | Phát nhanh, cũng cần giữ nhanh.
+THAM_VU | Tham Vũ đồng hành | 貪武同行 | Mệnh ở Thìn, Tuất, Sửu, Mùi; Tham Lang và Vũ Khúc ở Mệnh hoặc đối diện. | Thường khá lên sau 30 tuổi.
+CO_LUONG | Cơ Lương gia hội | 機梁加會 | Thiên Cơ và Thiên Lương cùng ở Mệnh, tại Thìn hoặc Tuất. | Mưu lược, nói hay, thích bàn luận.
+TAM_KY | Tam kỳ gia hội | 三奇加會 | Hóa Lộc, Hóa Quyền, Hóa Khoa cùng hội về Mệnh. | Đủ tài lộc, quyền và danh.
+LOC_MA | Lộc Mã giao trì | 祿馬交馳 | Thiên Mã gặp Lộc Tồn hoặc Hóa Lộc ở Mệnh hay các cung chiếu về, Mã không bị Tuần Triệt. | Làm ăn nơi xa, càng đi càng được.
+TOA_QUY | Tọa quý hướng quý | 坐貴向貴 | Thiên Khôi, Thiên Việt: một sao ở Mệnh, một sao ở cung Thân hoặc Thiên Di. | Có quý nhân, thuận đường học.
+MA_KHONG | Mã ngộ không vong | 馬落空亡 | Thiên Mã đứng ở cung có Tuần hoặc Triệt, và hội về Mệnh. | Đi nhiều mà ít kết quả. Nên chọn ít việc và làm tới cùng.
+PHAN_BOI | Nhật Nguyệt phản bối | 日月反背 | Thái Dương và Thái Âm hội về Mệnh, cả hai đều hãm. | Gắng sức nhiều hơn người mới được biết đến.
