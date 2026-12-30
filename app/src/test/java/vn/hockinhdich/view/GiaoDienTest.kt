@@ -182,6 +182,16 @@ class GiaoDienTest {
     }
 
     @Test
+    fun `bai nguon goc va chuyen xua mo duoc`() {
+        bam("Bài học")
+        for ((ten, anh) in listOf("Hà Đồ và Lạc Thư" to "bai-ha-do", "Nam Khoái: quẻ rất tốt, việc rất hỏng" to "bai-chuyen-xua")) {
+            r.onNode(hasScrollToNodeAction()).performScrollToNode(hasText(ten)); bam(ten); chup(anh)
+            bamCuon("← Quay lại")
+        }
+        chup("bai-hoc-cuoi")
+    }
+
+    @Test
     fun `quiz tu chon chu de den bang diem`() {
         bam("Bài học")
         bam("Quiz"); chup("quiz-0")

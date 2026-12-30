@@ -257,3 +257,75 @@ Phần này nhiều sách nói khác nhau, nên ghi nhật ký để tự kiểm
 - Miệng
 + Tai
 = Khảm là tai, Ly là mắt.
+# Cùng một quẻ, hai lời đoán
+Sách Mai Hoa có hai chuyện ra **cùng một quẻ, cùng một hào động**, nhưng lời đoán khác hẳn nhau. Đây là bài học hay nhất về cách đọc quẻ.
+
+**Chuyện 1: hàng xóm gõ cửa mượn đồ.** Một tối mùa đông, giờ Dậu, có người gõ 1 tiếng, rồi gõ 5 tiếng, và hỏi mượn đồ.
+
+- 1 tiếng: Càn ở trên. 5 tiếng: Tốn ở dưới.
+- 1 + 5 + giờ Dậu 10 = 16. Chia 6 dư 4: hào 4 động.
+- Được **Thiên Phong Cấu**, biến thành **Thuần Tốn**.
+
+Càn là kim loại, Tốn là gỗ. Vậy là món đồ có phần sắt và cán gỗ. Người con đoán là cái cuốc. Người cha nói là cái rìu, vì đêm đông không ai đi cuốc đất, chỉ có bổ củi để đốt lò. Đúng là mượn rìu.
+
+**Chuyện 2: ông lão có vẻ lo.** Giờ Mão, một ông lão đi về hướng Đông Nam, nét mặt buồn.
+
+- Ông lão là Càn 1, hướng Đông Nam là Tốn 5.
+- 1 + 5 + giờ Mão 4 = 10. Chia 6 dư 4: hào 4 động.
+- Lại được **Cấu biến thành Tốn**.
+
+Lời hào 4 quẻ Cấu là "bao vô ngư, khởi hung": trong bọc không có cá, sinh chuyện xấu. Hai quẻ hỗ đều là Càn, kim loại khắc gỗ của Thể. Lời đoán là phải cẩn thận trong 5 ngày. Theo sách, ông lão bị hóc xương cá.
+
+**Học được gì?** Quẻ cho hình ảnh, còn **câu hỏi và hoàn cảnh** quyết định hình ảnh ấy chỉ vào đâu. Sách tóm lại: đoán bằng số thì cũng phải hiểu lẽ thường.
+!tranh 44,57
+Đây là chuyện trong sách để dạy cách lập luận, không phải sự kiện có ghi chép kiểm chứng.
+?* Vì sao người cha đoán là cái rìu chứ không phải cái cuốc?
+- Vì quẻ Tốn chỉ cái rìu
++ Vì đêm đông người ta bổ củi, không cuốc đất
+- Vì nghe tiếng gõ cửa mạnh
+= Quẻ chỉ nói có kim loại và gỗ. Lẽ thường cho biết nốt phần còn lại.
+? Trong Mai Hoa, hai người được cùng một quẻ thì lời đoán có giống nhau không?
+- Luôn giống nhau
++ Có thể khác, tùy câu hỏi và hoàn cảnh
+- Luôn trái ngược nhau
+= Quẻ cho hình ảnh. Hoàn cảnh cho biết hình ảnh ấy chỉ vào đâu.
+? 16 chia 6 dư mấy, tức là hào nào động?
+- Hào 2
++ Hào 4
+- Hào 6
+= 6 × 2 = 12, còn dư 4. Nếu chia hết thì lấy hào 6.
+# Ngoại ứng: những gì thấy quanh mình
+**Ngoại ứng** là điều xảy ra quanh bạn đúng lúc hỏi: một tiếng động, một người đi qua, một câu nói nghe được. Mai Hoa coi đó là thông tin thêm cho quẻ.
+
+**Nguyên tắc đầu tiên:** 不動不占 (bất động bất chiêm), không có gì động thì không bói. Không có việc cũng không bói. Phải có chuyện khác thường, hoặc có việc thật cần hỏi, thì mới lập quẻ.
+
+**Ba chỗ để ý,** sách gọi là tam yếu: tai nghe, mắt thấy, lòng nhận ra. Muốn dùng được thì lòng phải yên.
+
+**Cách dùng:**
+
+- Lập quẻ và xét Thể Dụng trước. Ngoại ứng chỉ để thêm vào.
+- Quẻ xấu mà quanh mình có dấu hiệu tốt thì bớt xấu. Quẻ tốt mà có dấu hiệu xấu thì bớt tốt.
+- Dấu hiệu phải liên quan tới việc hỏi. Sách lấy ví dụ: hỏi chuyện kiện tụng mà bỗng gặp gậy gộc, gông cùm thì không hay.
+- Đừng cứng nhắc. Sách ví người máy móc như người gắn chặt phím đàn rồi đòi gảy cho hay.
+
+**Cẩn thận với chính mình.** Ngoại ứng là phần dễ tự lừa mình nhất. Quanh ta lúc nào cũng có hàng chục thứ đang xảy ra, muốn tìm dấu hiệu tốt hay xấu đều tìm được. Hai cách giữ mình:
+
+1. Chỉ tính điều bạn nhận ra **trước khi** xem kết quả quẻ.
+2. Ghi vào nhật ký ngay lúc đó, đừng nhớ lại sau.
+
+**Về tác giả:** sách Mai Hoa tương truyền của Thiệu Ung, nhưng danh sách tác phẩm trong tiểu sử của ông không có cuốn này, và sách nhắc cả người sống sau ông vài trăm năm. Bản ta đọc có nhiều phần do đời sau viết thêm.
+? "Bất động bất chiêm" nghĩa là gì?
+- Ngồi yên thì mới gieo quẻ
++ Không có gì khác thường hay không có việc thì không bói
+- Quẻ không có hào động thì bỏ
+= Phải có một cái cớ thật thì mới lập quẻ.
+? Ngoại ứng nên dùng thế nào?
++ Thêm vào sau khi đã xét Thể và Dụng
+- Dùng thay cho quẻ
+- Chỉ dùng khi quẻ xấu
+= Quẻ là phần chính. Dấu hiệu xung quanh chỉ làm nhẹ hoặc nặng thêm.
+? Làm sao để bớt tự lừa mình khi dùng ngoại ứng?
+- Tìm thật nhiều dấu hiệu
+- Chỉ nhớ những lần đúng
++ Ghi lại dấu hiệu trước khi xem kết quả quẻ
+= Xem kết quả rồi mới tìm thì rất dễ chỉ thấy điều mình muốn thấy.

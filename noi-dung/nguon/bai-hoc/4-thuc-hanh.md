@@ -243,3 +243,71 @@ Ta có Hỏa Phong Đỉnh, hào 3 động, biến thành Hỏa Thủy Vị Tế
 - Đầu cuối đều tốt
 + Trước dễ sau khó
 = Thủy khắc Hỏa. Lúc đầu được sinh, về cuối lại bị khắc.
+# Vì sao quẻ nào nghe cũng đúng?
+Đây là bài nên đọc trước khi tin mình đoán giỏi.
+
+**Thí nghiệm của Forer.** Năm 1948, nhà tâm lý học Bertram Forer phát cho 39 sinh viên một bản nhận xét tính cách, nói là viết riêng cho từng người. Các bạn chấm độ chính xác trung bình 4,3 trên 5 điểm. Thật ra ai cũng nhận **cùng một bản**, chép từ sách chiêm tinh bán ngoài sạp. Hiện tượng này gọi là **hiệu ứng Barnum:** câu nói chung chung nghe như nói riêng về mình.
+
+**Thiên kiến xác nhận:** ta nhớ những lần đúng và quên những lần sai. Đoán mười lần trúng ba, vài tháng sau ta chỉ kể ba lần ấy.
+
+**Kinh Dịch rất dễ gặp hai điều này,** vì lời quẻ ngắn, nhiều hình ảnh. Hiện chưa có bằng chứng khoa học đáng tin cậy cho thấy Kinh Dịch đoán trước được sự kiện.
+
+**Vậy học để làm gì?** Để có một cách dừng lại, nhìn việc từ nhiều phía, và hiểu một phần văn hóa xưa. Những giá trị ấy không cần quẻ phải linh.
+
+**Cách tập trung thực với mình:**
+
+1. Trước khi biết kết quả, viết một lời đoán **kiểm tra được**. "Sẽ có biến chuyển" thì không kiểm tra được. "Trước ngày 15 có người gọi lại" thì được.
+2. Ghi hạn chót.
+3. Tới hạn thì chấm đúng hoặc sai, không sửa lời đoán.
+4. Đếm cả lần sai. Sau 20 quẻ, nhìn lại tỉ lệ.
+
+App tự lưu mỗi lần gieo vào nhật ký. Hãy viết lời đoán vào ô ghi chú ở cuối trang kết quả, rồi quay lại ghi thêm việc đã diễn ra thế nào.
+? Hiệu ứng Barnum là gì?
+- Nhớ lâu những điều xấu
++ Thấy câu nói chung chung như nói riêng về mình
+- Gieo nhiều thì quẻ linh hơn
+= 39 sinh viên nhận cùng một bản nhận xét mà vẫn thấy rất đúng với mình.
+? Lời đoán nào kiểm tra được?
+- Sắp tới có biến chuyển
+- Việc có lúc thuận lúc khó
++ Trước ngày 15 sẽ có người gọi lại
+= Có việc rõ và có hạn rõ thì mới chấm được đúng hay sai.
+? Thiên kiến xác nhận khiến ta làm gì?
++ Nhớ lần đoán đúng, quên lần đoán sai
+- Đoán sai nhiều hơn
+- Không tin điều gì
+= Vì vậy nên ghi nhật ký và đếm cả lần sai.
+# Đọc lời chú và Dịch lâm trong app
+Trong app, ngoài lời dịch và lời giảng, bạn còn gặp ba giọng nói cổ. Mỗi giọng hợp với một việc.
+
+**Chu Hy** (thời Tống): ngắn, nói thẳng vào việc xem quẻ. Ông hay chỉ ra lời hào dùng cho ai và cần điều kiện gì. Đọc ông **trước**.
+
+**Trình Di** (thời Tống): dài, giảng đạo lý. Ông giải thích vì sao hào này lại có lời ấy, dựa vào chỗ đứng và quan hệ giữa các hào. Đọc ông khi muốn **hiểu** chứ không chỉ muốn biết tốt xấu.
+
+**Tiêu thị Dịch lâm** (thời Hán): mỗi cặp quẻ gốc và quẻ biến có một câu thơ ngắn, tổng cộng 64 × 64 = 4.096 câu. Tương truyền của Tiêu Diên Thọ. Câu thơ cho một **cảnh**, không giải thích gì. Hãy hỏi: cảnh này giống chuyện của mình ở điểm nào?
+
+**Thứ tự gợi ý khi đọc một quẻ:**
+
+1. Tên quẻ và tranh: đang ở tình thế nào.
+2. Lời cần đọc mà app đã chọn theo số hào động.
+3. Lời chú của Chu Hy cho đúng lời ấy.
+4. Phần tính của Lục Hào hoặc Mai Hoa: việc có lực hay không.
+5. Trình Di, nếu còn chỗ chưa hiểu.
+6. Câu Dịch lâm, để có thêm một hình ảnh.
+
+**Khi các lời khác nhau,** đừng chọn lời mình thích nhất. Lời quẻ, lời hào là gốc. Lời chú là ý của người đọc trước mình, và họ cũng có lúc không đồng ý với nhau. App không dùng Dịch lâm để kết luận tốt xấu.
+? Tiêu thị Dịch lâm có bao nhiêu câu, và vì sao?
+- 384 câu, vì có 64 quẻ, mỗi quẻ 6 hào
++ 4.096 câu, vì 64 quẻ gốc ghép với 64 quẻ biến
+- 64 câu, mỗi quẻ một câu
+= 64 × 64 = 4.096. Trường hợp không có hào động cũng có câu riêng.
+? Muốn đọc nhanh lời chú sát với việc xem quẻ thì đọc ai trước?
++ Chu Hy
+- Trình Di
+- Leibniz
+= Chu Hy viết ngắn và coi sách vốn để bói. Trình Di giảng dài về đạo lý.
+? Khi lời chú và lời hào có vẻ khác nhau, lấy gì làm gốc?
+- Lời nào nghe tốt hơn
+- Câu Dịch lâm
++ Lời quẻ và lời hào
+= Lời chú là cách hiểu của người đời sau.

@@ -8,6 +8,7 @@ enum class ChuDeQuiz(val ten: String, val moTa: String) {
     NEN_TANG("Nền tảng", "Bát quái, ngũ hành, can chi"),
     MAI_HOA("Mai Hoa", "Lập quẻ, Thể và Dụng, mùa"),
     LUC_HAO("Lục Hào", "Lục thân, dụng thần, tháng và ngày"),
+    NGUON_GOC("Nguồn gốc và chuyện xưa", "Lịch sử, đồ hình, chuyện bói trong Tả truyện"),
     TRON("Trộn tất cả", "Mỗi câu một chủ đề khác nhau"),
 }
 
@@ -58,6 +59,7 @@ class SinhCauHoi(private val kho: KhoNoiDung, private val r: Random) {
             Dang("nguyet-pha", d::nguyetPha), Dang("the-ung", d::theUng), Dang("luc-thu", d::lucThu), Dang("suc-thang", d::sucThang),
             Dang("hoa", d::hoa), trongBai("luc-hao"),
         ),
+        ChuDeQuiz.NGUON_GOC to listOf(trongBai("nguon-goc"), trongBai("chuyen-xua")),
     )
 
     private fun trongBai(nhom: String): Dang {

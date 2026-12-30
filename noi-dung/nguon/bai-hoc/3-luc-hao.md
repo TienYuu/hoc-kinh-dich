@@ -458,3 +458,75 @@ Cùng một bảng Lục Hào, hỏi việc khác nhau thì chỗ cần nhìn c�
 - Bỏ Lục Hào
 + Việc có lực, nhưng phải làm theo cách biết dừng
 = Một bên nói khả năng, một bên nói cách làm.
+# Khi dấu hiệu tốt không thành
+Người mới hay dừng lại ở câu "có nguyên thần sinh dụng thần, vậy là tốt". Sách cổ dặn phải xem người giúp có đủ sức giúp không.
+
+**Nguyên thần có mà không giúp được khi:**
+
+- Yếu theo tháng ngày, lại nằm yên.
+- Có động nhưng bị ngày, tháng hoặc hào khác khắc.
+- Yếu, lại gặp tuần không hoặc nguyệt phá.
+- Yếu, động rồi hóa thoái, hoặc hóa ra hào khắc lại nó.
+- Bị nhập mộ, như người bị nhốt.
+
+**Dụng thần không có gốc:** nếu dụng thần quá yếu, bị cả tháng lẫn ngày làm hại, thì nguyên thần khỏe mấy cũng khó cứu. Giống như tưới nước cho cây đã chết.
+
+**Ngược lại, có lúc dấu hiệu xấu hóa tốt.** Kỵ thần và nguyên thần cùng động: kỵ thần mải sinh cho nguyên thần, nguyên thần lại sinh cho dụng thần. Lực cứ thế chuyền đi.
+
+Ví dụ dụng thần là Mộc:
+
+- Kỵ thần là Kim, nguyên thần là Thủy.
+- Chỉ có Kim động: Kim khắc Mộc, xấu.
+- Kim và Thủy cùng động: Kim sinh Thủy, Thủy sinh Mộc, lại thành tốt.
+
+**Hào trống mà động** thì không coi là trống hẳn. Nó đang có sức, chỉ chờ qua tuần này là thành.
+
+**Thứ tự nên theo:** dụng thần còn gốc không, rồi nguyên thần có sức không, rồi kỵ thần có động không, cuối cùng mới tới các dấu hiệu khác.
+? Dụng thần là Mộc, kỵ thần Kim và nguyên thần Thủy cùng động thì sao?
+- Rất xấu vì Kim khắc Mộc
++ Có thể thành tốt vì Kim sinh Thủy, Thủy sinh Mộc
+- Không ảnh hưởng gì
+= Lực chuyền qua nguyên thần rồi tới dụng thần.
+? Khi nào nguyên thần có mặt mà vẫn không giúp được?
+- Khi nó vượng và đang động
++ Khi nó yếu và gặp nguyệt phá
+- Khi nó được ngày sinh
+= Người giúp phải đủ sức thì mới giúp được.
+? Khi luận một quẻ Lục Hào, nên xét điều gì trước?
++ Dụng thần còn gốc hay không
+- Lục thú
+- Tên quẻ đẹp hay xấu
+= Dụng thần không còn gốc thì các dấu hiệu tốt khác cũng khó cứu.
+# Lục Hào từ đâu ra, và những lỗi sách cổ hay nhắc
+**Con đường của Lục Hào:**
+
+- **Kinh Phòng** (thế kỷ 1 trước Công nguyên) xếp 64 quẻ thành tám họ. Việc gắn can chi vào hào cũng thường ghi công cho ông, dù thẻ tre cổ hơn đã có cách ghép can chi với quẻ đơn.
+- **Hỏa Châu Lâm,** sách khuyết danh, có từ thời Tống. Thư mục thời ấy ghi rằng thầy bói gieo tiền đều dùng sách này.
+- **Tăng San Bốc Dịch,** có lời tựa năm 1690. Sách dựa trên ghi chép của Dã Hạc Lão Nhân, do Lý Văn Huy soạn lại, có nhiều ví dụ thực tế.
+- **Bốc Phệ Chính Tông** của Vương Duy Đức, có lời tựa năm 1709.
+
+Hai cuốn cuối là nền của phần lớn sách Lục Hào ngày nay. Chúng cũng có chỗ cãi nhau, nên gặp hai sách dạy khác nhau thì đừng lạ.
+
+**Những lỗi được nhắc:**
+
+- **Hỏi hai ba việc trong một quẻ.** Mỗi quẻ chỉ có một dụng thần rõ ràng cho một việc.
+- **Gieo lại vì không thích câu trả lời.** Lời đã rõ mà gieo tiếp thì là nhờn. Riêng khi quẻ không rõ, Tăng San Bốc Dịch cho phép gieo lại, thường là vào hôm sau.
+- **Dựa vào thần sát** (các sao tốt xấu tính theo ngày) mà quên dụng thần. Đó là lấy ngọn bỏ gốc.
+- **Lấy một quẻ đoán cả đời:** tiền, con cái, tuổi thọ cùng lúc.
+
+Vì vậy app chỉ cho một câu hỏi, một dụng thần cho mỗi lần gieo, và không cộng điểm cho thần sát.
+? Vì sao không nên hỏi hai ba việc trong một quẻ?
++ Vì mỗi việc cần một dụng thần riêng
+- Vì quẻ chỉ có sáu hào
+- Vì đồng xu sẽ sai
+= Hỏi gộp thì không biết hào nào đại diện cho việc nào.
+? Theo Tăng San Bốc Dịch, khi nào có thể gieo lại?
+- Khi quẻ ra xấu
++ Khi quẻ không rõ, thường là hôm sau
+- Bất cứ khi nào
+= Lời đã rõ mà gieo tiếp chỉ vì không thích thì là nhờn.
+? Ai thường được ghi công xếp 64 quẻ thành tám họ?
+- Thiệu Ung
+- Vương Duy Đức
++ Kinh Phòng
+= Ông sống ở thế kỷ 1 trước Công nguyên.

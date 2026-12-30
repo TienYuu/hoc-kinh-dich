@@ -35,7 +35,7 @@ class QuizTest {
                 kho.bai(q.bai)
             }
         }
-        assertEquals("$dang", 6 + 8 + 6 + 10, dang.size)
+        assertEquals("$dang", 6 + 8 + 6 + 10 + 2, dang.size)
     }
 
     /** Dò lại đáp án bằng cách tính khác với cách đã sinh ra câu hỏi. */

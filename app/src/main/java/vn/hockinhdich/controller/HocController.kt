@@ -16,7 +16,8 @@ class HocController(
     private val homNay: () -> LocalDate = LocalDate::now,
 ) {
     val nhom: List<Pair<String, List<BaiHoc>>> by lazy {
-        val ten = mapOf("nen-tang" to "Nền tảng", "mai-hoa" to "Mai Hoa Dịch Số", "luc-hao" to "Lục Hào", "thuc-hanh" to "Thực hành luận quẻ")
+        val ten = mapOf("nen-tang" to "Nền tảng", "mai-hoa" to "Mai Hoa Dịch Số", "luc-hao" to "Lục Hào", "thuc-hanh" to "Thực hành luận quẻ",
+            "nguon-goc" to "Nguồn gốc và tư tưởng", "chuyen-xua" to "Chuyện bói trong sử cổ")
         kho.baiHoc.groupBy { it.nhom }.map { (k, v) -> ten.getValue(k) to v }
     }
     val tongSoBai: Int get() = kho.baiHoc.size

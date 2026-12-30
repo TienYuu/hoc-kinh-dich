@@ -405,3 +405,78 @@ Bài trước chỉ cách nhớ từng quẻ. Bài này chỉ cách xếp 64 qu�
 - Vì sách chỉ có 32 quẻ
 - Vì phải gieo hai quẻ mỗi lần
 = Hình lật ngược nhau, nghĩa thường trái nhau, nên nhớ quẻ này thì gợi ra quẻ kia.
+# Đọc các từ tốt xấu trong lời quẻ
+Lời quẻ rất ngắn, nhưng dùng đi dùng lại một nhóm từ. Hiểu nhóm này là đọc được phần lớn lời hào.
+
+**Hệ từ giải thích ngắn gọn:**
+
+- **Cát, hung** (吉, 凶): nói về được và mất.
+- **Hối, lận** (悔, 吝): nói về lỗi nhỏ, điều phải lo. Hối là biết tiếc nên dần tốt lên. Lận là tiếc mà không sửa nên dần xấu đi.
+- **Vô cữu** (无咎): không lỗi, vì khéo sửa chỗ sai. Vô cữu không có nghĩa là may mắn.
+- **Lệ** (厲): nguy, phải cẩn thận. Lệ vẫn có thể đi với cát: hào 6 quẻ Di ghi "lệ cát", nguy mà tốt.
+
+**Những câu hay gặp:**
+
+- **Lợi thiệp đại xuyên:** lợi qua sông lớn, tức là làm được việc lớn, có rủi ro.
+- **Lợi kiến đại nhân:** nên tìm gặp người có uy tín, có hiểu biết.
+- **Lợi hữu du vãng:** có chỗ để đi, nên hành động.
+- **Hữu phu:** có lòng tin, có thành thật.
+- **Quân tử và tiểu nhân:** người biết giữ mình và người hẹp hòi. Hào 4 quẻ Độn ghi quân tử thì tốt, tiểu nhân thì không. Cùng một hào, hai người gặp hai kết quả.
+
+**Nguyên hanh lợi trinh** (元亨利貞) có hai cách hiểu:
+
+- **Truyền thống:** bốn đức là đứng đầu điều lành, thông suốt, hòa với lẽ phải, chính và bền.
+- **Nhiều nhà nghiên cứu ngày nay:** trinh ban đầu nghĩa là hỏi bói, cả câu gần như "rất thông, việc hỏi này có lợi".
+
+App dùng cách hiểu truyền thống, vì các lời chú đều theo hướng ấy.
+? Gặp chữ "vô cữu", nên hiểu thế nào?
+- Rất may mắn
++ Không lỗi, vì biết sửa chỗ sai
+- Sắp có tai họa
+= Hệ từ nói vô cữu là khéo sửa lỗi. Nó nhắc bạn còn việc phải sửa.
+? "Lợi thiệp đại xuyên" khuyên điều gì?
++ Có thể làm việc lớn, có rủi ro
+- Tránh xa sông nước
+- Nên ở yên một chỗ
+= Ngày xưa qua sông lớn là việc nguy hiểm, nên dùng để chỉ việc lớn.
+? Hối và lận khác nhau ở đâu?
+- Hối là rất xấu, lận là rất tốt
+- Hai chữ giống hệt nhau
++ Hối là biết tiếc nên dần tốt, lận là không sửa nên dần xấu
+= Cả hai đều là lỗi nhỏ. Khác nhau ở chỗ có chịu sửa hay không.
+# Đọc hào theo chỗ đứng và theo thời
+Hệ từ tóm tắt tính tình của từng vị trí trong mấy câu ngắn. Thuộc mấy câu này, bạn đoán được giọng của lời hào trước khi đọc.
+
+- **Hào 1, khó biết:** việc mới nhen, chưa rõ hình dạng.
+- **Hào 2, nhiều tiếng khen:** ở giữa quẻ dưới, xa người đứng đầu nên thoải mái.
+- **Hào 3, nhiều điều xấu:** hết quẻ dưới, chưa sang quẻ trên, hay nóng vội.
+- **Hào 4, nhiều điều sợ:** ở sát hào 5, giống người làm việc cạnh vua, phải dè dặt.
+- **Hào 5, nhiều công:** ở giữa quẻ trên, là chỗ của người đứng đầu.
+- **Hào 6, dễ biết:** việc đã tới cuối, kết quả đã rõ. Đi thêm nữa thường là quá đà.
+
+Chữ "nhiều" nghĩa là thường, không phải luôn luôn. Hào 3 quẻ Khiêm rất tốt dù nằm ở chỗ khó.
+
+**Thời là gì?** Mỗi quẻ là một tình thế, gọi là **thời**. Mỗi hào là một chỗ đứng trong tình thế ấy, gọi là **vị**. Cùng là hào cứng cỏi, gặp thời Đại Tráng thì phải kìm lại, gặp thời Quải thì phải quyết.
+
+**Cách dùng khi có hào động:**
+
+1. Đọc tên quẻ để biết đang ở thời nào.
+2. Nhìn hào động nằm chỗ nào để biết mình đang ở đoạn nào của việc.
+3. Rồi mới đọc lời hào.
+
+Ví dụ hỏi chuyện việc làm, được quẻ Tiệm (tiến dần), hào 1 động. Chưa đọc lời cũng đoán được: việc đang tiến từng bước và bạn mới ở bước đầu. Lời hào 1 tả con chim hồng vừa tới bờ nước, đúng là bước đầu.
+? Theo Hệ từ, vị trí nào thường nhiều điều xấu?
+- Hào 2
++ Hào 3
+- Hào 5
+= Hào 3 ở cuối quẻ dưới, lưng chừng và hay nóng vội.
+? Vì sao hào 4 thường nhiều điều sợ?
++ Vì ở sát hào 5, chỗ của người đứng đầu
+- Vì là hào cuối cùng
+- Vì là số chẵn
+= Gần người đứng đầu thì phải dè dặt.
+? Trong Kinh Dịch, "thời" của một quẻ là gì?
+- Giờ gieo quẻ
+- Số ngày phải chờ
++ Tình thế mà quẻ ấy mô tả
+= Quẻ cho biết tình thế, hào cho biết chỗ đứng trong tình thế ấy.
