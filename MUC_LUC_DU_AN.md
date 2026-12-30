@@ -19,7 +19,7 @@
 - [x] Bản web cài được vào máy và chạy không cần mạng
 - [x] Lời chú Trình Di, Chu Hy ở 64 quẻ, 384 hào; 4.096 lời Tiêu thị Dịch lâm (bản 0.7.1)
 - [x] Thêm 27 bài: từ vựng, ngoại ứng, lỗi thường gặp, nguồn gốc và tư tưởng, chuyện bói trong Tả truyện (bản 0.7.2)
-- [x] Tử Vi Đẩu Số: 22 bài học, lập lá số, luận tổng thể, từng cung và vận năm
+- [x] Tử Vi Đẩu Số: 22 bài học, lập lá số, luận tổng thể, từng cung và vận năm (bản 0.9; Mệnh, Thân, cục và 14 chính tinh khớp thư viện iztro trên 236 lá số)
 - [ ] Người dùng chạy thử trên điện thoại và góp ý
 
 ## Lệnh thường dùng
