@@ -329,3 +329,96 @@ Lời hào 4 quẻ Cấu là "bao vô ngư, khởi hung": trong bọc không có
 - Chỉ nhớ những lần đúng
 + Ghi lại dấu hiệu trước khi xem kết quả quẻ
 = Xem kết quả rồi mới tìm thì rất dễ chỉ thấy điều mình muốn thấy.
+# Bốn chuyện gặp trên đường
+Sách Mai Hoa kể bốn lần tình cờ gặp việc lạ rồi lập quẻ. Bốn quẻ này lập theo **hình** trước: con vật hay người là quẻ trên, **hướng** là quẻ dưới. Cộng hai số của quẻ với số giờ để tìm hào động.
+
+**1. Chàng trai vui vẻ.** Giờ Ngọ, một người trẻ từ hướng Nam đi tới, mặt hớn hở.
+
+- Người trẻ là Cấn 7, hướng Nam là Ly 3. Cộng giờ Ngọ 7 được 17, chia 6 dư 5.
+- Quẻ **Bí**, hào 5 động, biến **Gia Nhân**. Thể là Ly.
+- Chấn trong quẻ hỗ và Tốn trong quẻ biến đều là Mộc, sinh cho Ly Hỏa.
+- Lời đoán: trong 17 ngày có tin vui về sính lễ. Sách ghi đúng hẹn thì đính hôn.
+
+**2. Con trâu rống buồn.** Giờ Ngọ, trâu kêu ở hướng Bắc.
+
+- Trâu là Khôn 8, hướng Bắc là Khảm 6. Cộng 7 được 21, chia 6 dư 3.
+- Quẻ **Sư**, hào 3 động, biến **Thăng**. Thể là Khôn.
+- Chấn ở quẻ hỗ và Tốn ở quẻ biến đều khắc Khôn Thổ. Lời hào 3 nói xe chở xác, xấu.
+- Lời đoán: trong 21 ngày trâu bị mổ. Sách ghi ngày thứ 20.
+
+**3. Con gà gáy thảm.** Giờ Mão, ở hướng Tây Bắc.
+
+- Gà là Tốn 5, Tây Bắc là Càn 1. Cộng 4 được 10, chia 6 dư 4.
+- Quẻ **Tiểu Súc**, hào 4 động, biến **Càn**. Thể là Càn, bị Ly trong quẻ hỗ khắc.
+- Có gỗ, có lửa: cảnh nấu nướng. Sách ghi 10 ngày sau khách tới, gà bị thịt.
+
+**4. Cành khô tự rụng.** Giờ Thìn, trời không gió, cành rơi ở hướng Tây.
+
+- Cây khô là Ly 3, hướng Tây là Đoài 2. Cộng 5 được 10, chia 6 dư 4.
+- Quẻ **Khuê**, hào 4 động, biến **Tổn**. Thể là Đoài, bị Ly khắc.
+- Lời đoán: 10 ngày nữa cây bị chặt. Sách ghi đúng như vậy.
+!tranh 22,7,9,38
+**Nhìn ra khuôn chung:**
+
+- **Số ngày** lấy bằng **tổng số** đã cộng: 17, 21, 10, 10. Sách dặn đang đi thì rút còn một nửa, đang ngồi thì gấp đôi, đang đứng thì giữ nguyên.
+- **Cùng là Chấn và Tốn** nhưng với Ly thì sinh, với Khôn thì khắc. Không có quẻ nào tự nó tốt hay xấu, phải xem Thể là ai.
+
+**Chỗ sách nói hơi quá:** ở chuyện 1, sách ghi cả quẻ hỗ lẫn quẻ biến đều sinh cho Thể. Thật ra quẻ hỗ còn có Khảm Thủy, khắc Ly Hỏa. Người đoán đã bỏ qua. Khi tự luận, hãy ghi cả phần không vừa ý.
+
+Đây là chuyện dạy nghề trong sách, không có ghi chép nào khác để kiểm chứng.
+?* Trong chuyện con trâu, vì sao Thể gặp xấu?
++ Vì Chấn và Tốn thuộc Mộc, khắc Khôn Thổ
+- Vì trâu kêu vào buổi trưa
+- Vì Khôn luôn xấu
+= Cùng Chấn và Tốn ấy, trong chuyện chàng trai lại là tốt, vì Mộc sinh Hỏa.
+? Trong Mai Hoa, lập quẻ theo hình và hướng thì con gà thuộc quẻ nào?
+- Ly
++ Tốn
+- Đoài
+= Thuyết quái ghi Tốn là gà, Ly là chim trĩ, Đoài là dê.
+? Tổng số là 10, người hỏi đang ngồi. Theo lời dặn trong sách Mai Hoa thì tính mấy ngày?
+- 5
+- 10
++ 20
+= Đang ngồi thì ứng chậm, nên gấp đôi. Đang đi thì lấy một nửa.
+# Hoa mẫu đơn và tấm biển chùa Tây Lâm
+Hai chuyện này lập quẻ theo **số** trước. Một chuyện nói về điều không tránh được, một chuyện nói về điều sửa được.
+
+**Chuyện hoa mẫu đơn.** Năm Tỵ, tháng 3, ngày 16, giờ Mão. Thiệu Ung cùng khách ngắm hoa mẫu đơn nở rộ. Khách hỏi: hoa đẹp thế này cũng có số sao? Ông đáp: vật gì cũng có số, và vì có người hỏi nên mới bói được.
+
+- Tỵ 6 + 3 + 16 = 25, chia 8 dư 1: Càn ở trên.
+- 25 + Mão 4 = 29, chia 8 dư 5: Tốn ở dưới.
+- 29 chia 6 dư 5: hào 5 động.
+- Được **Cấu**, biến **Đỉnh**, quẻ hỗ là hai lần Càn.
+
+**Lập luận:** Thể là Tốn, tức cây cỏ. Càn Kim khắc, quẻ hỗ lại thêm hai Càn cũng khắc. Không có lực nào sinh cho hoa. Càn là ngựa, Ly ở quẻ biến là giữa trưa. Ông đoán: trưa mai hoa bị ngựa giẫm nát. Sách ghi trưa hôm sau có quan tới xem hoa, hai con ngựa cắn nhau chạy vào vườn.
+
+**Chuyện chùa Tây Lâm.** Ông thấy chữ Lâm (林) trên biển chùa viết thiếu hai nét móc.
+
+- Chữ Tây tính 7 nét: Cấn ở trên. Chữ Lâm 8 nét: Khôn ở dưới.
+- 7 + 8 = 15, chia 6 dư 3: hào 3 động.
+- Được **Bác**, biến **Cấn**, quẻ hỗ là hai lần Khôn.
+
+**Lập luận:** chùa là nơi của các sư, toàn nam giới, mà quẻ thì âm chất chồng, âm đang lột dần dương. Ông đoán chùa có chuyện lôi thôi dính tới phụ nữ, hỏi ra thì đúng.
+
+**Rồi ông bảo thêm hai nét móc vào chữ Lâm.** Chữ thành 10 nét, 10 chia 8 dư 2 là Đoài. Quẻ đổi thành **Tổn**, hào 5 động, biến **Trung Phu**, và lần này các quẻ quay sang sinh cho Thể. Sách ghi chùa từ đó yên.
+!tranh 44,50
+!tranh 23,41
+**Đặt hai chuyện cạnh nhau:** hoa thì chỉ đoán rồi chờ. Tấm biển thì đoán rồi sửa. Người xưa không coi quẻ là bản án. Quẻ xấu là lời hỏi: có chỗ nào sửa được không?
+
+**Đọc với con mắt tỉnh táo:** thêm hai nét chữ khó mà đổi được nếp sống của một ngôi chùa. Nếu chùa yên thật, có lẽ vì lời đoán đã khiến sư trụ trì để ý và chấn chỉnh. Phần có ích nằm ở chỗ **để ý**, không ở nét chữ.
+?* Trong chuyện hoa mẫu đơn, vì sao đoán là ngựa?
+- Vì thấy ngựa ở gần đó
++ Vì Càn khắc Thể, mà Càn là ngựa
+- Vì năm ấy là năm Ngọ
+= Thuyết quái ghi Càn là ngựa. Quẻ khắc Thể cho biết vật gây hại.
+? Chữ 10 nét thì theo Mai Hoa là quẻ đơn nào?
++ Đoài
+- Càn
+- Khôn
+= 10 chia 8 dư 2, mà Đoài là số 2.
+? Chuyện tấm biển chùa Tây Lâm dạy điều gì về quẻ xấu?
+- Quẻ xấu thì không thể đổi
+- Nên gieo lại tới khi được quẻ tốt
++ Nên tìm xem có chỗ nào sửa được không
+= Ông không gieo lại. Ông đổi chính điều sinh ra quẻ.

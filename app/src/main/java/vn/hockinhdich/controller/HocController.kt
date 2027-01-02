@@ -17,7 +17,8 @@ class HocController(
 ) {
     val nhom: List<Pair<String, List<BaiHoc>>> by lazy {
         val ten = mapOf("nen-tang" to "Nền tảng", "mai-hoa" to "Mai Hoa Dịch Số", "luc-hao" to "Lục Hào", "thuc-hanh" to "Thực hành luận quẻ",
-            "nguon-goc" to "Nguồn gốc và tư tưởng", "chuyen-xua" to "Chuyện bói trong sử cổ")
+            "nguon-goc" to "Nguồn gốc và tư tưởng", "chuyen-xua" to "Chuyện bói trong sử cổ",
+            "he-tu" to "Đọc Hệ từ và Thuyết quái", "an-que" to "Án quẻ cổ")
         kho.baiHoc.groupBy { it.nhom }.map { (k, v) -> ten.getValue(k) to v }
     }
     val tongSoBai: Int get() = kho.baiHoc.size

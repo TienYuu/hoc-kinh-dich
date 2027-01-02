@@ -28,3 +28,12 @@ Chỉ dùng để kiểm tra sự kiện. Lời trong bài đều tự viết. T
 - Hiệu ứng Barnum: https://en.wikipedia.org/wiki/Barnum_effect
 - Nickerson 1998, Confirmation Bias, Review of General Psychology 2(2)
 - Sullivan 2009, What's Wrong with the I Ching?, Skeptical Inquirer 33(4)
+
+# Nguồn của 25 bài thêm ở bản 0.9.1
+
+Tra ngày 2/1/2027. Câu dịch và lời giảng do Claude tự viết từ nguyên văn, chưa có chuyên gia soát.
+
+- Nhóm "Đọc Hệ từ và Thuyết quái": 易傳 (繫辭上, 繫辭下, 說卦, 雜卦) trên zh.wikisource.org, số chương theo bản ấy. Bản lụa Mã Vương Đôi: https://en.wikipedia.org/wiki/Xi_Ci
+- Số chữ Cát, Hung theo vị trí hào: đếm từ `noi-dung/du-lieu/nguyen-van-han.json`, tính số hào có chữ 吉 hoặc 凶, không kể lời Dụng.
+- Nhóm "Án quẻ cổ": 增刪卜易 trên zh.wikisource.org, bản gõ chưa soát (Textquality 25%). Chỉ lấy án mà bảng quẻ, can chi và tuần không khớp với bộ tính của app. Lời tựa năm 1690: https://blog.udn.com/DejaVu/4270407
+- Hai bài Mai Hoa: 梅花易數 quyển 1, zh.wikisource.org. Các phép cộng, quẻ hỗ và quẻ biến đã tính lại.

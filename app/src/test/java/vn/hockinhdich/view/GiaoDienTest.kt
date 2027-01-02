@@ -184,7 +184,8 @@ class GiaoDienTest {
     @Test
     fun `bai nguon goc va chuyen xua mo duoc`() {
         bam("Bài học")
-        for ((ten, anh) in listOf("Hà Đồ và Lạc Thư" to "bai-ha-do", "Nam Khoái: quẻ rất tốt, việc rất hỏng" to "bai-chuyen-xua")) {
+        for ((ten, anh) in listOf("Hà Đồ và Lạc Thư" to "bai-ha-do", "Nam Khoái: quẻ rất tốt, việc rất hỏng" to "bai-chuyen-xua",
+            "Chín quẻ cho lúc lo âu" to "bai-he-tu", "Án 1: Bao giờ nhận được văn thư?" to "bai-an-que")) {
             r.onNode(hasScrollToNodeAction()).performScrollToNode(hasText(ten)); bam(ten); chup(anh)
             bamCuon("← Quay lại")
         }

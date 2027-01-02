@@ -35,7 +35,7 @@ class QuizTest {
                 kho.bai(q.bai)
             }
         }
-        assertEquals("$dang", 6 + 8 + 6 + 10 + 2, dang.size)
+        assertEquals("$dang", 6 + 8 + 6 + 11 + 3, dang.size)
     }
 
     /** Dò lại đáp án bằng cách tính khác với cách đã sinh ra câu hỏi. */
@@ -105,7 +105,7 @@ class QuizTest {
     @Test
     fun `que mau trong bai khop voi bo luan`() {
         val co = kho.baiHoc.filter { it.gieo != null }
-        assertEquals(7, co.size)
+        assertEquals(15, co.size)
         for (b in co) {
             val k = TinhKetQua(kho).tinh(b.gieo!!.luot)
             assertEquals(b.tieuDe, b.gieo!!.mongDoi, k.luan.muc)

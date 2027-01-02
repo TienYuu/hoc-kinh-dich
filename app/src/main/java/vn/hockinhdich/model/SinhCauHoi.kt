@@ -57,9 +57,9 @@ class SinhCauHoi(private val kho: KhoNoiDung, private val r: Random) {
         ChuDeQuiz.LUC_HAO to listOf(
             Dang("luc-than", d::lucThan), Dang("dung-than", d::dungThan), Dang("nguyen-ky", d::nguyenKy), Dang("tuan-khong", d::tuanKhong),
             Dang("nguyet-pha", d::nguyetPha), Dang("the-ung", d::theUng), Dang("luc-thu", d::lucThu), Dang("suc-thang", d::sucThang),
-            Dang("hoa", d::hoa), trongBai("luc-hao"),
+            Dang("hoa", d::hoa), trongBai("luc-hao"), trongBai("an-que"),
         ),
-        ChuDeQuiz.NGUON_GOC to listOf(trongBai("nguon-goc"), trongBai("chuyen-xua")),
+        ChuDeQuiz.NGUON_GOC to listOf(trongBai("nguon-goc"), trongBai("chuyen-xua"), trongBai("he-tu")),
     )
 
     private fun trongBai(nhom: String): Dang {
