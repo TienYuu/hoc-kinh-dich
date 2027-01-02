@@ -66,11 +66,11 @@ fun ManXemLaSo(c: TuViController, id: Long, quayLai: () -> Unit, sua: () -> Unit
 }
 
 @Composable
-private fun Doan(s: String) = Text(chuDam(s), style = MaterialTheme.typography.bodyLarge)
+internal fun Doan(s: String) = Text(chuDam(s), style = MaterialTheme.typography.bodyLarge)
 
 /** Hộp nêu mức và câu tóm tắt của một cung hoặc một năm. */
 @Composable
-private fun HopMuc(muc: String, chu: String, khuyen: String) = Column(
+internal fun HopMuc(muc: String, chu: String, khuyen: String) = Column(
     Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surfaceContainer, RoundedCornerShape(12.dp)).padding(16.dp), Arrangement.spacedBy(8.dp),
 ) {
     Text(muc, color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.titleLarge)
@@ -105,7 +105,7 @@ private fun TungCung(c: TuViController, l: LaSo) {
 private fun CacLyDo(x: LuanCung) = x.lyDo.forEach { DongLyDo(it) }
 
 @Composable
-private fun DongLyDo(d: LyDo) = Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(8.dp)) {
+internal fun DongLyDo(d: LyDo) = Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(8.dp)) {
     val dau = if (d.diem > 0) "+${d.diem}" else if (d.diem < 0) "−${-d.diem}" else "0"
     Text(dau, Modifier.width(30.dp), color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.bodyLarge)
     Text(d.chu, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)

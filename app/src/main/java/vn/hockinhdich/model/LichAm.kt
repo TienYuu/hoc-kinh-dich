@@ -68,7 +68,7 @@ object LichAm {
         return NgayAm(jd - dauThang + 1, thang, nam, nhuan)
     }
 
-    private fun soJulius(ngay: LocalDate): Int = ngay.getLong(JulianFields.JULIAN_DAY).toInt()
+    internal fun soJulius(ngay: LocalDate): Int = ngay.getLong(JulianFields.JULIAN_DAY).toInt()
 
     /** Số ngày Julius (giờ địa phương) của điểm sóc thứ k kể từ 1/1/1900. */
     private fun ngaySoc(k: Int): Int {
@@ -91,7 +91,7 @@ object LichAm {
     }
 
     /** Hoàng kinh mặt trời, đơn vị độ, tại ngày Julius theo giờ quốc tế. */
-    private fun hoangKinh(jd: Double): Double {
+    internal fun hoangKinh(jd: Double): Double {
         val t = (jd - 2451545.0) / 36525
         val dr = PI / 180
         val m = (357.52910 + 35999.05030 * t - 0.0001559 * t * t - 0.00000048 * t * t * t) * dr

@@ -1,0 +1,15 @@
+# tên | chữ Hán | loại | cách tra | nghĩa
+Thiên Ất | 天乙貴人 | cat | Từ can ngày: Giáp, Mậu, Canh gặp Sửu, Mùi; Ất, Kỷ gặp Tý, Thân; Bính, Đinh gặp Hợi, Dậu; Nhâm, Quý gặp Mão, Tỵ; Tân gặp Dần, Ngọ. | Quý nhân: lúc khó hay có người giúp.
+Văn Xương | 文昌 | cat | Từ can ngày: Giáp Tỵ, Ất Ngọ, Bính và Mậu Thân, Đinh và Kỷ Dậu, Canh Hợi, Tân Tý, Nhâm Dần, Quý Mão. | Học hành, chữ nghĩa, thi cử.
+Thiên Đức | 天德 | cat | Từ chi tháng, tìm một can hoặc chi trong lá số, mỗi tháng một chữ. | Có đức che chở, việc dữ bớt dữ.
+Nguyệt Đức | 月德 | cat | Từ nhóm tam hợp của chi tháng: Dần Ngọ Tuất tìm Bính, Thân Tý Thìn tìm Nhâm, Hợi Mão Mùi tìm Giáp, Tỵ Dậu Sửu tìm Canh. | Gần với Thiên Đức: hiền hòa, được giúp.
+Lộc Thần | 祿神 | cat | Chi Lâm Quan của can ngày: Giáp Dần, Ất Mão, Bính và Mậu Tỵ, Đinh và Kỷ Ngọ, Canh Thân, Tân Dậu, Nhâm Hợi, Quý Tý. | Cơm áo tự làm ra, sức nền của mình.
+Tướng Tinh | 將星 | cat | Chi giữa của nhóm tam hợp chứa chi năm hoặc chi ngày. | Khả năng đứng đầu, được người nghe theo.
+Dương Nhẫn | 羊刃 | sat | Chỉ xét can ngày dương: Giáp Mão, Bính và Mậu Ngọ, Canh Dậu, Nhâm Tý. | Sức mạnh quá mức: gan dạ, dễ va chạm.
+Dịch Mã | 驛馬 | khac | Từ nhóm tam hợp của chi năm hoặc chi ngày: Thân Tý Thìn ở Dần, Dần Ngọ Tuất ở Thân, Tỵ Dậu Sửu ở Hợi, Hợi Mão Mùi ở Tỵ. | Đi lại, đổi chỗ, không chịu ngồi yên.
+Đào Hoa | 桃花 | khac | Từ nhóm tam hợp của chi năm hoặc chi ngày: Thân Tý Thìn ở Dậu, Dần Ngọ Tuất ở Mão, Tỵ Dậu Sửu ở Ngọ, Hợi Mão Mùi ở Tý. | Sức hút, duyên với người, khiếu nghệ thuật.
+Hoa Cái | 華蓋 | khac | Chi cuối của nhóm tam hợp chứa chi năm hoặc chi ngày. | Thích một mình, khiếu nghệ thuật, triết lý, tâm linh.
+Khôi Cương | 魁罡 | khac | Ngày sinh là Canh Thìn, Canh Tuất, Nhâm Thìn hoặc Mậu Tuất. | Cứng cỏi, quyết liệt, thích rõ trắng đen.
+Kiếp Sát | 劫煞 | sat | Từ nhóm tam hợp của chi năm hoặc chi ngày: Thân Tý Thìn ở Tỵ, Dần Ngọ Tuất ở Hợi, Tỵ Dậu Sửu ở Dần, Hợi Mão Mùi ở Thân. | Hao hụt bất ngờ, nên giữ của cẩn thận.
+Cô Thần | 孤辰 | sat | Từ chi năm: Dần Mão Thìn gặp Tỵ, Tỵ Ngọ Mùi gặp Thân, Thân Dậu Tuất gặp Hợi, Hợi Tý Sửu gặp Dần. | Có lúc thấy lẻ loi, quen tự lo.
+Quả Tú | 寡宿 | sat | Từ chi năm: Dần Mão Thìn gặp Sửu, Tỵ Ngọ Mùi gặp Thìn, Thân Dậu Tuất gặp Mùi, Hợi Tý Sửu gặp Tuất. | Giống Cô Thần: thích yên, cần chủ động kết bạn.

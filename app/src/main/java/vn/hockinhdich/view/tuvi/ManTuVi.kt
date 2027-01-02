@@ -25,10 +25,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import vn.hockinhdich.controller.HocTuViController
+import vn.hockinhdich.controller.MonLaSo
 import vn.hockinhdich.controller.TuViController
 import vn.hockinhdich.model.tuvi.NguoiSinh
 import vn.hockinhdich.view.CauHoiView
 import vn.hockinhdich.view.ChuHan
+import vn.hockinhdich.view.DauLaSo
 import vn.hockinhdich.view.DauTrang
 import vn.hockinhdich.view.DongBai
 import vn.hockinhdich.view.DongBam
@@ -36,11 +38,11 @@ import vn.hockinhdich.view.Muc
 import vn.hockinhdich.view.SonMai
 
 @Composable
-fun ManTuVi(c: TuViController, hoc: HocTuViController, cuon: LazyListState, moNhap: () -> Unit, moLaSo: (Long) -> Unit, moBai: (String) -> Unit) {
+fun ManTuVi(c: TuViController, hoc: HocTuViController, cuon: LazyListState, chonMon: (MonLaSo) -> Unit, moNhap: () -> Unit, moLaSo: (Long) -> Unit, moBai: (String) -> Unit) {
     DisposableEffect(c) { onDispose { c.boHoanTac() } }
     Column(Modifier.fillMaxSize()) {
         LazyColumn(Modifier.weight(1f), cuon) {
-            item { DauTrang("Tử Vi") { Text("Lập lá số từ ngày giờ sinh, đọc lời luận và học cách tự luận.", color = SonMai.chu) } }
+            item { DauLaSo(MonLaSo.TU_VI, "Lập lá số từ ngày giờ sinh, đọc lời luận và học cách tự luận.", chonMon) }
             item {
                 DongBam(moNhap) {
                     ChuHan("命", 26, MaterialTheme.colorScheme.primary)
@@ -80,7 +82,7 @@ fun ManTuVi(c: TuViController, hoc: HocTuViController, cuon: LazyListState, moNh
 }
 
 @Composable
-private fun TieuDeNhom(s: String) = Text(s, Modifier.padding(16.dp, 24.dp, 16.dp, 8.dp), style = MaterialTheme.typography.titleLarge)
+internal fun TieuDeNhom(s: String) = Text(s, Modifier.padding(16.dp, 24.dp, 16.dp, 8.dp), style = MaterialTheme.typography.titleLarge)
 
 internal fun moTa(p: NguoiSinh) = "${if (p.nam) "Nam" else "Nữ"}, ${p.ngay.dayOfMonth}/${p.ngay.monthValue}/${p.ngay.year}, ${tenGio(p.gio)}"
 

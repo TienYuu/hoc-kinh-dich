@@ -7,7 +7,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 
 enum class Tab(val ten: String, val chu: String) {
-    GIEO("Gieo quẻ", "占"), QUE("64 quẻ", "卦"), HOC("Bài học", "學"), TU_VI("Tử Vi", "星"), NHAT_KY("Nhật ký", "記")
+    GIEO("Gieo quẻ", "占"), QUE("64 quẻ", "卦"), HOC("Bài học", "學"), LA_SO("Lá số", "命"), NHAT_KY("Nhật ký", "記")
 }
 
 sealed interface Man {
@@ -20,10 +20,17 @@ sealed interface Man {
     data object LapLaSo : Man
     data class XemLaSo(val id: Long) : Man
     data class BaiTuVi(val id: String) : Man
+    data object LapBatTu : Man
+    data class XemBatTu(val id: Long) : Man
+    data class BaiBatTu(val id: String) : Man
     data object SaoLuu : Man
 }
 
+/** Hai môn cùng nằm trong tab Lá số. */
+enum class MonLaSo(val ten: String) { TU_VI("Tử Vi"), BAT_TU("Bát Tự") }
+
 class DieuHuong {
+    var monLaSo by mutableStateOf(MonLaSo.TU_VI)
     var tab by mutableStateOf(Tab.GIEO)
         private set
     private val chong = mutableStateMapOf<Tab, List<Man>>()

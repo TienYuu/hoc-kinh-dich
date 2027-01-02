@@ -19,7 +19,12 @@ import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.Modifier
 import vn.hockinhdich.controller.BoDieuKhien
 import vn.hockinhdich.controller.Man
+import vn.hockinhdich.controller.MonLaSo
 import vn.hockinhdich.controller.Tab
+import vn.hockinhdich.view.battu.ManBaiBatTu
+import vn.hockinhdich.view.battu.ManBatTu
+import vn.hockinhdich.view.battu.ManLapBatTu
+import vn.hockinhdich.view.battu.ManXemBatTu
 import vn.hockinhdich.view.tuvi.ManBaiTuVi
 import vn.hockinhdich.view.tuvi.ManLapLaSo
 import vn.hockinhdich.view.tuvi.ManTuVi
@@ -31,6 +36,7 @@ fun GiaoDien(u: BoDieuKhien) {
     val cuonQue = rememberLazyListState()
     val cuonBai = rememberLazyListState()
     val cuonTuVi = rememberLazyListState()
+    val cuonBatTu = rememberLazyListState()
     val giuCho = rememberSaveableStateHolder()
     // Màn hình đã rời khỏi thì quên vị trí cuộn; màn hình còn nằm dưới thì giữ lại.
     val quayLai = {
@@ -70,6 +76,9 @@ fun GiaoDien(u: BoDieuKhien) {
                         Man.LapLaSo -> ManLapLaSo(u.tuVi, quayLai)
                         is Man.XemLaSo -> ManXemLaSo(u.tuVi, m.id, quayLai) { d.mo(Man.LapLaSo) }
                         is Man.BaiTuVi -> ManBaiTuVi(u.hocTuVi, m.id, quayLai) { d.mo(Man.BaiTuVi(it)) }
+                        Man.LapBatTu -> ManLapBatTu(u.batTu, quayLai)
+                        is Man.XemBatTu -> ManXemBatTu(u.batTu, m.id, quayLai) { d.mo(Man.LapBatTu) }
+                        is Man.BaiBatTu -> ManBaiBatTu(u.hocBatTu, m.id, quayLai) { d.mo(Man.BaiBatTu(it)) }
                         Man.SaoLuu -> ManSaoLuu(u.saoLuu, quayLai)
                         Man.Goc -> when (d.tab) {
                             Tab.GIEO -> ManGieoQue(u.gieoQue)
@@ -78,7 +87,11 @@ fun GiaoDien(u: BoDieuKhien) {
                                 u.hoc, u.quiz, u.nhatKy.soCanXemLai, cuonBai,
                                 MoTuHomNay(moBai, { u.hoc.batDauOn(); d.mo(Man.OnTap) }, { d.mo(Man.Quiz) }) { u.nhatKy.chiCanXemLai = true; d.chonTab(Tab.NHAT_KY) },
                             )
-                            Tab.TU_VI -> ManTuVi(u.tuVi, u.hocTuVi, cuonTuVi, { u.tuVi.batDauNhap(); d.mo(Man.LapLaSo) }, { d.mo(Man.XemLaSo(it)) }) { d.mo(Man.BaiTuVi(it)) }
+                            Tab.LA_SO -> {
+                                val chonMon = { x: MonLaSo -> d.monLaSo = x }
+                                if (d.monLaSo == MonLaSo.TU_VI) ManTuVi(u.tuVi, u.hocTuVi, cuonTuVi, chonMon, { u.tuVi.batDauNhap(); d.mo(Man.LapLaSo) }, { d.mo(Man.XemLaSo(it)) }) { d.mo(Man.BaiTuVi(it)) }
+                                else ManBatTu(u.batTu, u.hocBatTu, cuonBatTu, chonMon, { u.batTu.batDauNhap(); d.mo(Man.LapBatTu) }, { d.mo(Man.XemBatTu(it)) }) { d.mo(Man.BaiBatTu(it)) }
+                            }
                             Tab.NHAT_KY -> ManNhatKy(u.nhatKy, { d.mo(Man.KetQua(it)) }, { d.mo(Man.SaoLuu) }) { d.chonTab(Tab.GIEO) }
                         }
                     }

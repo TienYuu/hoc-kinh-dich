@@ -9,7 +9,6 @@ import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
-import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -45,7 +44,7 @@ class TuViGiaoDienTest {
     private fun bam(chu: String) = r.onNodeWithText(chu).performClick()
     private fun bamCuon(chu: String) = r.onNodeWithText(chu).performScrollTo().performClick()
     private fun go(o: String, chu: String) = r.onNode(hasText(o)).performScrollTo().performTextInput(chu)
-    private fun moTab() = r.onAllNodesWithText("Tử Vi").onFirst().performClick()
+    private fun moTab() = r.onNodeWithText("Lá số").performClick()
 
     @Test
     fun `lap la so roi doc luan`() {

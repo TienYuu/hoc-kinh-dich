@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - run: python3 cong-cu/dong_goi.py && python3 cong-cu/dong_goi_tu_vi.py && python3 cong-cu/muc_luc.py --kiem && git diff --exit-code
+      - run: python3 cong-cu/dong_goi.py && python3 cong-cu/dong_goi_tu_vi.py && python3 cong-cu/dong_goi_bat_tu.py && python3 cong-cu/muc_luc.py --kiem && git diff --exit-code
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

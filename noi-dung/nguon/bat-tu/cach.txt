@@ -1,0 +1,12 @@
+# tên | chữ Hán | ý nghĩa | việc hợp
+Chính Quan cách | 正官格 | Lấy khuôn phép làm trục. Đẹp khi có Tài sinh cho Quan hoặc có Ấn che cho mình, ngại Thương Quan phá. | tổ chức lớn, hành chính, quản lý, pháp lý
+Thất Sát cách | 七殺格 | Lấy thử thách làm trục. Đẹp khi có Thực Thần kìm lại hoặc có Ấn đổi sức ép thành hiểu biết. | nơi áp lực cao, kỹ thuật, an ninh, cứu hộ, điều hành
+Chính Tài cách | 正財格 | Lấy của cải làm đều mà có làm trục. Đẹp khi mình đủ sức giữ, ngại Tỷ Kiếp tranh phần. | tài chính, kế toán, buôn bán ổn định, quản lý tài sản
+Thiên Tài cách | 偏財格 | Lấy giao thương làm trục. Đẹp khi mình đủ sức và có Thực Thương nuôi tiền. | kinh doanh, bán hàng, đầu tư có hiểu biết, ngoại giao
+Chính Ấn cách | 正印格 | Lấy việc học làm trục. Đẹp khi có Quan đi cùng, ngại Tài phá Ấn. | giáo dục, nghiên cứu, y tế, công việc cần bằng cấp
+Thiên Ấn cách | 偏印格 | Lấy hiểu biết riêng làm trục. Ngại gặp Thực Thần vì sách gọi là cướp mất bát ăn, khi ấy cần Tài kìm Ấn. | nghiên cứu, kỹ thuật chuyên sâu, tư vấn, nghề ít người làm
+Thực Thần cách | 食神格 | Lấy tay nghề làm trục. Đẹp khi Thực Thần sinh Tài, ngại Thiên Ấn. | ẩm thực, nghệ thuật, dạy học, chăm sóc, nghề thủ công
+Thương Quan cách | 傷官格 | Lấy tài năng bộc lộ làm trục. Đẹp khi sinh ra Tài hoặc có Ấn kìm lại, ngại đụng Chính Quan. | sáng tạo, truyền thông, luật sư, thiết kế, tự làm chủ
+Kiến Lộc cách | 建祿格 | Tháng sinh là chỗ Lộc của nhật chủ, mình có sức sẵn. Trục đời phải tìm ở Tài, Quan, Thực Thương lộ ra ở các trụ khác. | tự lập, nghề dựa vào sức mình, làm cùng bạn
+Dương Nhẫn cách | 羊刃格 | Tháng sinh là chỗ sức lên tới đỉnh và hơi quá. Sách thích có Quan hoặc Sát đi cùng để kìm. | thể thao, phẫu thuật, quân đội, nghề cần quyết đoán
+Nguyệt Kiếp cách | 月劫格 | Tháng sinh cùng hành với nhật chủ nhưng không phải chỗ Lộc. Mình có sức nhưng quanh mình nhiều người cạnh tranh; trục đời tìm ở Tài, Quan, Thực Thương. | tự lập, bán hàng, nghề cạnh tranh, làm theo nhóm có luật rõ

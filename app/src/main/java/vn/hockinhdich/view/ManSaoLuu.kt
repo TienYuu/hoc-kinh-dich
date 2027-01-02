@@ -34,7 +34,7 @@ fun ManSaoLuu(c: SaoLuuController, quayLai: () -> Unit) {
         }
         Muc("Lưu ra file") {
             Text(
-                "File chứa nhật ký, ghi chú, bài đã học, thẻ, điểm quiz và lá số Tử Vi. Hãy cất ở nơi khác ngoài máy này, ví dụ gửi cho chính bạn hoặc lưu lên Drive.",
+                "File chứa nhật ký, ghi chú, bài đã học, thẻ, điểm quiz và lá số Tử Vi, Bát Tự. Hãy cất ở nơi khác ngoài máy này, ví dụ gửi cho chính bạn hoặc lưu lên Drive.",
                 style = MaterialTheme.typography.bodyLarge,
             )
             Button({ tep?.luu() }, Modifier.fillMaxWidth().heightIn(min = 56.dp)) { Text("Lưu ra file") }

@@ -1,0 +1,11 @@
+# mã | tên | nghĩa
+CAN_HOP | Can hợp | Hai can hút nhau, hợp tác được, cũng dễ vướng bận nhau. Muốn hóa thật sang hành mới cần nhiều điều kiện, app không tự cho là hóa.
+CAN_XUNG | Can xung | Hai ý trái nhau lộ ra ngoài, dễ tranh luận, cũng dễ đổi mới.
+LUC_HOP | Lục hợp | Hai chi gắn bó, êm, có người giữ chân.
+TAM_HOP | Tam hợp cục | Ba chi họp thành một khối, khí của hành ấy mạnh hẳn lên.
+BAN_HOP | Bán hợp | Hai trong ba chi của tam hợp, có chi giữa nên vẫn kéo về hành ấy, sức nhỏ hơn.
+TAM_HOI | Tam hội | Ba chi cùng một mùa, khí rất mạnh và nghiêng hẳn một phía.
+LUC_XUNG | Lục xung | Hai chi đối đầu: đổi chỗ, chuyển động, chia tách. Xung cũng mở ra cái bị đóng.
+HINH | Hình | Cọ xát, làm khó nhau, việc hay phải làm lại.
+TU_HINH | Tự hình | Hai chi giống nhau tự làm khó mình, hay tự trách.
+LUC_HAI | Lục hại | Ngầm trái ý, khó chịu âm ỉ hơn là cãi vã.

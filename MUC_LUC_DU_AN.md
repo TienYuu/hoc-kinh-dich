@@ -22,6 +22,7 @@
 - [x] Tử Vi Đẩu Số: 22 bài học, lập lá số, luận tổng thể, từng cung và vận năm (bản 0.9; Mệnh, Thân, cục và 14 chính tinh khớp thư viện iztro trên 236 lá số)
 - [x] Thêm 25 bài: đọc Hệ từ, Thuyết quái, Tạp quái; tám án quẻ trong Tăng San Bốc Dịch chạy qua bộ luận; hai bài ví dụ Mai Hoa (bản 0.9.1)
 - [x] Học mỗi ngày, đối chiếu lời luận với việc thật, sao lưu ra file và nhận lại, bộ 64 thẻ (bản 0.10)
+- [x] Bát Tự (Tứ Trụ): 24 bài học, lập lá số, luận tổng thể, từng trụ, đại vận và từng năm (bản 0.11; bốn trụ, mười thần, trường sinh, tuần không và đại vận khớp thư viện lunar_python trên 401 lá số)
 - [ ] Người dùng chạy thử trên điện thoại và góp ý
 
 ## Lệnh thường dùng
@@ -66,6 +67,8 @@ Chiều gọi: View gửi thao tác cho Controller, Controller gọi Model, rồ
 
 **Tử Vi:** `ManLapLaSo` nhập ngày giờ sinh vào `TuViController`, lưu `NguoiSinh` vào `KhoLaSo` (`la-so.json`), rồi `AnSao.lap` tính `LaSo` mỗi lần mở. `LuanTuVi` chấm điểm và ghép lời từ `KhoTuVi`. Bài học Tử Vi đi qua `HocTuViController`, tiến độ ở `tien-do-tu-vi.json`, tách khỏi bài Kinh Dịch.
 
+**Bát Tự:** nằm chung tab "Lá số" với Tử Vi, `DauLaSo` có hai nút đổi môn, `BoDieuKhien` nhớ môn đang chọn. `ManLapBatTu` nhập vào `BatTuController`, lưu `NguoiSinhBatTu` vào `KhoSinhBatTu` (`bat-tu.json`), rồi `LapBatTu.lap` tính `BatTu` mỗi lần mở, dùng `TietKhi` để tìm giờ đổi tiết. `CanDoi` đo vượng nhược và chọn dụng thần, `TimQuanHe` tìm hợp xung, `ThanSat` tìm thần sát, `LuanBatTu` ghép lời từ `KhoBatTu`. Bài học đi qua `HocBatTuController`, tiến độ ở `tien-do-bat-tu.json`.
+
 ## Dữ liệu
 
 | File | Nội dung |
@@ -92,6 +95,9 @@ Chiều gọi: View gửi thao tác cho Controller, Controller gọi Model, rồ
 | `noi-dung/nguon/tu-vi/bai-hoc.md` | Bài học Tử Vi, cách viết như `bai-hoc/*.md`. Lệnh riêng: `!ban` khung 12 chi, `!laso` lá số mẫu |
 | `noi-dung/mau-tu-vi.json` | 240 lá số do `cong-cu/an_sao.py` tính theo lối tra bảng, để test Kotlin so từng sao |
 | `assets/noi-dung/tu-vi/` | `giai-nghia.json` và `bai-hoc.json`, do `python3 cong-cu/dong_goi_tu_vi.py` tạo |
+| `noi-dung/nguon/bat-tu/*.txt`, `bai-hoc.md` | Can, mười thần, cách cục, năm hành, thần sát, trường sinh, quan hệ, nét nền và bài học Bát Tự. Mẫu ghi ở đầu file |
+| `noi-dung/mau-bat-tu.json` | 401 lá số do `cong-cu/mau_bat_tu.py` lấy từ thư viện lunar_python, để test Kotlin so từng ô |
+| `assets/noi-dung/bat-tu/` | `giai-nghia.json` và `bai-hoc.json`, do `python3 cong-cu/dong_goi_bat_tu.py` tạo |
 
 Trang `xem-thu/index.html` dùng để đọc thử nội dung trên trình duyệt, không thuộc app.
 
@@ -107,7 +113,7 @@ Chuỗi `hao` luôn viết từ hào 1 (dưới cùng) lên hào 6; `1` là dư�
 
 ## Sao lưu
 
-- File sao lưu là một JSON: `nhatKy`, `tienDo`, và mỗi môn khác một khóa (`laSoTuVi`, `tienDoTuVi`). Thêm môn mới: thêm một `PhanSaoLuu` trong `BoDieuKhien`.
+- File sao lưu là một JSON: `nhatKy`, `tienDo`, và mỗi môn khác một khóa (`laSoTuVi`, `tienDoTuVi`, `laSoBatTu`, `tienDoBatTu`). Thêm môn mới: thêm một `PhanSaoLuu` trong `BoDieuKhien`.
 - Nhận file là gộp, không thay. Mọi phần đọc thử xong mới ghi, hỏng một phần thì từ chối cả file.
 
 ## Quy ước Tử Vi
@@ -119,6 +125,17 @@ Chuỗi `hao` luôn viết từ hào 1 (dưới cùng) lên hào 6; `1` là dư�
 - Đã khớp hai lá số mẫu trên mạng (tuvivietnam.vn, nam 24/8/2000 giờ Tuất; tuvigiacngo.com, nam 15/3 năm Giáp Thìn giờ Ngọ). Cả hai đều là Dương nam, nên chiều nghịch của Âm nam, Dương nữ mới chỉ khớp quy tắc trong sách, chưa có lá số thật để so.
 - `sao-cung.txt` là phần tự suy từ tính của sao và việc của cung. Phần còn lại viết lại bằng lời riêng từ Tử Vi Đẩu Số Toàn Thư (Wikisource), tuvi.cohoc.net, hocvienlyso.org, tracuutuvi.com.
 - Phần lịch sử ở bài 1: Trần Chiêu Ngâm, tạp chí Trung văn Đại học Thành Công, số 75, năm 2021.
+
+## Quy ước Bát Tự
+
+- Trụ năm đổi đúng giờ Lập xuân, trụ tháng đổi theo 12 tiết, tính theo giờ Việt Nam (UTC+7). App không tự chỉnh múi giờ cũ và giờ mặt trời.
+- Từ 23 giờ tính sang ngày hôm sau, có lựa chọn giữ ngày cũ (giờ Tý đêm). Không rõ giờ thì lập ba trụ, tiết tính tạm theo 12 giờ trưa.
+- Đại vận đi từ trụ tháng, Dương nam và Âm nữ đi xuôi, Âm nam và Dương nữ đi ngược, ba ngày tính một năm.
+- Trường sinh của can âm đi nghịch, chỉ để đọc, không tính vào sức. Dương Nhẫn chỉ xét can dương. Thiên Ất của can Canh ở Sửu, Mùi.
+- Can ẩn chia 100, hoặc 70 và 30, hoặc 60, 30 và 10. Sức từng chỗ: mỗi can 10, chi năm 10, chi tháng 30, chi ngày 14, chi giờ 12. Phần đỡ từ 50 trở lên là vượng, từ 36 trở xuống là nhược. Các số này do app đặt.
+- Dụng thần chọn theo phù ức, kèm lời nhắc điều hậu. App không tự kết luận hợp hóa và tòng cách, chỉ nhắc khi lá số quá lệch.
+- Ba mức Thuận, Vừa, Cần gắng là thang của app, hai mốc chọn để ba mức ra gần đều nhau (`LuanBatTuTest`).
+- Dữ liệu đối chiếu lấy từ lunar_python (giấy phép MIT). Bảng thần sát và cách cục so với các trang tra bảng trên mạng; chưa đối chiếu được với sách gốc. Lời giảng tự viết.
 
 ## Đối chiếu với sách Lục Hào
 
@@ -145,11 +162,40 @@ Chuỗi `hao` luôn viết từ hào 1 (dưới cùng) lên hào 6; `1` là dư�
 ## Mục lục mã
 
 <!-- MUC-LUC:BAT-DAU -->
-### `app/src/main/java/vn/hockinhdich/controller/BoDieuKhien.kt` (38 dòng)
-Tạo mọi controller từ kho nội dung và thư mục lưu dữ liệu; dùng chung cho bản Android và bản web.
-- 12: `class BoDieuKhien(kho: KhoNoiDung, thuMuc: File)`
+### `app/src/main/java/vn/hockinhdich/controller/BatTuController.kt` (186 dòng)
+Lập và luận lá số Bát Tự: nhập ngày giờ sinh, lưu, chọn trụ, chọn đại vận và năm.
+- 24: `enum class PhanBatTu(val ten: String)`
+- 26: `class BatTuController( kho: KhoBatTu, private val khoSinh: KhoSinhBatTu, private val moLaSo: (Long) -> Unit, private val homNay: () -> LocalDate = LocalDate::now, )`
+- 55: `· fun nhapNgay(s: String)`
+- 56: `· fun nhapThang(s: String)`
+- 57: `· fun nhapNam(s: String)`
+- 58: `· fun nhapGio(s: String)`
+- 59: `· fun nhapPhut(s: String)`
+- 62: `· fun batDauNhap(p: SinhBatTu? = null)`
+- 106: `· fun nhacTiet(b: BatTu): String?`
+- 119: `· fun lap()`
+- 127: `· fun taiLai()`
+- 129: `· fun xoa(p: SinhBatTu)`
+- 135: `· fun hoanTac()`
+- 141: `· fun boHoanTac()`
+- 152: `· fun laSo(id: Long): BatTu?`
+- 159: `· fun moXem(id: Long)`
+- 167: `· fun chonTru(v: ViTri)`
+- 173: `· fun truDangXem(b: BatTu): ViTri = if (b.tru.any)`
+- 175: `· fun namTrongTam(b: BatTu): Int = namXem.coerceIn(b.namSinh, b.daiVan.last().den)`
+- 176: `· fun doiNam(b: BatTu, buoc: Int)`
+- 179: `· fun chonVan(d: DaiVan)`
+- 181: `· fun canDoi(b: BatTu)`
+- 182: `· fun tongLuan(b: BatTu): List<DoanLuan> = luan.tongLuan(b)`
+- 183: `· fun luanTru(b: BatTu): List<DoanLuan> = luan.tru(b, truDangXem(b))`
+- 184: `· fun luanVan(b: BatTu, d: DaiVan): LuanVanBatTu = luan.daiVan(b, d)`
+- 185: `· fun luanNam(b: BatTu): LuanVanBatTu = luan.nam(b, namTrongTam(b))`
 
-### `app/src/main/java/vn/hockinhdich/controller/DieuHuong.kt` (52 dòng)
+### `app/src/main/java/vn/hockinhdich/controller/BoDieuKhien.kt` (48 dòng)
+Tạo mọi controller từ kho nội dung và thư mục lưu dữ liệu; dùng chung cho bản Android và bản web.
+- 14: `class BoDieuKhien(kho: KhoNoiDung, thuMuc: File)`
+
+### `app/src/main/java/vn/hockinhdich/controller/DieuHuong.kt` (59 dòng)
 Điều hướng: năm tab, mỗi tab giữ chồng màn hình riêng để nút Quay lại hoạt động đúng.
 - 9: `enum class Tab(val ten: String, val chu: String)`
 - 13: `sealed interface Man`
@@ -162,12 +208,16 @@ Tạo mọi controller từ kho nội dung và thư mục lưu dữ liệu; dùn
 - 20: `· data object LapLaSo : Man`
 - 21: `· data class XemLaSo(val id: Long) : Man`
 - 22: `· data class BaiTuVi(val id: String) : Man`
-- 23: `· data object SaoLuu : Man`
-- 26: `class DieuHuong`
-- 36: `· fun chonTab(t: Tab)`
-- 40: `· fun mo(m: Man)`
-- 45: `· fun thay(m: Man)`
-- 49: `· fun quayLai()`
+- 23: `· data object LapBatTu : Man`
+- 24: `· data class XemBatTu(val id: Long) : Man`
+- 25: `· data class BaiBatTu(val id: String) : Man`
+- 26: `· data object SaoLuu : Man`
+- 30: `enum class MonLaSo(val ten: String)`
+- 32: `class DieuHuong`
+- 43: `· fun chonTab(t: Tab)`
+- 47: `· fun mo(m: Man)`
+- 52: `· fun thay(m: Man)`
+- 56: `· fun quayLai()`
 
 ### `app/src/main/java/vn/hockinhdich/controller/GieoQueController.kt` (106 dòng)
 Màn hình gieo quẻ: câu hỏi, việc, cách gieo, từng lần tung xu; xong thì lưu nhật ký và mở kết quả.
@@ -182,6 +232,14 @@ Màn hình gieo quẻ: câu hỏi, việc, cách gieo, từng lần tung xu; xon
 - 81: `· fun thoiDiemNay(): ThoiDiem = LichAm.thoiDiem(bayGio())`
 - 83: `· fun xemKetQua()`
 - 87: `· fun lapMaiHoa()`
+
+### `app/src/main/java/vn/hockinhdich/controller/HocBatTuController.kt` (40 dòng)
+Bài học Bát Tự: tiến độ và câu trả lời, lưu riêng với bài học Kinh Dịch.
+- 25: `· fun bai(id: String): BaiHoc`
+- 26: `· fun baiSau(id: String): BaiHoc? = bai.getOrNull(bai.indexOfFirst)`
+- 27: `· fun luaChon(id: String, cau: Int): Int? = daChon["$id/$cau"]`
+- 29: `· fun taiLai()`
+- 32: `· fun traLoi(id: String, cau: Int, phuongAn: Int)`
 
 ### `app/src/main/java/vn/hockinhdich/controller/HocController.kt` (112 dòng)
 Bài học và ôn tập: việc của hôm nay, danh sách bài, câu hỏi, ví dụ kèm lời giải, thẻ ghi nhớ 64 quẻ.
@@ -399,6 +457,8 @@ Kho tiến độ học: ghi bài xong, thẻ ghi nhớ 64 quẻ theo cách ôn g
 - 32: `· fun canChiNgay(ngay: LocalDate): CanChi`
 - 38: `· fun chiThangTiet(luc: LocalDateTime): Chi`
 - 43: `· fun doiSangAm(ngay: LocalDate): NgayAm`
+- 71: `· internal fun soJulius(ngay: LocalDate): Int = ngay.getLong(JulianFields.JULIAN_DAY).toInt()`
+- 94: `· internal fun hoangKinh(jd: Double): Double`
 
 ### `app/src/main/java/vn/hockinhdich/model/LichDoi.kt` (20 dòng)
 Kiểm ngày dương lịch và đổi ngày âm sang dương, dùng cho ô nhập ngày sinh.
@@ -543,6 +603,101 @@ Tranh minh họa một quẻ: danh sách hình (đường SVG, khóa màu) và h
 - 11: `class Tranh(val moTa: String, val hinh: List<HinhVe>)`
 - 18: `internal fun docTranh(o: JSONObject)`
 
+### `app/src/main/java/vn/hockinhdich/model/battu/CanDoi.kt` (105 dòng)
+Cân sức lá số: tỉ lệ năm hành, nhật chủ vượng hay nhược, cách cục theo tháng, dụng thần phù ức và điều hậu.
+- 8: `enum class SucNhatChu(val ten: String)`
+- 11: `data class DungThanBatTu(val dung: Hanh, val hy: Hanh, val ky: Hanh, val lyDo: String, val dieuHau: Hanh?)`
+- 13: `class CanDoi(b: BatTu)`
+- 89: `· fun diem(x: Hanh): Int = when (x)`
+
+### `app/src/main/java/vn/hockinhdich/model/battu/KhoBatTu.kt` (61 dòng)
+Nội dung chữ của phần Bát Tự: nghĩa can, thập thần, cách cục, thần sát, lời khuyên và bài học; đọc từ assets/noi-dung/bat-tu.
+- 14: `data class NghiaCan(val hinh: String, val tinh: String, val yeu: String)`
+- 17: `data class NghiaThan(val noiVe: String, val nhieu: String, val tru: List<String>)`
+- 19: `data class NghiaCach(val ten: String, val han: String, val nghia: String, val viec: String)`
+- 21: `data class NghiaHanh(val net: String, val nghe: String, val nuoi: String, val vang: String)`
+- 24: `data class NghiaThanSat(val ten: String, val han: String, val loai: String, val cachTra: String, val nghia: String)`
+- 26: `data class NghiaQuanHe(val ten: String, val nghia: String)`
+- 44: `· fun can(c: Can): NghiaCan = can.getValue(c.ten)`
+- 45: `· fun than(t: ThapThan): NghiaThan = than.getValue(t.ten)`
+- 46: `· fun cach(ten: String): NghiaCach = cach.getValue(ten)`
+- 47: `· fun hanh(h: Hanh): NghiaHanh = hanh.getValue(h.ten)`
+- 48: `· fun quanHe(l: LoaiQuanHe): NghiaQuanHe = quanHe.getValue(l.name)`
+- 49: `· fun truongSinh(ten: String): String = truongSinh.getString(ten)`
+- 50: `· fun nen(khoa: String): String = nen.getString(khoa)`
+
+### `app/src/main/java/vn/hockinhdich/model/battu/KhoSinhBatTu.kt` (53 dòng)
+Lá số Bát Tự đã lưu: chỉ ghi dữ kiện sinh, lá số được tính lại khi mở. Nằm trong bộ nhớ riêng của app, không gửi đi đâu.
+- 16: `· fun tim(id: Long): SinhBatTu? = tatCa.find`
+- 19: `· fun luu(p: SinhBatTu)`
+- 21: `· fun xoa(id: Long)`
+- 23: `· fun xuat(): Any = JSONArray(tatCa.map(::thanhJson))`
+- 26: `· fun chuanBiGhep(o: JSONObject, khoa: String): () -> Unit`
+
+### `app/src/main/java/vn/hockinhdich/model/battu/KieuBatTu.kt` (86 dòng)
+Kiểu dữ liệu của lá số Bát Tự: người sinh, bốn trụ, tàng can, thập thần, đại vận. Không phụ thuộc Android.
+- 10: `val Can.hanh: Hanh get()`
+- 11: `val Can.duong: Boolean get()`
+- 12: `val Can.han: String get()`
+- 13: `val Chi.han: String get()`
+- 16: `enum class NhomThan(val ten: String)`
+- 20: `· fun hanh(nhatChu: Hanh): Hanh = Hanh.entries[(nhatChu.ordinal + ordinal) % 5]`
+- 28: `enum class ThapThan(val ten: String, val han: String, val nhom: NhomThan)`
+- 41: `enum class ViTri(val ten: String)`
+- 44: `data class TangCan(val can: Can, val than: ThapThan, val phan: Int)`
+- 46: `data class Tru( val viTri: ViTri, val canChi: CanChi, /** null ở trụ ngày, vì can ngày chính là mình. */ val than: ThapThan?, val tang: List<TangCan>, val truongSinh: String, val napAm: String, )`
+- 55: `data class SinhBatTu( val id: Long, val ten: String, val nam: Boolean, val ngay: LocalDate, val phut: Int?, /** Sinh từ 23 giờ tới nửa đêm mà vẫn giữ trụ ngày của hôm ấy; mặc định là sang ngày sau. */ val giuNgay: Boolean = false, )`
+- 62: `data class DaiVan(val canChi: CanChi, val tu: Int)`
+- 67: `data class KhoiVan(val nam: Int, val thang: Int, val ngay: Int, val ngayVao: LocalDate)`
+- 69: `class BatTu( val nguoi: SinhBatTu, /** Ba trụ khi không rõ giờ sinh. */ val tru: List<Tru>, val thuan: Boolean, val khoiVan: KhoiVan, val daiVan: List<DaiVan>, val tietTruoc: Tiet, val tietSau: Tiet, /** Số phút tới tiết gần nhất. */ val phutToiTiet: Int, )`
+- 84: `· fun tuoi(nam: Int): Int`
+- 85: `· fun vanCua(nam: Int): DaiVan? = daiVan.find`
+
+### `app/src/main/java/vn/hockinhdich/model/battu/LapBatTu.kt` (80 dòng)
+Lập bốn trụ từ ngày giờ sinh: năm đổi ở Lập xuân, tháng đổi theo tiết, kèm tàng can, trường sinh, nạp âm và đại vận.
+- 12: `object LapBatTu`
+- 21: `· const val PHUT_MOT_NAM`
+- 24: `· fun tangCan(c: Chi): List<Can> = TANG[c.ordinal]`
+- 25: `· fun canChiNam(nam: Int)`
+- 27: `· fun truongSinh(can: Can, chi: Chi): String`
+- 32: `· fun chiGio(phut: Int): Chi = Chi.entries[(phut / 60 + 1) / 2 % 12]`
+- 35: `· fun dich(c: CanChi, n: Int)`
+- 37: `· fun lap(p: SinhBatTu): BatTu`
+- 67: `· fun tru(v: ViTri, c: CanChi, nhatChu: Can): Tru`
+- 76: `· fun tietTrongNgay(ngay: LocalDate): Tiet?`
+
+### `app/src/main/java/vn/hockinhdich/model/battu/LuanBatTu.kt` (201 dòng)
+Luận lá số Bát Tự: tổng luận, đọc từng trụ, đại vận và từng năm, lời nào cũng kèm lý do.
+- 12: `data class LuanVanBatTu(val canChi: CanChi, val than: ThapThan, val muc: MucCung, val lyDo: List<LyDo>, val khuyen: String)`
+- 15: `· fun tongLuan(b: BatTu): List<DoanLuan>`
+- 110: `· fun tru(b: BatTu, v: ViTri): List<DoanLuan>`
+- 130: `· fun daiVan(b: BatTu, d: DaiVan): LuanVanBatTu`
+- 136: `· fun nam(b: BatTu, nam: Int): LuanVanBatTu`
+
+### `app/src/main/java/vn/hockinhdich/model/battu/QuanHe.kt` (70 dòng)
+Quan hệ giữa các trụ: can hợp, can xung, lục hợp, tam hợp, tam hội, lục xung, hình, hại.
+- 8: `enum class LoaiQuanHe`
+- 11: `data class QuanHe(val loai: LoaiQuanHe, val chu: List<String>, val viTri: List<ViTri>, val hanh: Hanh?)`
+- 13: `object TimQuanHe`
+- 22: `· fun giuaTamHop(c: Chi): Chi = listOf(Chi.TY, Chi.DAU, Chi.NGO, Chi.MAO)[c.ordinal % 4]`
+- 25: `· fun haiCan(a: Can, b: Can): LoaiQuanHe? = when (kotlin.math.abs(a.ordinal - b.ordinal))`
+- 35: `· fun haiChi(a: Chi, b: Chi): List<LoaiQuanHe> = buildList`
+- 46: `· fun tim(tru: List<Tru>): List<QuanHe> = timHet(tru).groupBy`
+
+### `app/src/main/java/vn/hockinhdich/model/battu/ThanSat.kt` (52 dòng)
+Mười bốn thần sát hay dùng, mỗi thần cho biết rơi vào trụ nào. Quy tắc tra ghi bằng lời ở noi-dung/nguon/bat-tu/than-sat.txt.
+- 7: `object ThanSat`
+- 22: `· fun tim(tru: List<Tru>): Map<String, List<ViTri>>`
+
+### `app/src/main/java/vn/hockinhdich/model/battu/TietKhi.kt` (45 dòng)
+Giờ vào mười hai tiết mở đầu tháng can chi, tính từ hoàng kinh mặt trời. Mốc thời gian là ngày Julius theo giờ quốc tế.
+- 12: `data class Tiet(val ten: String, val chi: Chi, val jd: Double)`
+- 14: `object TietKhi`
+- 23: `· fun jd(ngay: LocalDate, phut: Int): Double = LichAm.soJulius(ngay) - 0.5 + (phut / 60.0 - 7) / 24`
+- 26: `· fun thang(jd: Double): Int = floor((LichAm.hoangKinh(jd) - 315).mod(360.0) / 30).toInt()`
+- 29: `· fun quanh(jd: Double): Pair<Tiet, Tiet>`
+- 44: `· fun phutGiua(a: Double, b: Double): Int = (abs(a - b) * 1440).roundToInt()`
+
 ### `app/src/main/java/vn/hockinhdich/model/tuvi/AnSao.kt` (174 dòng)
 An sao Tử Vi theo lối phổ biến ở Việt Nam (Tử Vi Đẩu Số Tân Biên); mọi vị trí tính bằng số cung, Tý là 0, Hợi là 11.
 - 10: `object AnSao`
@@ -640,9 +795,13 @@ Chữ có thuật ngữ gạch chân, chạm vào thì mở khung giải thích 
 - 60: `fun OThuatNgu(chu: String, kieu: TextStyle, mau: Color = Color.Unspecified, tra: String = chu)`
 - 71: `fun KhungThuatNgu(c: ThuatNguController, moBai: (String) -> Unit)`
 
-### `app/src/main/java/vn/hockinhdich/view/GiaoDien.kt` (89 dòng)
+### `app/src/main/java/vn/hockinhdich/view/DauLaSo.kt` (36 dòng)
+Đầu trang của tab Lá số: hai nút chọn môn Tử Vi hoặc Bát Tự.
+- 24: `fun DauLaSo(mon: MonLaSo, loi: String, chonMon: (MonLaSo) -> Unit)`
+
+### `app/src/main/java/vn/hockinhdich/view/GiaoDien.kt` (102 dòng)
 Khung app: thanh năm tab ở dưới, chọn màn hình theo điều hướng, nút Quay lại.
-- 29: `fun GiaoDien(u: BoDieuKhien)`
+- 34: `fun GiaoDien(u: BoDieuKhien)`
 
 ### `app/src/main/java/vn/hockinhdich/view/HomNayView.kt` (80 dòng)
 Mục Hôm nay ở đầu tab Bài học: chuỗi ngày học, bài kế tiếp, thẻ cần ôn, quiz và quẻ cần xem lại.
@@ -741,6 +900,27 @@ Vẽ tranh minh họa của một quẻ bằng nét vector mảnh trên nền gi
 - 26: `internal val GIAY = Color(0xFFFBF8F1)`
 - 41: `fun TranhView(t: Tranh, modifier: Modifier = Modifier, moTa: String = t.moTa)`
 
+### `app/src/main/java/vn/hockinhdich/view/battu/BangBatTu.kt` (143 dòng)
+Bảng bốn trụ, thanh tỉ lệ năm hành và dãy đại vận; dùng cho cả trang lá số và bài học.
+- 49: `fun BangBatTu(b: BatTu, chon: ViTri?, bam: ((ViTri) -> Unit)?)`
+- 53: `· fun hang(nen: Color, laDau: Boolean = false, o: @Composable ColumnScope.(Tru) -> Unit)`
+- 104: `fun ThanhNamHanh(phan: Map<Hanh, Int>)`
+- 120: `fun DayDaiVan(b: BatTu, chon: DaiVan?, muc: ((DaiVan) -> MucCung)?, bam: ((DaiVan) -> Unit)?)`
+
+### `app/src/main/java/vn/hockinhdich/view/battu/ManBatTu.kt` (110 dòng)
+Phần Bát Tự của tab Lá số: lối vào lập lá số, các lá số đã lưu, danh sách bài học; trang đọc một bài Bát Tự.
+- 42: `fun ManBatTu( c: BatTuController, hoc: HocBatTuController, cuon: LazyListState, chonMon: (MonLaSo) -> Unit, moNhap: () -> Unit, moLaSo: (Long) -> Unit, moBai: (String) -> Unit, )`
+- 87: `internal fun moTa(p: SinhBatTu): String`
+- 93: `fun ManBaiBatTu(c: HocBatTuController, id: String, quayLai: () -> Unit, moBai: (String) -> Unit)`
+
+### `app/src/main/java/vn/hockinhdich/view/battu/ManLapBatTu.kt` (87 dòng)
+Màn hình nhập ngày giờ sinh để lập lá số Bát Tự.
+- 35: `fun ManLapBatTu(c: BatTuController, quayLai: () -> Unit)`
+
+### `app/src/main/java/vn/hockinhdich/view/battu/ManXemBatTu.kt` (99 dòng)
+Trang một lá số Bát Tự: bảng bốn trụ, tổng luận, luận từng trụ, đại vận và từng năm kèm lý do.
+- 36: `fun ManXemBatTu(c: BatTuController, id: Long, quayLai: () -> Unit, sua: () -> Unit)`
+
 ### `app/src/main/java/vn/hockinhdich/view/tuvi/LuoiLaSo.kt` (139 dòng)
 Khung lá số 12 ô quanh một ô giữa: vẽ lá số thật, hoặc khung trống chỉ có địa chi để dạy bài.
 - 64: `fun KhungTrong()`
@@ -751,15 +931,19 @@ Màn hình nhập ngày giờ sinh để lập lá số Tử Vi.
 - 34: `internal fun tenGio(i: Int): String = when (i)`
 - 41: `fun ManLapLaSo(c: TuViController, quayLai: () -> Unit)`
 
-### `app/src/main/java/vn/hockinhdich/view/tuvi/ManTuVi.kt` (104 dòng)
+### `app/src/main/java/vn/hockinhdich/view/tuvi/ManTuVi.kt` (106 dòng)
 Tab Tử Vi: lối vào lập lá số, các lá số đã lưu và danh sách bài học; trang đọc một bài Tử Vi.
-- 39: `fun ManTuVi(c: TuViController, hoc: HocTuViController, cuon: LazyListState, moNhap: () -> Unit, moLaSo: (Long) -> Unit, moBai: (String) -> Unit)`
-- 85: `internal fun moTa(p: NguoiSinh)`
-- 88: `fun ManBaiTuVi(c: HocTuViController, id: String, quayLai: () -> Unit, moBai: (String) -> Unit)`
+- 41: `fun ManTuVi(c: TuViController, hoc: HocTuViController, cuon: LazyListState, chonMon: (MonLaSo) -> Unit, moNhap: () -> Unit, moLaSo: (Long) -> Unit, moBai: (String) -> Unit)`
+- 85: `internal fun TieuDeNhom(s: String)`
+- 87: `internal fun moTa(p: NguoiSinh)`
+- 90: `fun ManBaiTuVi(c: HocTuViController, id: String, quayLai: () -> Unit, moBai: (String) -> Unit)`
 
 ### `app/src/main/java/vn/hockinhdich/view/tuvi/ManXemLaSo.kt` (133 dòng)
 Trang một lá số: khung 12 cung, tổng luận, luận từng cung kèm lý do, luận vận năm.
 - 40: `fun ManXemLaSo(c: TuViController, id: Long, quayLai: () -> Unit, sua: () -> Unit)`
+- 69: `internal fun Doan(s: String)`
+- 73: `internal fun HopMuc(muc: String, chu: String, khuyen: String)`
+- 108: `internal fun DongLyDo(d: LyDo)`
 
 ### `app/src/test/java/vn/hockinhdich/model/DoiChieuTest.kt` (84 dòng)
 So phần tính Kotlin với bộ tính tham chiếu Python (noi-dung/mau-*.json) và với dữ liệu 64 quẻ.
@@ -831,6 +1015,21 @@ Kiểm việc tìm thuật ngữ trong câu và việc mọi thuật ngữ đề
 - 30: `· fun `bai lien quan co that va loi giai ngan`()`
 - 38: `· fun `cac tu kho trong loi luan deu co giai thich`()`
 
+### `app/src/test/java/vn/hockinhdich/model/battu/LapBatTuTest.kt` (68 dòng)
+So cách lập bốn trụ với 401 lá số của thư viện lunar_python (noi-dung/mau-bat-tu.json) và các chỗ giáp ranh.
+- 15: `class LapBatTuTest`
+- 19: `· fun `khop thu vien lunar tren 401 la so`()`
+- 39: `· fun `tru nam doi o Lap xuan chu khong o Tet`()`
+- 53: `· fun `sinh sau 23 gio va khong ro gio`()`
+- 63: `· fun `thap than du muoi loai cho moi nhat chu`()`
+
+### `app/src/test/java/vn/hockinhdich/model/battu/LuanBatTuTest.kt` (84 dòng)
+Kiểm phần luận Bát Tự: lá số mẫu khớp lời trong bài học, mọi lá số đều có đủ lời, ba mức ra cân nhau.
+- 15: `class LuanBatTuTest`
+- 23: `· fun `moi la so deu luan du va cac muc can nhau`()`
+- 55: `· fun `la so mau dung nhu bai hoc`()`
+- 71: `· fun `du 24 bai hoc, luu va ghep la so`()`
+
 ### `app/src/test/java/vn/hockinhdich/model/tuvi/AnSaoTest.kt` (104 dòng)
 So bộ an sao với bản Python viết theo lối tra bảng, và với hai lá số mẫu đã đăng trên mạng.
 - 18: `class AnSaoTest`
@@ -849,6 +1048,13 @@ Kiểm phần luận lá số: lá số mẫu khớp lời trong bài học, m�
 - 57: `· fun `khung chinh tinh dung luat doi xung`()`
 - 69: `· fun `du 22 bai hoc, moi bai co cau hoi`()`
 
+### `app/src/test/java/vn/hockinhdich/view/BatTuGiaoDienTest.kt` (103 dòng)
+Chạy phần Bát Tự trên Robolectric: học bài, lập lá số, đọc tổng luận, từng trụ, vận hạn; chụp ảnh vào app/build/anh/.
+- 30: `class BatTuGiaoDienTest`
+- 51: `· fun `lap la so roi doc luan`()`
+- 81: `· fun `nhac gio Ty va gio doi tiet`()`
+- 93: `· fun `doc bai hoc co la so mau`()`
+
 ### `app/src/test/java/vn/hockinhdich/view/GiaoDienTest.kt` (235 dòng)
 Chạy app thật trên Robolectric: đi hết các màn hình, gieo quẻ, lưu nhật ký; chụp ảnh vào app/build/anh/.
 - 33: `class GiaoDienTest`
@@ -864,12 +1070,12 @@ Chạy app thật trên Robolectric: đi hết các màn hình, gieo quẻ, lưu
 - 207: `· fun `quiz tu chon chu de den bang diem`()`
 - 227: `· fun `bai nho que co tranh va mo duoc que`()`
 
-### `app/src/test/java/vn/hockinhdich/view/TuViGiaoDienTest.kt` (104 dòng)
+### `app/src/test/java/vn/hockinhdich/view/TuViGiaoDienTest.kt` (103 dòng)
 Chạy tab Tử Vi trên Robolectric: học bài, lập lá số, đọc tổng luận, từng cung, vận hạn; chụp ảnh vào app/build/anh/.
-- 30: `class TuViGiaoDienTest`
-- 51: `· fun `lap la so roi doc luan`()`
-- 80: `· fun `nhap ngay am, ngay sai va thang nhuan`()`
-- 93: `· fun `doc bai hoc co khung va la so mau`()`
+- 29: `class TuViGiaoDienTest`
+- 50: `· fun `lap la so roi doc luan`()`
+- 79: `· fun `nhap ngay am, ngay sai va thang nhuan`()`
+- 92: `· fun `doc bai hoc co khung va la so mau`()`
 
 ### `cong-cu/an_sao.py` (107 dòng)
 Bộ an sao Tử Vi viết theo lối đếm cung và tra bảng, độc lập với bản Kotlin; dùng để sinh mẫu đối chiếu mau-tu-vi.json.
@@ -897,6 +1103,13 @@ Gộp nội dung nguồn thành JSON cho app và kiểm tra. Chạy: python3 con
 - 231: `ghi_xem_thu(que, bai)`
 - 238: `chay()`
 
+### `cong-cu/dong_goi_bat_tu.py` (71 dòng)
+Gộp nội dung Bát Tự ở noi-dung/nguon/bat-tu thành JSON cho app và kiểm tra. Chạy: python3 cong-cu/dong_goi_bat_tu.py
+- 13: `can(dk, tin)`
+- 17: `doc_bang(ten, so_cot)`
+- 29: `doc_bai()`
+- 47: `chay()`
+
 ### `cong-cu/dong_goi_tu_vi.py` (83 dòng)
 Gộp nội dung Tử Vi ở noi-dung/nguon/tu-vi thành JSON cho app và kiểm tra. Chạy: python3 cong-cu/dong_goi_tu_vi.py
 - 12: `can(dk, tin)`
@@ -916,6 +1129,12 @@ Hoàn thiện thư mục web vừa dựng: bỏ file .map, điền vào sw.js da
 - 15: `doc_chu_giai(can)`
 - 28: `ngat_cau(han)`
 - 34: `doc_dich_lam(can)`
+
+### `cong-cu/mau_bat_tu.py` (48 dòng)
+Tạo noi-dung/mau-bat-tu.json bằng thư viện lunar_python (6tail, giấy phép MIT) để test Kotlin so từng trụ. Chỉ chạy tay: pip install lunar_python, rồi python3 cong-cu/mau_bat_tu.py
+- 13: `cc(s)`
+- 16: `la_so(t, nam, giu)`
+- 35: `chay()`
 
 ### `cong-cu/muc_luc.py` (58 dòng)
 Quét file mã, ghi mục lục lớp và hàm vào MUC_LUC_DU_AN.md. Chạy sau mỗi lần thêm hoặc sửa mã; thêm --kiem để chỉ kiểm tra.

@@ -1,0 +1,27 @@
+VUONG | Nhật chủ vượng: sức mình nhiều. Hợp với việc cho đi, làm ra, gánh trách nhiệm. Để sức ấy không có chỗ dùng thì dễ bướng hoặc chán.
+TRUNG_HOA | Nhật chủ gần cân bằng: lúc được đỡ, lúc phải gắng, không bên nào lấn hẳn. Lời về dụng thần bên dưới vì thế chỉ nên đọc nhẹ.
+NHUOC | Nhật chủ nhược: sức mình ít hơn việc phải gánh. Cần người đỡ, cần học và nghỉ trước khi nhận thêm. Nhược không phải là kém.
+LECH_VUONG | Hầu hết lá số nghiêng về phía nhật chủ. Nhiều sách xếp vào cách đi theo thế mạnh, khi ấy dụng thần đổi ngược lại: thuận theo chứ không kìm. App không phân định được, nên phần dụng thần và vận hạn ở đây chỉ để tham khảo một phía.
+LECH_NHUOC | Nhật chủ gần như không có chỗ dựa. Nhiều sách xếp vào cách tòng, tức là bỏ mình mà theo thế mạnh, khi ấy dụng thần đổi ngược lại. App không phân định được, nên phần dụng thần và vận hạn ở đây chỉ để tham khảo một phía.
+LANH | Sinh mùa đông, khí lạnh. Sách điều hậu khuyên tìm Hỏa để sưởi.
+NONG | Sinh mùa hạ, khí nóng. Sách điều hậu khuyên tìm Thủy để làm mát.
+CUNG_NAM | Trụ năm nói về gốc gác, ông bà và tuổi nhỏ.
+CUNG_THANG | Trụ tháng nói về cha mẹ, anh em, việc học, việc làm và tuổi trẻ. Chi tháng nặng nhất trong tám chữ.
+CUNG_NGAY | Can ngày là chính mình. Chi ngày là cung vợ chồng, và là tuổi trung niên.
+CUNG_GIO | Trụ giờ nói về con cái, việc để lại và tuổi già.
+DUNG_AN_QUAN | Phần cản mình nhỉnh hơn, nặng nhất là sức ép của Quan Sát. Ấn vừa hứng lấy sức ép vừa nuôi mình.
+DUNG_AN_THUC | Phần cản mình nhỉnh hơn, vì mình cho ra nhiều qua Thực Thương. Ấn vừa bù sức vừa kìm bớt chỗ hao.
+DUNG_TY_TAI | Phần cản mình nhỉnh hơn, nặng nhất là Tài, như gánh của nặng. Tỷ Kiếp là người cùng gánh.
+DUNG_TAI_AN | Phần đỡ mình nhỉnh hơn, phần lớn từ Ấn. Tài kìm bớt Ấn và đưa mình ra làm thật.
+DUNG_QUAN_TY | Phần đỡ mình nhỉnh hơn và lá số có sẵn Quan Sát. Khuôn phép giúp sức ấy đi đúng đường.
+DUNG_THUC_TY | Phần đỡ mình nhỉnh hơn mà Quan Sát mờ. Thực Thương là lối cho sức ấy chảy ra thành việc.
+TAI_KHONG | Không thấy Tài trong tám chữ. Điều này không có nghĩa là nghèo. Nó chỉ nói tiền không phải trục chính, thường tới qua nghề, qua chức hoặc qua người khác.
+TAI_VUONG | Có Tài và mình đủ sức giữ. Việc kiếm tiền hợp với mình, nên đặt mục tiêu rõ.
+TAI_NHUOC | Có Tài mà sức mình chưa đủ. Cơ hội thì nhiều, ôm hết thì mệt. Nên chọn ít, làm chắc và tìm người làm cùng.
+TAI_TRUNG | Có Tài và sức mình vừa phải. Kiếm được theo sức, nên giữ nếp chi tiêu đều.
+TINH_KHONG | Sao chỉ người bạn đời không thấy trong tám chữ. Sách đọc là duyên đến không theo nếp thường. Đây không phải dấu hiệu độc thân.
+TINH_MOT | Sao chỉ người bạn đời có mặt và khá rõ, hợp với quan hệ một lòng.
+TINH_NHIEU | Sao chỉ người bạn đời xuất hiện nhiều. Có nhiều lựa chọn hoặc dễ phân tâm, nên rõ ràng ngay từ đầu.
+NGAY_HOP | Chi ngày có hợp với trụ khác: dễ gắn bó, cũng dễ bị việc nhà níu lại.
+NGAY_XUNG | Chi ngày bị xung: chuyện chung sống có lúc đảo lộn. Nhiều cặp vợ chồng yên ổn vẫn có nét này.
+NGAY_YEN | Chi ngày không bị xung cũng không bị hợp: chuyện chung sống ít bị các trụ khác làm xáo động.
