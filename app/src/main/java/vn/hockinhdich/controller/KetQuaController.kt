@@ -1,4 +1,4 @@
-// Màn hình kết quả: mở lượt gieo đã lưu, đổi dụng thần, ghi chú.
+// Màn hình kết quả: mở lượt gieo đã lưu, đổi dụng thần, ghi việc thật ra sao, ghi chú.
 package vn.hockinhdich.controller
 
 import androidx.compose.runtime.getValue
@@ -8,6 +8,7 @@ import androidx.compose.runtime.setValue
 import vn.hockinhdich.model.DungThan
 import vn.hockinhdich.model.KhoNhatKy
 import vn.hockinhdich.model.LuotGieo
+import vn.hockinhdich.model.Muc
 
 class KetQuaController(private val tinhKetQua: TinhKetQua, private val nhatKy: KhoNhatKy) {
     private var phienBan by mutableIntStateOf(0)
@@ -23,6 +24,9 @@ class KetQuaController(private val tinhKetQua: TinhKetQua, private val nhatKy: K
     }
 
     fun chonDungThan(id: Long, d: DungThan) = sua(id) { it.copy(dungThan = d) }
+
+    /** Bấm lại mức đang chọn thì bỏ chọn. */
+    fun ghiThucTe(id: Long, m: Muc) = sua(id) { it.copy(thucTe = if (it.thucTe == m) null else m) }
 
     fun ghiChu(l: LuotGieo): String = nhap?.takeIf { it.first == l.id }?.second ?: l.ghiChu
 

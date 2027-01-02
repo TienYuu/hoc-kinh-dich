@@ -13,7 +13,7 @@ import vn.hockinhdich.model.tuvi.KhoTuVi
 import vn.hockinhdich.model.tuvi.LaSo
 import vn.hockinhdich.model.tuvi.NguoiSinh
 
-class HocTuViController(private val kho: KhoTuVi, private val tienDo: KhoTienDo) {
+class HocTuViController(private val kho: KhoTuVi, private val tienDo: KhoTienDo, private val baoXongBai: () -> Unit = {}) {
     val bai: List<BaiHoc> get() = kho.baiHoc
     var baiXong by mutableStateOf(tienDo.baiXong)
         private set
@@ -26,11 +26,14 @@ class HocTuViController(private val kho: KhoTuVi, private val tienDo: KhoTienDo)
     fun baiSau(id: String): BaiHoc? = bai.getOrNull(bai.indexOfFirst { it.id == id } + 1)
     fun luaChon(id: String, cau: Int): Int? = daChon["$id/$cau"]
 
+    fun taiLai() { baiXong = tienDo.baiXong }
+
     /** Trả lời hết câu hỏi thì bài được tính là xong. */
     fun traLoi(id: String, cau: Int, phuongAn: Int) {
         daChon["$id/$cau"] = phuongAn
         if (bai(id).cauHoi.indices.all { luaChon(id, it) != null }) {
-            tienDo.danhDauXong(id)
+            if (id !in tienDo.baiXong) baoXongBai()
+            tienDo.danhDauXong(id, LocalDate.now())
             baiXong = tienDo.baiXong
         }
     }

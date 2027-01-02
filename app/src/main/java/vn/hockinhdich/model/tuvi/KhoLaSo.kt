@@ -20,6 +20,14 @@ class KhoLaSo(private val file: File) {
 
     fun xoa(id: Long) = ghi(tatCa.filter { it.id != id })
 
+    fun xuat(): Any = JSONArray(tatCa.map(::thanhJson))
+
+    /** Đọc thử trước, hỏng thì ném lỗi; hàm trả về mới ghi thật. Lá số đã có thì giữ bản trong máy. */
+    fun chuanBiGhep(o: JSONObject, khoa: String): () -> Unit {
+        val khac = o.getJSONArray(khoa).doiTuong().map(::tuJson).onEach { require(it.gio in 0..12 && it.ngay.year in 1900..2100) }
+        return { ghi((tatCa + khac).distinctBy { it.id }.sortedByDescending { it.id }) }
+    }
+
     private fun ghi(ds: List<NguoiSinh>) {
         file.ghiAnToan(JSONArray(ds.map(::thanhJson)).toString())
         tatCa = ds

@@ -31,7 +31,9 @@ import androidx.compose.ui.unit.dp
 import java.time.format.DateTimeFormatter
 import vn.hockinhdich.controller.KetQua
 import vn.hockinhdich.controller.KetQuaController
+import vn.hockinhdich.model.DoiChieu
 import vn.hockinhdich.model.DungThan
+import vn.hockinhdich.model.Muc as MucKetLuan
 import vn.hockinhdich.model.QueMaiHoa
 import vn.hockinhdich.model.QueTomTat
 import vn.hockinhdich.model.Viec
@@ -58,6 +60,7 @@ fun ManKetQua(c: KetQuaController, id: Long, quayLai: () -> Unit, moQue: (Int) -
         LamKetQua(k)
         k.bang?.let { Muc("Bảng Lục Hào") { BangLucHaoView(it) } }
         k.maiHoa?.let { TheDungView(it) }
+        ViecThat(c, k)
         GhiChu(c, k)
         Muc("Đọc thêm") {
             Text(ganThuatNgu(listOf("Quẻ hỗ, diễn biến ở giữa: ${k.ho.tenDayDu}. ${k.ho.cauNho}"))[0], style = MaterialTheme.typography.bodyLarge)
@@ -178,6 +181,25 @@ private fun TheDungView(q: QueMaiHoa) {
                 )
             }
         }
+    }
+}
+
+/** Người dùng tự ghi việc thật, app so với lời luận. */
+@Composable
+private fun ViecThat(c: KetQuaController, k: KetQua) {
+    val that = k.luot.thucTe
+    Muc("Việc thật ra sao") {
+        Text(
+            if (that == null) "Khi việc đã ngã ngũ, quay lại đây chọn một mức. Đối chiếu nhiều lần là cách học luận quẻ nhanh nhất."
+            else {
+                val s = k.luan.muc.doiChieu(that)
+                "App chấm ${k.luan.muc.ten.lowercase()}, việc thật ${that.tenThucTe.lowercase()}: ${s.ten.lowercase()}." +
+                    if (s == DoiChieu.KHOP) "" else " Đọc lại phần Vì sao luận như vậy, tìm lý do nào bị xem nhẹ, rồi ghi vào ghi chú."
+            }, style = MaterialTheme.typography.bodyLarge,
+        )
+    }
+    FlowRow(Modifier.padding(horizontal = 16.dp), Arrangement.spacedBy(8.dp)) {
+        MucKetLuan.entries.forEach { m -> FilterChip(m == that, { c.ghiThucTe(k.luot.id, m) }, { Text(m.tenThucTe) }) }
     }
 }
 

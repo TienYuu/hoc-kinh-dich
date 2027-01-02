@@ -27,6 +27,7 @@ class JSONObject private constructor(private val m: MutableMap<String, JsonEleme
     constructor(s: String) : this(Json.parseToJsonElement(s).jsonObject)
     internal constructor(o: JsonObject) : this(LinkedHashMap(o))
 
+    fun has(k: String): Boolean = k in m
     fun put(k: String, v: Any): JSONObject = apply { m[k] = boc(v) }
     fun getString(k: String): String = m.getValue(k).jsonPrimitive.content
     fun getInt(k: String): Int = m.getValue(k).jsonPrimitive.int

@@ -72,6 +72,7 @@ class GiaoDienTest {
         r.onNodeWithText("Lời cho quẻ Tiết biến sang quẻ Truân.").performScrollTo().assertIsDisplayed(); chup("ket-qua-lam")
         r.onNode(hasSetTextAction()).performScrollTo().performTextInput("Đoán là được")
         bamCuon("Lưu ghi chú"); chup("ket-qua-4")
+        bamCuon("Thuận lợi"); r.onNodeWithText("App chấm", substring = true).assertExists(); chup("viec-that")
         r.onAllNodesWithText("Quan Quỷ").onFirst().performScrollTo().performClick()
         r.onNodeWithText("Dụng thần là Quan Quỷ", substring = true).assertExists()
         bam("Nhật ký"); chup("nhat-ky")
@@ -157,7 +158,7 @@ class GiaoDienTest {
         bam("Bài học"); chup("bai-hoc")
         bam("Ôn tập 64 quẻ"); chup("on-tap-hoi"); bam("Xem đáp án"); chup("on-tap"); bam("Đã nhớ")
         r.onNodeWithText("Còn 7 thẻ").assertIsDisplayed()
-        bam("← Quay lại"); bam("Âm và dương"); chup("doc-bai")
+        bam("← Quay lại"); r.onAllNodesWithText("Âm và dương").onFirst().performClick(); chup("doc-bai")
         bamCuon("Hào âm"); chup("cau-hoi")
         r.onNodeWithText("Hào âm  (đúng)").assertIsDisplayed()
     }
@@ -179,6 +180,16 @@ class GiaoDienTest {
         }
         chup("vi-du-5-cuoi")
         r.onNodeWithText("Quẻ hỗ").performScrollTo(); chup("vi-du-5")
+    }
+
+    @Test
+    fun `hom nay, bo the va sao luu`() {
+        r.onAllNodesWithText("64 quẻ").onFirst().performClick(); bam("Thẻ bài"); chup("bo-the")
+        bam("Thuần Càn"); r.onNodeWithText("1. Thuần Càn").assertExists(); bam("← Quay lại")
+        bam("Bài học"); r.onNodeWithText("Hôm nay").assertIsDisplayed()
+        bam("Ôn tập 64 quẻ"); bam("Xem đáp án"); bam("Chưa nhớ"); bam("← Quay lại")
+        r.onNodeWithText("Bạn đã học 1 ngày liền.").assertIsDisplayed(); chup("hom-nay")
+        bam("Nhật ký"); bam("Sao lưu và chuyển máy"); r.onAllNodesWithText("Lưu ra file").onFirst().assertExists(); chup("sao-luu")
     }
 
     @Test

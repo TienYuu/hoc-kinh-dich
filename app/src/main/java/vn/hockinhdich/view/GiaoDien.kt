@@ -70,12 +70,16 @@ fun GiaoDien(u: BoDieuKhien) {
                         Man.LapLaSo -> ManLapLaSo(u.tuVi, quayLai)
                         is Man.XemLaSo -> ManXemLaSo(u.tuVi, m.id, quayLai) { d.mo(Man.LapLaSo) }
                         is Man.BaiTuVi -> ManBaiTuVi(u.hocTuVi, m.id, quayLai) { d.mo(Man.BaiTuVi(it)) }
+                        Man.SaoLuu -> ManSaoLuu(u.saoLuu, quayLai)
                         Man.Goc -> when (d.tab) {
                             Tab.GIEO -> ManGieoQue(u.gieoQue)
-                            Tab.QUE -> ManTraCuu(u.traCuu, cuonQue, moQue)
-                            Tab.HOC -> ManBaiHoc(u.hoc, u.quiz, cuonBai, moBai, { u.hoc.batDauOn(); d.mo(Man.OnTap) }) { d.mo(Man.Quiz) }
+                            Tab.QUE -> ManTraCuu(u.traCuu, u.hoc.thuoc, cuonQue, moQue)
+                            Tab.HOC -> ManBaiHoc(
+                                u.hoc, u.quiz, u.nhatKy.soCanXemLai, cuonBai,
+                                MoTuHomNay(moBai, { u.hoc.batDauOn(); d.mo(Man.OnTap) }, { d.mo(Man.Quiz) }) { u.nhatKy.chiCanXemLai = true; d.chonTab(Tab.NHAT_KY) },
+                            )
                             Tab.TU_VI -> ManTuVi(u.tuVi, u.hocTuVi, cuonTuVi, { u.tuVi.batDauNhap(); d.mo(Man.LapLaSo) }, { d.mo(Man.XemLaSo(it)) }) { d.mo(Man.BaiTuVi(it)) }
-                            Tab.NHAT_KY -> ManNhatKy(u.nhatKy, { d.mo(Man.KetQua(it)) }) { d.chonTab(Tab.GIEO) }
+                            Tab.NHAT_KY -> ManNhatKy(u.nhatKy, { d.mo(Man.KetQua(it)) }, { d.mo(Man.SaoLuu) }) { d.chonTab(Tab.GIEO) }
                         }
                     }
                 }

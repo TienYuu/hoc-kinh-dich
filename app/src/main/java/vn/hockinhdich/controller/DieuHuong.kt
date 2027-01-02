@@ -20,6 +20,7 @@ sealed interface Man {
     data object LapLaSo : Man
     data class XemLaSo(val id: Long) : Man
     data class BaiTuVi(val id: String) : Man
+    data object SaoLuu : Man
 }
 
 class DieuHuong {

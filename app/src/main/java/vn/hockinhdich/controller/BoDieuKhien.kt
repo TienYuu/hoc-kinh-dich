@@ -5,6 +5,7 @@ import java.io.File
 import vn.hockinhdich.model.KhoNhatKy
 import vn.hockinhdich.model.KhoNoiDung
 import vn.hockinhdich.model.KhoTienDo
+import vn.hockinhdich.model.PhanSaoLuu
 import vn.hockinhdich.model.tuvi.KhoLaSo
 import vn.hockinhdich.model.tuvi.KhoTuVi
 
@@ -20,9 +21,18 @@ class BoDieuKhien(kho: KhoNoiDung, thuMuc: File) {
     val traCuu = TraCuuController(kho)
     val hoc = HocController(kho, khoTienDo, tinhKetQua)
     val quiz = QuizController(kho, khoTienDo)
-    val nhatKy = NhatKyController(kho, khoNhatKy)
+    val nhatKy = NhatKyController(kho, khoNhatKy, tinhKetQua)
 
     private val khoTuVi = KhoTuVi(kho)
-    val tuVi = TuViController(khoTuVi, KhoLaSo(File(thuMuc, "la-so.json")), { dieuHuong.thay(Man.XemLaSo(it)) })
-    val hocTuVi = HocTuViController(khoTuVi, KhoTienDo(File(thuMuc, "tien-do-tu-vi.json")))
+    private val khoLaSo = KhoLaSo(File(thuMuc, "la-so.json"))
+    private val tienDoTuVi = KhoTienDo(File(thuMuc, "tien-do-tu-vi.json"))
+    val tuVi = TuViController(khoTuVi, khoLaSo, { dieuHuong.thay(Man.XemLaSo(it)) })
+    val hocTuVi = HocTuViController(khoTuVi, tienDoTuVi, hoc::ghiBaiMonKhac)
+
+    /** Mỗi môn thêm vào file sao lưu bằng một dòng ở đây. */
+    private val phanThem = listOf(
+        PhanSaoLuu("laSoTuVi", "lá số Tử Vi", { khoLaSo.tatCa.size }, khoLaSo::xuat, khoLaSo::chuanBiGhep),
+        PhanSaoLuu("tienDoTuVi", "bài Tử Vi đã xong", { tienDoTuVi.baiXong.size }, tienDoTuVi::xuat, tienDoTuVi::chuanBiGhep),
+    )
+    val saoLuu = SaoLuuController(khoNhatKy, khoTienDo, phanThem) { hoc.taiLai(); quiz.taiLai(); nhatKy.taiLai(); tuVi.taiLai(); hocTuVi.taiLai() }
 }

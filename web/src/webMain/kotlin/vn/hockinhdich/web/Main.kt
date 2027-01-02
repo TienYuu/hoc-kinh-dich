@@ -30,6 +30,7 @@ import vn.hockinhdich.model.KhoNoiDung
 import vn.hockinhdich.view.ChuDe
 import vn.hockinhdich.view.GiaoDien
 import vn.hockinhdich.view.LocalPhongHan
+import vn.hockinhdich.view.LocalTepNgoai
 import vn.hockinhdich.view.SonMai
 
 @OptIn(ExperimentalWasmJsInterop::class)
@@ -64,7 +65,7 @@ fun main() = ComposeViewport("app") {
     val b = bo
     if (b != null && phong != null && phongHan != null && phongXong) {
         LaunchedEffect(Unit) { anManCho() }
-        CompositionLocalProvider(LocalPhongHan provides phongHan) {
+        CompositionLocalProvider(LocalPhongHan provides phongHan, LocalTepNgoai provides remember(b) { TepWeb(b.saoLuu) }) {
             ChuDe(phong) {
                 Box(Modifier.fillMaxSize().background(SonMai.nenChim), Alignment.TopCenter) {
                     Box(Modifier.widthIn(max = 560.dp)) { GiaoDien(b) }

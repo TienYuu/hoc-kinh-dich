@@ -110,6 +110,8 @@ class TuViController(
 
     fun boHoanTac() { vuaXoa = null }
 
+    fun taiLai() { danhSach = khoLaSo.tatCa }
+
     // Màn hình lá số
     private var dangXem: Pair<NguoiSinh, LaSo>? = null
     var phan by mutableStateOf(PhanLuan.TONG)
