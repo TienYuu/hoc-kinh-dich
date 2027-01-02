@@ -1,4 +1,33 @@
-// Đăng ký phần chạy không cần mạng (sw.js), và hiện một thanh trên cùng: đã lưu xong, mời cài app, có bản mới.
+// Đăng ký phần chạy không cần mạng (sw.js), và hiện một thanh trên cùng: đã lưu xong, mời cài app, có bản mới. Có cả hai hàm lưu và mở file sao lưu.
+window.kinhDichTaiXuong = (ten, chu) => {
+  try {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([chu], { type: 'application/json' }));
+    a.download = ten;
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    return true;
+  } catch (e) {
+    console.warn(e);
+    return false;
+  }
+};
+window.kinhDichChonFile = xong => {
+  const o = document.createElement('input');
+  o.type = 'file';
+  o.hidden = true;
+  o.addEventListener('change', () => {
+    const f = o.files[0];
+    o.remove();
+    if (!f) return;
+    if (f.size > 20000000) xong(null); else f.text().then(t => xong(t), () => xong(null));
+  });
+  o.addEventListener('cancel', () => o.remove());
+  document.body.append(o);
+  o.click();
+};
 (() => {
   const nho = { doc: k => { try { return localStorage.getItem(k); } catch { return null; } }, ghi: k => { try { localStorage.setItem(k, '1'); } catch { /* chế độ riêng tư */ } } };
   const DA_BAO = 'web/da-bao-luu', DA_TU_CHOI = 'web/khong-cai';
